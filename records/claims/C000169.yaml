@@ -1,0 +1,13 @@
+id: C000169
+subject: P000037
+property: maiden_name
+value: Palmer
+status: unverified
+evidence:
+- citation: T000051
+  information: secondary
+  evidence: indirect
+  quote: Lydia A Rood (Palmer) 75 8/30 1894 3 5 August 26 1894 Brockport,NY
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

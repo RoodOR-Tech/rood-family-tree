@@ -13,6 +13,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: Viola Auburn 36 Feb. 10, 1895 2/170
+- citation: T000051
+  information: secondary
+  evidence: direct
+  quote: Viola Rood 35 2/14 1895 February 10 1895 Auburn,NY
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

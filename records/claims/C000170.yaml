@@ -1,0 +1,14 @@
+id: C000170
+subject: E000035
+property: date
+value: February 12, 1896
+date_edtf: '1896-02-12'
+status: disputed
+evidence:
+- citation: T000051
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood 81 2/13 1896 3 5 February 12 1896 Brockport,NY
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
