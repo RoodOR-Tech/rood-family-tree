@@ -1,0 +1,22 @@
+# Where each person sits on the tree. Facts are not stored here; scripts/tree.py reads
+# them from records/. Columns may be fractions. Anyone left out is listed below the tree.
+title: Rood and Bartlett family tree
+people:
+  P000012: {row: 0, col: 0}
+  P000013: {row: 0, col: 1}
+  P000004: {row: 0, col: 2.5}
+  P000005: {row: 0, col: 3.5}
+  P000001: {row: 1, col: 0.5}
+  P000002: {row: 1, col: 1.5}
+  P000014: {row: 1, col: 2.5}
+  P000015: {row: 1, col: 3.5}
+  P000006: {row: 1, col: 4.5, note: May be Mrs. Tisdale remarried (H000010)}
+  P000007: {row: 1, col: 5.5}
+  P000003: {row: 2, col: 1, note: Perhaps the Water Bureau accountant in Portland in 1920 (H000012)}
+  P000008: {row: 2, col: 5.5, note: Step-niece of Angie}
+# Relationships that are inferred rather than stated in a record: drawn dashed.
+inferred_children:
+- {parents: [P000004, P000005], child: P000006}
+- {parents: [P000007], child: P000008}
+gap: {row: 3, col: 1, text: "Link to the present-day family: not yet recorded", from: P000003}
+not_family: [P000009, P000010, P000011, P000016]

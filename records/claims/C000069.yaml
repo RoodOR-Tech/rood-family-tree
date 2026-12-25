@@ -1,0 +1,13 @@
+id: C000069
+subject: P000016
+property: occupation
+value: Accountant, Water Bureau, Portland, Oregon, 1920
+status: unverified
+evidence:
+- citation: T000023
+  information: undetermined
+  evidence: direct
+  quote: Wm A (Kate L) acct Water Bur
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,20 @@
+id: H000012
+statement: The William A. Rood in the 1920 Portland directory is Angie Rood's son.
+status: open
+about:
+- P000003
+- P000016
+- T000023
+- T000003
+for:
+- Same name, and the obituary puts the son in Portland, Oregon.
+- He is the only William A. Rood in the volume.
+against:
+- The directory gives no parents or birthplace.
+- Angie is not listed at that address, though she may have moved there later.
+test:
+- '1920 census for 44 E. 30th St. North, Portland: birthplace should be Iowa.'
+- Later Portland directories, for Angie at the same address.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

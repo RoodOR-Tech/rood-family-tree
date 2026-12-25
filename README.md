@@ -9,6 +9,7 @@ ordinary image file.
 - `transcriptions/`: exact text of each document
 - `media/`: images as received
 - `narratives/`: written family history, citing the records
+- `narratives/family-tree.svg`: the family tree, drawn from the records by `python scripts/tree.py`
 - `docs/ARCHITECTURE.md`: why it is built this way, and what lives elsewhere
 
 Each file is named by a permanent ID. `P` person, `F` couple, `B` relationship,

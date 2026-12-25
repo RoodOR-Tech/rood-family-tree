@@ -1,0 +1,13 @@
+id: C000070
+subject: P000016
+property: residence
+value: 44 E. 30th St. North, Portland, 1920
+status: unverified
+evidence:
+- citation: T000023
+  information: undetermined
+  evidence: direct
+  quote: h 44 E 30th N
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
