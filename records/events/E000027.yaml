@@ -1,0 +1,9 @@
+id: E000027
+type: death
+label: Death of Elizabeth, wife of Hugh Clark
+participants:
+- person: P000029
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000106
+subject: B000021
+property: exists
+value: Uriah Clark was the father of Uriah Clark, Jr.
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: Uriah, b. Oct. 5, 1677
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

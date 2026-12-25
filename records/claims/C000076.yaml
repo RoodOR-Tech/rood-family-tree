@@ -1,0 +1,14 @@
+id: C000076
+subject: E000017
+property: date
+value: September 3, 1838
+date_edtf: '1838-09-03'
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: She d. Sept. 3, 1838, in Hallowell.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

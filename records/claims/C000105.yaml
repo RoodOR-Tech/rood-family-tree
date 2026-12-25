@@ -1,0 +1,13 @@
+id: C000105
+subject: B000020
+property: exists
+value: Martha Pease was the mother of Pease Clark
+status: unverified
+evidence:
+- citation: T000030
+  information: secondary
+  evidence: direct
+  quote: MARTHA PEASE, of Cambridge ... Pease, bap. Aug. 2, 1703
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000091
+subject: F000004
+property: exists
+value: Edgar Tisdale married Hattie Bartlett in October 1863
+status: unverified
+evidence:
+- citation: T000024
+  information: primary
+  evidence: direct
+  quote: in October, 1863, said Tisdale married my sister, Hattie Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

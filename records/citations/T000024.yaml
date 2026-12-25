@@ -1,0 +1,10 @@
+id: T000024
+source: S000018
+locator: Pages 14-15, affidavit of Angie B. Rood, March 26, 1867
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

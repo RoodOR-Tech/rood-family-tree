@@ -1,0 +1,21 @@
+id: C000093
+subject: F000006
+property: exists
+value: David Clark married Sarah Taylor, February 15, 1773; the will of 1783 cuts her off
+status: unverified
+evidence:
+- citation: T000034
+  information: secondary
+  evidence: direct
+  quote: whose dau. Sarah Taylor, he m. Feb. 15, 1773
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: DAVID CLARK m. Feb. 15, 1773, SARAH TAYLOR, of Readfield, Maine, dau. of Elias Taylor
+- citation: T000036
+  information: primary
+  evidence: indirect
+  quote: Sarah that was once my wife I utterly Refuse having any part in my Estate
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

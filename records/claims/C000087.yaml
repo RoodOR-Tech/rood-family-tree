@@ -1,0 +1,14 @@
+id: C000087
+subject: E000028
+property: date
+value: January 16, 1727
+date_edtf: '1727-01-16'
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: he was 35 years old at that time; born in Massachusetts Jan. 16, 1727
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000096
+subject: F000009
+property: exists
+value: Uriah Clark married Joanna Holbrook of Braintree, October 1674
+status: unverified
+evidence:
+- citation: T000029
+  information: secondary
+  evidence: direct
+  quote: URIAH CLARK m. Oct. 1674, JOANNA HOLBROOK, dau. of Thomas Holbrook, of Braintree
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

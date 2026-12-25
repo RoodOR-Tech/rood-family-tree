@@ -1,0 +1,9 @@
+id: B000025
+type: parent_child
+from: P000029
+to: P000026
+nature: unspecified
+description: Elizabeth is the mother of Uriah Clark
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

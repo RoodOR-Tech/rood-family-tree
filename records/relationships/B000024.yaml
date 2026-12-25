@@ -1,0 +1,9 @@
+id: B000024
+type: parent_child
+from: P000028
+to: P000026
+nature: unspecified
+description: Hugh Clark is the father of Uriah Clark
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

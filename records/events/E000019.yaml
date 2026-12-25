@@ -1,0 +1,9 @@
+id: E000019
+type: death
+label: Death of Pease Clark
+participants:
+- person: P000022
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

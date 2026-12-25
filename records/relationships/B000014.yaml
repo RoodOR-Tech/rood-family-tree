@@ -1,0 +1,9 @@
+id: B000014
+type: parent_child
+from: P000020
+to: P000018
+nature: unspecified
+description: David Clark is the father of David Clark, born 1774
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

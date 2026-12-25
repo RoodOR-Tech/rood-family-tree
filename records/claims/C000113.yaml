@@ -1,0 +1,13 @@
+id: C000113
+subject: P000022
+property: occupation
+value: First settler of Hallowell, Maine, arriving May 3, 1762
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: was the first settler within the present limits of the city of Hallowell
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

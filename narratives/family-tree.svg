@@ -1,73 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1562 912" width="1562" height="912"><title>Rood and Bartlett family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood and Bartlett family tree</text><path d="M362.0 388.0H388.0" class="line"/>
-<path d="M826.0 180.0H852.0" class="line"/>
-<path d="M246 180.0H272" class="line"/>
-<path d="M1290.0 388.0H1316.0" class="line"/>
-<path d="M839.0 180.0V284.0H1187.0V326" class="dash"/>
-<path d="M1419.0 450V492.0H1419.0V534" class="dash"/>
-<path d="M375.0 388.0V492.0H375.0V534" class="line"/>
-<path d="M839.0 180.0V284.0H491.0V326" class="line"/>
-<path d="M259.0 180.0V284.0H259.0V326" class="line"/>
-<path d="M839.0 180.0V284.0H723.0V326" class="line"/>
-<path d="M839.0 180.0V284.0H955.0V326" class="line"/>
-<path d="M375.0 658V742" class="dash"/>
-<rect x="272" y="742" width="206" height="84" rx="6" class="gap"/>
-<text x="375.0" y="778" class="f" text-anchor="middle">Link to the present-day</text>
-<text x="375.0" y="797" class="f" text-anchor="middle">family: not yet recorded</text>
-<rect x="40" y="118" width="206" height="124" rx="6" class="card unk"/>
-<text x="52" y="142" class="n">Father of T. Palmer</text>
-<text x="52" y="161" class="n">Rood</text>
-<text x="52" y="182" class="f">Lawyer in early life, then a</text>
-<text x="52" y="198" class="f">farmer</text>
-<text x="52" y="214" class="f">Own name not yet known</text>
-<rect x="272" y="118" width="206" height="124" rx="6" class="card unk"/>
-<text x="284" y="142" class="n">Mother of T. Palmer</text>
-<text x="284" y="161" class="n">Rood</text>
-<text x="284" y="182" class="f">Own name not yet known</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1794 2160" width="1794" height="2160"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M942 1220.0H968" class="line"/>
+<path d="M1522.0 1636.0H1548.0" class="line"/>
+<path d="M826.0 1012.0H852.0" class="line"/>
+<path d="M594.0 804.0H620.0" class="line"/>
+<path d="M478 388.0H504" class="line"/>
+<path d="M1058.0 804.0H1084.0" class="line"/>
+<path d="M362.0 1636.0H388.0" class="line"/>
+<path d="M826.0 1636.0H852.0" class="line"/>
+<path d="M478 596.0H504" class="line"/>
+<path d="M826.0 1428.0H852.0" class="line"/>
+<path d="M362.0 180.0H388.0" class="line"/>
+<path d="M246 1428.0H272" class="line"/>
+<path d="M955.0 1220.0V1324.0H955.0V1366" class="dash"/>
+<path d="M839.0 1428.0V1532.0H1419.0V1574" class="dash"/>
+<path d="M1651.0 1698V1740.0H1651.0V1782" class="dash"/>
+<path d="M375.0 1636.0V1740.0H375.0V1782" class="line"/>
+<path d="M839.0 1428.0V1532.0H491.0V1574" class="line"/>
+<path d="M259.0 1428.0V1532.0H259.0V1574" class="line"/>
+<path d="M839.0 1428.0V1532.0H723.0V1574" class="line"/>
+<path d="M839.0 1428.0V1532.0H1187.0V1574" class="line"/>
+<path d="M839.0 1012.0V1116.0H839.0V1158" class="line"/>
+<path d="M607.0 804.0V908.0H723.0V950" class="line"/>
+<path d="M839.0 658V700.0H723.0V742" class="line"/>
+<path d="M491.0 596.0V700.0H491.0V742" class="line"/>
+<path d="M491.0 388.0V492.0H375.0V534" class="line"/>
+<path d="M723.0 242V284.0H607.0V326" class="line"/>
+<path d="M375.0 180.0V284.0H375.0V326" class="line"/>
+<path d="M1071.0 804.0V908.0H955.0V950" class="line"/>
+<path d="M375.0 1906V1990" class="dash"/>
+<rect x="272" y="1990" width="206" height="84" rx="6" class="gap"/>
+<text x="375.0" y="2026" class="f" text-anchor="middle">Link to the present-day</text>
+<text x="375.0" y="2045" class="f" text-anchor="middle">family: not yet recorded</text>
+<rect x="156.0" y="118" width="206" height="124" rx="6" class="card"/>
+<text x="168.0" y="142" class="n">Hugh Clark</text>
+<text x="168.0" y="163" class="f">Born about 1613</text>
+<text x="168.0" y="179" class="f">Died July 20, 1693</text>
+<text x="168.0" y="195" class="f">Earliest known; in Watertown,</text>
+<text x="168.0" y="211" class="f">Mass., by 1641</text>
+<rect x="388.0" y="118" width="206" height="124" rx="6" class="card"/>
+<text x="400.0" y="142" class="n">Elizabeth, wife of Hugh</text>
+<text x="400.0" y="161" class="n">Clark</text>
+<text x="400.0" y="182" class="f">Died Dec. 11, 1692</text>
 <rect x="620.0" y="118" width="206" height="124" rx="6" class="card"/>
-<text x="632.0" y="142" class="n">John H. Bartlett</text>
-<text x="632.0" y="163" class="f">Miner and businessman in</text>
-<text x="632.0" y="179" class="f">Dubuque</text>
-<rect x="852.0" y="118" width="206" height="124" rx="6" class="card"/>
-<text x="864.0" y="142" class="n">Aurelia Clark Bartlett</text>
-<text x="864.0" y="163" class="f">Born Dec. 27, 1814, Calais,</text>
-<text x="864.0" y="179" class="f">Maine</text>
-<text x="864.0" y="195" class="f">Died Jan. 18, 1880, Dubuque,</text>
-<text x="864.0" y="211" class="f">Iowa</text>
-<rect x="156.0" y="326" width="206" height="124" rx="6" class="card"/>
-<text x="168.0" y="350" class="n">T. Palmer Rood</text>
-<text x="168.0" y="371" class="f">Born July 31, 1840, Elmira,</text>
-<text x="168.0" y="387" class="f">New York</text>
-<text x="168.0" y="403" class="f">Died Jan. 1, 1880?, Dubuque,</text>
-<text x="168.0" y="419" class="f">Iowa</text>
-<rect x="388.0" y="326" width="206" height="124" rx="6" class="card"/>
-<text x="400.0" y="350" class="n">Angie B. Rood, born</text>
-<text x="400.0" y="369" class="n">Bartlett</text>
-<text x="400.0" y="390" class="f">Born Aug. 9, 1846</text>
-<text x="400.0" y="406" class="f">Died, date unknown, Portland,</text>
-<text x="400.0" y="422" class="f">Oregon</text>
-<rect x="620.0" y="326" width="206" height="124" rx="6" class="card unk"/>
-<text x="632.0" y="350" class="n">Mrs. Tisdale, born</text>
-<text x="632.0" y="369" class="n">Bartlett</text>
-<text x="632.0" y="390" class="f">Own name not yet known</text>
-<rect x="852.0" y="326" width="206" height="124" rx="6" class="card unk"/>
-<text x="864.0" y="350" class="n">Mrs. J. H.</text>
-<text x="864.0" y="369" class="n">Hollingsworth, born</text>
-<text x="864.0" y="388" class="n">Bartlett</text>
-<text x="864.0" y="409" class="f">Own name not yet known</text>
-<rect x="1084.0" y="326" width="206" height="124" rx="6" class="card unk"/>
-<text x="1096.0" y="350" class="n">Mrs. H. F. Hetherington</text>
-<text x="1096.0" y="371" class="f">Own name not yet known</text>
-<text x="1096.0" y="387" class="f">May be Mrs. Tisdale remarried</text>
-<text x="1096.0" y="403" class="f">(H000010)</text>
-<rect x="1316.0" y="326" width="206" height="124" rx="6" class="card"/>
-<text x="1328.0" y="350" class="n">H. F. Hetherington</text>
+<text x="632.0" y="142" class="n">Thomas Holbrook of</text>
+<text x="632.0" y="161" class="n">Braintree</text>
+<rect x="272" y="326" width="206" height="124" rx="6" class="card"/>
+<text x="284" y="350" class="n">Uriah Clark</text>
+<text x="284" y="371" class="f">Born June 5, 1644</text>
+<text x="284" y="387" class="f">Died July 26, 1721</text>
+<rect x="504" y="326" width="206" height="124" rx="6" class="card"/>
+<text x="516" y="350" class="n">Joanna Holbrook</text>
+<text x="516" y="371" class="f">Died Feb. 28, 1682</text>
 <rect x="272" y="534" width="206" height="124" rx="6" class="card"/>
-<text x="284" y="558" class="n">William A. Rood</text>
-<text x="284" y="579" class="f">Perhaps the Water Bureau</text>
-<text x="284" y="595" class="f">accountant in Portland in 1920</text>
-<text x="284" y="611" class="f">(H000012)</text>
-<rect x="1316.0" y="534" width="206" height="124" rx="6" class="card"/>
-<text x="1328.0" y="558" class="n">Clara Hetherington</text>
-<text x="1328.0" y="579" class="f">Step-niece of Angie</text>
-<text x="40" y="860" class="f">Solid line: stated in a source. Dashed line or card: inferred or missing. A question mark means sources disagree.</text>
-<text x="40" y="880" class="f">No fact here has had human review yet.</text></svg>
+<text x="284" y="558" class="n">Uriah Clark, Jr.</text>
+<text x="284" y="579" class="f">Born Oct. 5, 1677</text>
+<text x="284" y="595" class="f">Died Feb. 24, 1725</text>
+<rect x="504" y="534" width="206" height="124" rx="6" class="card"/>
+<text x="516" y="558" class="n">Martha Pease</text>
+<text x="516" y="579" class="f">Of Cambridge, Mass.</text>
+<rect x="736" y="534" width="206" height="124" rx="6" class="card"/>
+<text x="748" y="558" class="n">John Wedge of Attleboro</text>
+<rect x="388.0" y="742" width="206" height="124" rx="6" class="card"/>
+<text x="400.0" y="766" class="n">Pease Clark</text>
+<text x="400.0" y="787" class="f">Born about 1703</text>
+<text x="400.0" y="803" class="f">Died Jan. 1782</text>
+<text x="400.0" y="819" class="f">First settler of Hallowell,</text>
+<text x="400.0" y="835" class="f">Maine, 1762</text>
+<rect x="620.0" y="742" width="206" height="124" rx="6" class="card"/>
+<text x="632.0" y="766" class="n">Abigail Wedge</text>
+<rect x="852.0" y="742" width="206" height="124" rx="6" class="card"/>
+<text x="864.0" y="766" class="n">Elias Taylor</text>
+<text x="864.0" y="787" class="f">Born Jan. 16, 1727</text>
+<text x="864.0" y="803" class="f">Died May 29, 1777</text>
+<text x="864.0" y="819" class="f">Died a soldier in the</text>
+<text x="864.0" y="835" class="f">Revolution</text>
+<rect x="1084.0" y="742" width="206" height="124" rx="6" class="card"/>
+<text x="1096.0" y="766" class="n">Mary Johnson</text>
+<text x="1096.0" y="787" class="f">Born July 25, 1730</text>
+<text x="1096.0" y="803" class="f">Died Dec. 5, 1797</text>
+<rect x="620.0" y="950" width="206" height="124" rx="6" class="card"/>
+<text x="632.0" y="974" class="n">David Clark</text>
+<text x="632.0" y="995" class="f">Born June 25, 1739</text>
+<text x="632.0" y="1011" class="f">Died 1783?</text>
+<text x="632.0" y="1027" class="f">His will of 1783 names his son</text>
+<text x="632.0" y="1043" class="f">David</text>
+<rect x="852.0" y="950" width="206" height="124" rx="6" class="card"/>
+<text x="864.0" y="974" class="n">Sarah Taylor</text>
+<text x="864.0" y="995" class="f">Born Feb. 26, 1757</text>
+<text x="864.0" y="1011" class="f">Died Sept. 3, 1838</text>
+<rect x="736" y="1158" width="206" height="124" rx="6" class="card"/>
+<text x="748" y="1182" class="n">David Clark</text>
+<text x="748" y="1203" class="f">Born April 21, 1774</text>
+<text x="748" y="1219" class="f">Moved to Calais, Maine. Likely</text>
+<text x="748" y="1235" class="f">Aurelia&#x27;s father, not proven</text>
+<text x="748" y="1251" class="f">(H000013)</text>
+<rect x="968" y="1158" width="206" height="124" rx="6" class="card"/>
+<text x="980" y="1182" class="n">Hannah Macomber</text>
+<text x="980" y="1203" class="f">Of Belgrade, Maine. Likely</text>
+<text x="980" y="1219" class="f">Aurelia&#x27;s mother, not proven</text>
+<rect x="40" y="1366" width="206" height="124" rx="6" class="card unk"/>
+<text x="52" y="1390" class="n">Father of T. Palmer</text>
+<text x="52" y="1409" class="n">Rood</text>
+<text x="52" y="1430" class="f">Lawyer in early life, then a</text>
+<text x="52" y="1446" class="f">farmer</text>
+<text x="52" y="1462" class="f">Own name not yet known</text>
+<text x="52" y="1478" class="f">Candidate: H000014</text>
+<rect x="272" y="1366" width="206" height="124" rx="6" class="card unk"/>
+<text x="284" y="1390" class="n">Mother of T. Palmer</text>
+<text x="284" y="1409" class="n">Rood</text>
+<text x="284" y="1430" class="f">Own name not yet known</text>
+<rect x="620.0" y="1366" width="206" height="124" rx="6" class="card"/>
+<text x="632.0" y="1390" class="n">John H. Bartlett</text>
+<text x="632.0" y="1411" class="f">Miner and businessman in</text>
+<text x="632.0" y="1427" class="f">Dubuque</text>
+<rect x="852.0" y="1366" width="206" height="124" rx="6" class="card"/>
+<text x="864.0" y="1390" class="n">Aurelia Clark Bartlett</text>
+<text x="864.0" y="1411" class="f">Born Dec. 27, 1814, Calais,</text>
+<text x="864.0" y="1427" class="f">Maine</text>
+<text x="864.0" y="1443" class="f">Died Jan. 18, 1880, Dubuque,</text>
+<text x="864.0" y="1459" class="f">Iowa</text>
+<rect x="156.0" y="1574" width="206" height="124" rx="6" class="card"/>
+<text x="168.0" y="1598" class="n">T. Palmer Rood</text>
+<text x="168.0" y="1619" class="f">Born July 31, 1840, Elmira,</text>
+<text x="168.0" y="1635" class="f">New York</text>
+<text x="168.0" y="1651" class="f">Died Jan. 1, 1880?, Dubuque,</text>
+<text x="168.0" y="1667" class="f">Iowa</text>
+<rect x="388.0" y="1574" width="206" height="124" rx="6" class="card"/>
+<text x="400.0" y="1598" class="n">Angie B. Rood, born</text>
+<text x="400.0" y="1617" class="n">Bartlett</text>
+<text x="400.0" y="1638" class="f">Born Aug. 9, 1846</text>
+<text x="400.0" y="1654" class="f">Died, date unknown, Portland,</text>
+<text x="400.0" y="1670" class="f">Oregon</text>
+<rect x="620.0" y="1574" width="206" height="124" rx="6" class="card"/>
+<text x="632.0" y="1598" class="n">Hattie Bartlett Tisdale</text>
+<rect x="852.0" y="1574" width="206" height="124" rx="6" class="card"/>
+<text x="864.0" y="1598" class="n">Edgar Tisdale</text>
+<text x="864.0" y="1619" class="f">Died about 1866</text>
+<text x="864.0" y="1635" class="f">Vanished in Chicago, September</text>
+<text x="864.0" y="1651" class="f">1866</text>
+<rect x="1084.0" y="1574" width="206" height="124" rx="6" class="card unk"/>
+<text x="1096.0" y="1598" class="n">Mrs. J. H.</text>
+<text x="1096.0" y="1617" class="n">Hollingsworth, born</text>
+<text x="1096.0" y="1636" class="n">Bartlett</text>
+<text x="1096.0" y="1657" class="f">Own name not yet known</text>
+<rect x="1316.0" y="1574" width="206" height="124" rx="6" class="card unk"/>
+<text x="1328.0" y="1598" class="n">Mrs. H. F. Hetherington</text>
+<text x="1328.0" y="1619" class="f">Own name not yet known</text>
+<text x="1328.0" y="1635" class="f">May be Mrs. Tisdale remarried</text>
+<text x="1328.0" y="1651" class="f">(H000010)</text>
+<rect x="1548.0" y="1574" width="206" height="124" rx="6" class="card"/>
+<text x="1560.0" y="1598" class="n">H. F. Hetherington</text>
+<rect x="272" y="1782" width="206" height="124" rx="6" class="card"/>
+<text x="284" y="1806" class="n">William A. Rood</text>
+<text x="284" y="1827" class="f">Perhaps the Water Bureau</text>
+<text x="284" y="1843" class="f">accountant in Portland in 1920</text>
+<text x="284" y="1859" class="f">(H000012)</text>
+<rect x="1548.0" y="1782" width="206" height="124" rx="6" class="card"/>
+<text x="1560.0" y="1806" class="n">Clara Hetherington</text>
+<text x="1560.0" y="1827" class="f">Step-niece of Angie</text>
+<text x="40" y="2108" class="f">Solid line: stated in a source. Dashed line or card: inferred or missing. A question mark means sources disagree.</text>
+<text x="40" y="2128" class="f">No fact here has had human review yet.</text></svg>

@@ -1,0 +1,17 @@
+id: C000101
+subject: B000016
+property: exists
+value: Pease Clark was the father of David Clark
+status: unverified
+evidence:
+- citation: T000031
+  information: secondary
+  evidence: direct
+  quote: David, b. June 25, 1739
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: David, b. June 25, 1739
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,18 @@
+id: C000072
+subject: E000014
+property: date
+value: June 25, 1739
+date_edtf: '1739-06-25'
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: David, b. June 25, 1739.
+- citation: T000031
+  information: secondary
+  evidence: direct
+  quote: David, b. June 25, 1739.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,14 @@
+id: C000075
+subject: E000016
+property: date
+value: February 26, 1757
+date_edtf: '1757-02-26'
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: Sarah, b. Feb. 26, 1757; m. Feb. 15, 1773, David Clark.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

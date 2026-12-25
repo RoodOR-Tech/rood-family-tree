@@ -1,0 +1,23 @@
+id: H000014
+statement: Simeon Rood, attorney at Elmira in 1843-1845, was the father of T. Palmer Rood.
+status: open
+about:
+- P000012
+- P000034
+- P000001
+- T000038
+- T000039
+- T000016
+for:
+- T. Palmer Rood was born at Elmira in 1840, son of a lawyer who later farmed.
+- He is the only Rood found among Elmira attorneys.
+against:
+- He may be the same man as Simeon L. Rood, a Chemung County judge in 1836 and later of Schuyler
+  County, whose biography does not fit.
+- Nothing seen puts him in Genesee County, or names a son Tyler.
+test:
+- 1840 and 1850 census for Elmira and for Alabama, Genesee County.
+- Chemung County deeds and court records, 1838-1850.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

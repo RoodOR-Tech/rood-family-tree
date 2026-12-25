@@ -1,0 +1,14 @@
+id: C000098
+subject: F000011
+property: exists
+value: Elias Taylor married Mary Johnson
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: Mary Johnson, his wife, was of parson McGreggor's colony, which settled in Derry, N.
+    H.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

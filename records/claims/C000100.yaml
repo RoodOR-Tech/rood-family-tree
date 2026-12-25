@@ -1,0 +1,13 @@
+id: C000100
+subject: B000015
+property: exists
+value: Sarah Taylor was the mother of David Clark, born 1774
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: m. Feb. 15, 1773, David Clark. 3 chil.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

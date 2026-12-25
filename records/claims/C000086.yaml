@@ -1,0 +1,14 @@
+id: C000086
+subject: E000027
+property: date
+value: December 11, 1692
+date_edtf: '1692-12-11'
+status: unverified
+evidence:
+- citation: T000028
+  information: secondary
+  evidence: direct
+  quote: His wife died Dec. 11, 1692.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

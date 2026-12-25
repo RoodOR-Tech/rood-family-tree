@@ -1,0 +1,18 @@
+id: C000071
+subject: E000013
+property: date
+value: April 21, 1774
+date_edtf: '1774-04-21'
+status: unverified
+evidence:
+- citation: T000034
+  information: secondary
+  evidence: direct
+  quote: David, b. Apr. 21, 1774; m. Hannah Macomber of Belgrade, and removed to Calais.
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: David, b. Apr. 21, 1774; m. Hannah Macomber, of Belgrade, Me., and rem. to Calais.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,17 @@
+id: C000092
+subject: F000005
+property: exists
+value: David Clark married Hannah Macomber of Belgrade, Maine
+status: unverified
+evidence:
+- citation: T000034
+  information: secondary
+  evidence: direct
+  quote: m. Hannah Macomber of Belgrade, and removed to Calais
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: m. Hannah Macomber, of Belgrade, Me., and rem. to Calais
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

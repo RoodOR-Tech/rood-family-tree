@@ -1,0 +1,9 @@
+id: E000030
+type: birth
+label: Birth of Mary Johnson
+participants:
+- person: P000033
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000114
+subject: P000028
+property: occupation
+value: Husbandman; in Watertown, Mass., by 1641
+status: unverified
+evidence:
+- citation: T000028
+  information: secondary
+  evidence: direct
+  quote: In legal documents he is called a 'husbandman'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

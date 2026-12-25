@@ -1,0 +1,18 @@
+id: C000078
+subject: E000019
+property: date
+value: January 1782
+date_edtf: 1782-01
+status: unverified
+evidence:
+- citation: T000031
+  information: secondary
+  evidence: direct
+  quote: He died Jan. 1782, universally respected and beloved.
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: the latter Jan. 1782
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

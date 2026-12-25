@@ -1,0 +1,13 @@
+id: C000109
+subject: B000024
+property: exists
+value: Hugh Clark was the father of Uriah Clark
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: Uriah, b. June 5, 1644
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

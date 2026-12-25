@@ -1,0 +1,9 @@
+id: E000032
+type: death
+label: Death of Edgar Tisdale
+participants:
+- person: P000017
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

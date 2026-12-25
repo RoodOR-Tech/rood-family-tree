@@ -1,0 +1,14 @@
+id: C000122
+subject: P000001
+property: occupation
+value: Notary public in Dubuque, 1866-67; went to Chicago in October 1866 to search for Edgar
+  Tisdale
+status: unverified
+evidence:
+- citation: T000025
+  information: primary
+  evidence: direct
+  quote: on the 3rd day of Oct., 1866, I went to Chicago, Ill., in search of one Edgar Tisdale
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

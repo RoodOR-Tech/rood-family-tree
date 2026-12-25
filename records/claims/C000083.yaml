@@ -1,0 +1,15 @@
+id: C000083
+subject: E000024
+property: date
+value: February 28, 1682, aged 25
+date_edtf: '1682-02-28'
+status: unverified
+evidence:
+- citation: T000029
+  information: secondary
+  evidence: direct
+  quote: She died Feb. 28, 1682, ae. 25, and her gravestone is still standing in the old graveyard
+    in Roxbury.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,9 @@
+id: E000017
+type: death
+label: Death of Sarah Taylor
+participants:
+- person: P000021
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,21 @@
+id: C000099
+subject: B000014
+property: exists
+value: David Clark was the father of David Clark, born 1774
+status: unverified
+evidence:
+- citation: T000036
+  information: primary
+  evidence: direct
+  quote: my three Children David. John, and Polly
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: DAVID CLARK m. Feb. 15, 1773, SARAH TAYLOR ... CHILDREN ... David, b. Apr. 21, 1774
+- citation: T000034
+  information: secondary
+  evidence: direct
+  quote: David, b. Apr. 21, 1774
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

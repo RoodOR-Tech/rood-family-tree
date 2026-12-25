@@ -1,0 +1,14 @@
+id: C000123
+subject: E000032
+property: date
+value: Disappeared in Chicago about September 24-25, 1866; presumed dead
+date_edtf: 1866~
+status: possible
+evidence:
+- citation: T000026
+  information: secondary
+  evidence: direct
+  quote: who died on or about the 25th day of September, 1866
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

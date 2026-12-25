@@ -1,0 +1,10 @@
+id: T000035
+source: S000020
+locator: Pages 944-945, Taylor
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

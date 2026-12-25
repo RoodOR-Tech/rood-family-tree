@@ -10,6 +10,7 @@ MONTHS = "Jan. Feb. March April May June July Aug. Sept. Oct. Nov. Dec.".split()
 
 
 def pretty(e):
+    if e and e.endswith("~"): return "about " + pretty(e[:-1])
     m = re.fullmatch(r"(\d{4})(?:-(\d\d))?(?:-(\d\d))?", e or "")
     if not m: return None
     y, mo, d = m.groups()

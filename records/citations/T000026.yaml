@@ -1,0 +1,10 @@
+id: T000026
+source: S000018
+locator: Page 14, 'Proof of identity and age', John H. Bartlett, March 26, 1867
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

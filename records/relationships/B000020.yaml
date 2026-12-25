@@ -1,0 +1,9 @@
+id: B000020
+type: parent_child
+from: P000025
+to: P000022
+nature: unspecified
+description: Martha Pease is the mother of Pease Clark
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

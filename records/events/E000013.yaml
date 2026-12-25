@@ -1,0 +1,9 @@
+id: E000013
+type: birth
+label: Birth of David Clark, born 1774
+participants:
+- person: P000018
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

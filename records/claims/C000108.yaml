@@ -1,0 +1,13 @@
+id: C000108
+subject: B000023
+property: exists
+value: Thomas Holbrook was the father of Joanna Holbrook
+status: unverified
+evidence:
+- citation: T000029
+  information: secondary
+  evidence: direct
+  quote: dau. of Thomas Holbrook, of Braintree
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

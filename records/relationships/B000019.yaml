@@ -1,0 +1,9 @@
+id: B000019
+type: parent_child
+from: P000024
+to: P000022
+nature: unspecified
+description: Uriah Clark, Jr. is the father of Pease Clark
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000104
+subject: B000019
+property: exists
+value: Uriah Clark, Jr. was the father of Pease Clark
+status: unverified
+evidence:
+- citation: T000030
+  information: secondary
+  evidence: direct
+  quote: Pease, bap. Aug. 2, 1703
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,14 @@
+id: C000081
+subject: E000022
+property: date
+value: June 5, 1644
+date_edtf: '1644-06-05'
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: Uriah, b. June 5, 1644.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

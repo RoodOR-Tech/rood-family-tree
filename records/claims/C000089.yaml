@@ -1,0 +1,14 @@
+id: C000089
+subject: E000030
+property: date
+value: July 25, 1730
+date_edtf: '1730-07-25'
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: She was b. July 25, 1730, and d. Dec. 5, 1797.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
