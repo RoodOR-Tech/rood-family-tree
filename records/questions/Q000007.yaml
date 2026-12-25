@@ -1,0 +1,13 @@
+id: Q000007
+question: Where is the Colt revolver inscribed to Tyler P. Rood, and what does the auction catalogue
+  say about him?
+status: open
+about:
+- P000011
+next_steps:
+- Ask Poulin Antiques & Auctions about the lot. A search summary describes a Colt revolver inscribed
+  'Tyler P Rood / Jan 31 1863 By Company B'. The catalogue page refused automated reading, so
+  this is a lead only.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

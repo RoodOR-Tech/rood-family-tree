@@ -1,0 +1,27 @@
+id: A000007
+title: 'Dubuque Herald, Jan. 8, 1880: court tributes to T. P. Rood'
+description: Full page 4 of the Dubuque Herald, 1880-01-08. The transcription covers only the
+  items about this family.
+kind: document
+date_edtf: '1880-01-08'
+persons:
+- P000001
+places:
+- L000001
+creator: Dubuque Herald
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000007.png
+original_file_location: https://news.google.com/newspapers?id=4b1CAAAAIBAJ&sjid=Z6sMAAAAIBAJ
+acquisition: Read from Google News Archive, 2026-12-25.
+digitization: Google scan of microfilm. This copy was joined from Google's image tiles by script
+  and reduced to 16 shades of grey. The transcription was made by AI from the images and needs
+  human proofreading.
+format: image/png
+sha256: e9b8031bac843ccdc0f9ca7bb38b878929312258a1bb1d3e86e994b1f652acd6
+rights: Published 1880; public domain in the United States.
+transcription: transcriptions/A000007.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

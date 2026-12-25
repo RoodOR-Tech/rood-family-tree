@@ -1,0 +1,9 @@
+id: B000008
+type: parent_child
+from: P000012
+to: P000001
+nature: unspecified
+description: Unnamed father of T. Palmer Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

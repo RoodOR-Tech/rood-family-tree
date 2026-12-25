@@ -1,0 +1,22 @@
+id: C000039
+subject: E000003
+property: date
+value: January 1, 1880
+date_edtf: '1880-01-01'
+status: disputed
+evidence:
+- citation: T000017
+  information: secondary
+  evidence: direct
+  quote: ROOD—In this city, on January 1st, 1880, T. Palmer Rood, aged 39 years.
+- citation: T000018
+  information: secondary
+  evidence: direct
+  quote: died suddenly January 1st, 1880, in this city
+reasoning: A friend's statement printed on Saturday, January 3 says he died at '4:30 p. m. yesterday'.
+  That would be January 2, but the same article sets the events on Thursday, New Year's Day,
+  and two notices give January 1. The statement was probably worded a day earlier. That reading
+  is recorded as C000068. Agrees with C000004 and falls inside the range in C000030.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

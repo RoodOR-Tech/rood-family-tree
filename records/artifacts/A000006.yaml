@@ -1,0 +1,27 @@
+id: A000006
+title: 'Dubuque Herald, Jan. 4, 1880: funeral of T. P. Rood'
+description: Full page 4 of the Dubuque Herald, 1880-01-04. The transcription covers only the
+  items about this family.
+kind: document
+date_edtf: '1880-01-04'
+persons:
+- P000001
+places:
+- L000001
+creator: Dubuque Herald
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000006.png
+original_file_location: https://news.google.com/newspapers?id=3r1CAAAAIBAJ&sjid=Z6sMAAAAIBAJ
+acquisition: Read from Google News Archive, 2026-12-25.
+digitization: Google scan of microfilm. This copy was joined from Google's image tiles by script
+  and reduced to 16 shades of grey. The transcription was made by AI from the images and needs
+  human proofreading.
+format: image/png
+sha256: a56db85878908d52ab90cdfe4200869b57498c9758eb309d2c6efd45082f603c
+rights: Published 1880; public domain in the United States.
+transcription: transcriptions/A000006.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

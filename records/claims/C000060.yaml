@@ -1,0 +1,13 @@
+id: C000060
+subject: E000012
+property: place
+value: Home of her daughter Mrs. T. P. Rood, Main Street, Dubuque
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: at the residence of her daughter, Mrs. T. P. Rood, on Main street
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

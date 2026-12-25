@@ -1,0 +1,12 @@
+id: Q000008
+question: Is the 'Rood, William Allison' card in the Oregon State Library index about Angie's
+  son William A. Rood?
+status: open
+about:
+- P000003
+next_steps:
+- Open https://digitalcollections.library.oregon.gov/nodes/view/281378 in a browser. It refused
+  automated reading, so only the card's title has been seen.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

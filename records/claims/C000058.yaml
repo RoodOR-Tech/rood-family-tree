@@ -1,0 +1,13 @@
+id: C000058
+subject: E000011
+property: place
+value: Calais, Maine
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: at Calais, Maine
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

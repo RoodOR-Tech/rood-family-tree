@@ -1,0 +1,13 @@
+id: C000054
+subject: P000004
+property: occupation
+value: Miner and businessman in Dubuque
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: her husband becoming a successful miner and business man
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

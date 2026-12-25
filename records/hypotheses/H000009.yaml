@@ -10,10 +10,12 @@ for:
 - The 1880 history lists J. H. Bartlett among early arrivals.
 - City cemetery records list a John H. Bartlett, 55, who died in July 1868 (Internet Archive,
   dubuquecitycemetery1854-1875).
+- The obituary of Mrs. Aurelia Bartlett calls her the widow of John H. Bartlett, the mother
+  of Mrs. T. P. Rood, and a Dubuque resident since May 1838. It calls him a miner (T000020).
 against:
-- No source links any of these men to Angie or to each other.
+- The cemetery record of July 1868 is still matched by name only.
 test:
-- 1850 and 1860 census for a Bartlett household with a daughter born about 1846.
+- Linwood and city cemetery lot records.
 - Probate of John H. Bartlett, 1868.
 recorded:
   by: ai:claude-code

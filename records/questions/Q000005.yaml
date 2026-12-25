@@ -1,12 +1,15 @@
 id: Q000005
-question: What were the given names of Mrs. John Bartlett and Mrs. H. F. Hetherington?
+question: What were the given names of Mrs. H. F. Hetherington, Mrs. Tisdale and Mrs. J. H.
+  Hollingsworth?
 status: open
 about:
-- P000005
 - P000006
+- P000014
+- P000015
 next_steps:
 - 1850 and 1860 census for the Bartlett household.
-- Marriage and cemetery records.
+- Marriage records.
+notes: 'Mrs. John Bartlett''s name is now known: Aurelia Clark Bartlett.'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

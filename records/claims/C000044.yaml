@@ -1,0 +1,16 @@
+id: C000044
+subject: E000010
+property: date
+value: January 3, 1865
+date_edtf: '1865-01-03'
+status: unverified
+evidence:
+- citation: T000018
+  information: secondary
+  evidence: indirect
+  quote: The day of his burial should have been the happy fifteenth wedding day of Mr. Rood.
+reasoning: 'Calculated: fifteen years before the burial on January 3, 1880. Place unknown. He
+  was still in the army until April 1865.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

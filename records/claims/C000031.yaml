@@ -1,0 +1,20 @@
+id: C000031
+subject: E000008
+property: date
+value: July 31, 1840
+date_edtf: '1840-07-31'
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: T. Palmer Rood was born at Elmira, N. Y., July 31, 1840, making him thirty-nine years
+    old at the time of his death.
+- citation: T000017
+  information: secondary
+  evidence: indirect
+  quote: aged 39 years
+reasoning: Informant not named. The paper's family details probably came from his household.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

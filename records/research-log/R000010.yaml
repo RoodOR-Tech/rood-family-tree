@@ -1,0 +1,15 @@
+id: R000010
+date: '2026-12-25'
+goal: Find the issues that printed clippings A000001 and A000004, and the 1865 marriage notice
+searched:
+- 'Dubuque Herald, Google News Archive: Jan. 1-20, 1865; Oct. 1866; April 1-20, 1867'
+result: inaccessible
+summary: The archive returned no issues for these dates.
+about:
+- A000001
+- A000004
+- E000010
+- Q000001
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

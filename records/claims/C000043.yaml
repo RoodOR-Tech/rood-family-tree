@@ -1,0 +1,13 @@
+id: C000043
+subject: E000009
+property: place
+value: Linwood Cemetery, Dubuque
+status: unverified
+evidence:
+- citation: T000018
+  information: secondary
+  evidence: direct
+  quote: The remains were laid away in Linwood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

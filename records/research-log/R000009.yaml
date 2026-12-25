@@ -1,0 +1,16 @@
+id: R000009
+date: '2026-12-25'
+goal: Find the issue that printed clipping A000002 (Sixth Cavalry notice)
+searched:
+- 'Dubuque Herald, Google News Archive: last page of 29 Tuesday issues, Feb. 3 to Sept. 8, 1863,
+  by machine reading'
+result: nothing_found
+summary: No match. The archive has no Tuesday issues of the Herald from Sept. 15, 1863 to May
+  31, 1864, and lacks some earlier ones. The machine reading of these pages is poor, so a miss
+  is possible. The notice may be from another paper, such as the Dubuque Times.
+about:
+- A000002
+- H000007
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

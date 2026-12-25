@@ -1,12 +1,18 @@
 id: Q000002
-question: Does the T. in T. Palmer Rood stand for Tyler (H000005), and who were his parents?
+question: Who were T. Palmer Rood's parents?
 status: open
 about:
 - P000001
+- P000012
+- P000013
 next_steps:
-- Service and pension file for Tyler P. Rood.
-- 1850 and 1860 census for a Tyler Rood born in New York about 1840-41.
-- Marriage, probate and gravestone records.
+- '1850 and 1855 census, town of Alabama, Genesee County, New York: a Rood household with a
+  son Tyler, born about 1840.'
+- The 1890 gazetteer lists a Joseph Rood, farmer with 60 acres, in the town of Alabama. Nothing
+  links him to this family yet.
+- Attorneys practising in Elmira about 1840. Judge Simeon L. Rood has been looked at and does
+  not fit (see the research log).
+- Genesee County deeds and probate after 1880.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

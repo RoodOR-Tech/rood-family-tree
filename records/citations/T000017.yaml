@@ -1,0 +1,10 @@
+id: T000017
+source: S000012
+locator: Page 4, column 6, 'Died'
+artifacts:
+- A000005
+accessed: '2026-12-25'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,8 +1,8 @@
 id: P000001
 label: T. Palmer Rood
 living: presumed_deceased
-notes: Combines mentions in T000001, T000002 and T000003. That match is hypothesis H000001 and
-  needs human review.
+notes: Combines mentions in T000001, T000002 and T000003 (hypothesis H000001) with the January
+  1880 Dubuque Herald reports. Those matches need human review.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

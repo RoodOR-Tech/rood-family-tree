@@ -1,0 +1,10 @@
+id: E000008
+type: birth
+label: Birth of T. Palmer Rood
+participants:
+- person: P000001
+  role: principal
+place: L000003
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

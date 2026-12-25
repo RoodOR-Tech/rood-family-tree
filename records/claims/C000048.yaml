@@ -1,0 +1,13 @@
+id: C000048
+subject: B000009
+property: exists
+value: T. Palmer Rood's mother was living in January 1880
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: The mother of the deceased is also living.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

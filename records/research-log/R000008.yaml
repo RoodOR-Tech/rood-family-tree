@@ -1,0 +1,17 @@
+id: R000008
+date: '2026-12-25'
+goal: Find the death report of T. Palmer Rood
+searched:
+- 'Dubuque Herald, Google News Archive: page 4 of 40 issues, Dec. 20, 1879 to Feb. 6, 1880,
+  by machine reading, with every likely hit checked by eye'
+result: found
+summary: Death report, obituary, funeral, court tributes and his mother-in-law's obituary found
+  (T000015, T000016, T000017, T000018, T000019, T000020, T000021). Only page 4 was searched,
+  and machine reading misses some names. A Feb. 6, 1880 court item naming 'T. P. Rood, deceased'
+  as a former referee was seen in machine-read text only.
+about:
+- P000001
+- Q000003
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

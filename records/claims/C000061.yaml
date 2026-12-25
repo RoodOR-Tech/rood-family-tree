@@ -1,0 +1,13 @@
+id: C000061
+subject: P000005
+property: residence
+value: Dubuque from May 1838
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: She came to this city in May, 1838, and has resided here ever since
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

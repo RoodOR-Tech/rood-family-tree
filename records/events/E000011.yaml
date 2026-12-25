@@ -1,0 +1,10 @@
+id: E000011
+type: birth
+label: Birth of Aurelia Clark Bartlett
+participants:
+- person: P000005
+  role: principal
+place: L000005
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

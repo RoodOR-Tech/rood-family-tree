@@ -1,0 +1,14 @@
+id: C000067
+subject: P000014
+property: marital_status
+value: Widow; her husband met a tragic death in Chicago before January 1880
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: The husband of Mrs. Tisdale met with a tragic death in Chicago, the particulars of
+    which were published in the HERALD at the time it happened.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

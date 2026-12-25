@@ -1,0 +1,19 @@
+id: C000036
+subject: P000001
+property: occupation
+value: Law partner in Allison, Crane & Rood; then Crane & Rood; also about four years in Cooley
+  & Rood
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: became a law partner in the firm of Allison, Crane & Rood. Afterwards Crane & Rood.
+    For some four years he was a member of the firm of Cooley & Rood.
+- citation: T000015
+  information: secondary
+  evidence: direct
+  quote: Messrs. Crane & Rood were the attorneys of the Illinois Central railroad
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

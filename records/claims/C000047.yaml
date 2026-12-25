@@ -1,0 +1,13 @@
+id: C000047
+subject: B000008
+property: exists
+value: T. Palmer Rood's father was living in January 1880
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: He was a lawyer in early life, but health failing he retired to a farm.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

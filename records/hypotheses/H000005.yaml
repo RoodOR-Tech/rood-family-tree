@@ -14,11 +14,17 @@ for:
 - 'Same town: the roster gives Dubuque, and the clipping connects him with the law office of
   Allison, Crane & Rood.'
 - No other Rood was found in the 6th Iowa Cavalry pages of the roster.
+- Heitman's army register lists him as Tyler Palmer Rood, 6th Iowa Cavalry (T000022).
+- The Veteran Corps says the lawyer T. P. Rood was a lieutenant in Company B, 6th Iowa Cavalry,
+  then a captain and assistant quartermaster (T000018). That is the career the roster gives
+  Tyler P. Rood.
+- Birth on July 31, 1840 in New York (T000016) fits age 22 and New York nativity in the roster.
 against:
-- No source found spells out Tyler Palmer Rood.
+- The full name was read from machine-read text that says 'Pulmer'. The page image has not been
+  checked.
 test:
+- Page image of Heitman, vol. 1, page 844.
 - Pension or compiled service file.
-- A record giving his full name, such as probate, marriage, census or gravestone.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

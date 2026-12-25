@@ -1,0 +1,23 @@
+id: H000010
+statement: Mrs. H. F. Hetherington was one of the two sisters named in 1880, most likely the
+  widowed Mrs. Tisdale, remarried.
+status: open
+about:
+- P000006
+- P000014
+- P000015
+- T000003
+- T000016
+- T000020
+for:
+- The 1880 reports name only two sisters, Mrs. Tisdale and Mrs. J. H. Hollingsworth, and no
+  Mrs. Hetherington.
+- Mrs. Tisdale was already a widow.
+- Clara Hetherington was a step-niece, so H. F. Hetherington had a child by an earlier wife.
+against:
+- Mrs. Hollingsworth could also have remarried, or a third sister could have been left out.
+test:
+- 'Dubuque marriages after January 1880: Hetherington to Tisdale or Hollingsworth.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,16 @@
+id: C000063
+subject: B000010
+property: exists
+value: Mrs. Tisdale was a sister of Mrs. T. P. Rood
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: Mrs. Tisdale and Mrs. J. H. Hollingsworth are sisters of Mrs. Rood.
+- citation: T000020
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

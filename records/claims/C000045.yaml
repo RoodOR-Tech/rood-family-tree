@@ -1,0 +1,18 @@
+id: C000045
+subject: F000001
+property: exists
+value: T. P. Rood and 'Angie' were husband and wife
+status: unverified
+evidence:
+- citation: T000015
+  information: secondary
+  evidence: direct
+  quote: DEAR ANGIE, DEAR WILLIE ... Your affectionate Husband and Father.
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: His wife was the daughter of Mr. Bartlett, an old citizen of Dubuque
+reasoning: The note is quoted by a friend who says he found it. The original has not been seen.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

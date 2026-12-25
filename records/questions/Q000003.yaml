@@ -4,8 +4,9 @@ status: open
 about:
 - E000003
 next_steps:
-- Dubuque newspapers from the 1878 bar banquet to February 1880, starting with January 1880.
-- Dubuque County probate and cemetery records.
+- Linwood Cemetery record or gravestone.
+- Coroner's or probate file, Dubuque County.
+notes: The newspapers give January 1, 1880 (C000039). Needs human review.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

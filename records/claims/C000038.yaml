@@ -1,0 +1,17 @@
+id: C000038
+subject: P000001
+property: affiliation
+value: Dubuque Lodge No. 9 A.O.U.W., Knights of Honor, Knights of Pythias, Iowa Legion of Honor,
+  and Dubuque Veteran Corps
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: Mr. Rood was a member of four different secret societies
+- citation: T000018
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

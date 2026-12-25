@@ -1,0 +1,16 @@
+id: C000051
+subject: P000011
+property: military_service
+value: First Lieutenant, 6th Iowa Cavalry, Jan. 31, 1863; Captain and Assistant Quartermaster
+  of Volunteers, May 10, 1864; resigned April 9, 1865
+status: unverified
+evidence:
+- citation: T000022
+  information: undetermined
+  evidence: direct
+  quote: 1 lt 6 Iowa cav 31 Jan 1863; capt a q m vols 10 May 1864; resd 9 Apr 1865.
+reasoning: Suggests that May 10, 1864 was the date of the new commission and May 31 (see T000005)
+  the date he left the regiment.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

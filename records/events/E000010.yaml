@@ -1,0 +1,11 @@
+id: E000010
+type: marriage
+label: Marriage of T. Palmer Rood and Angie Bartlett
+participants:
+- person: P000001
+  role: spouse
+- person: P000002
+  role: spouse
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

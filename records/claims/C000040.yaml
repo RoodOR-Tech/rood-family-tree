@@ -1,0 +1,13 @@
+id: C000040
+subject: E000003
+property: place
+value: Dubuque, Iowa, at his home on Main Street between 13th and 14th
+status: unverified
+evidence:
+- citation: T000015
+  information: secondary
+  evidence: direct
+  quote: he was removed to his residence on Main street, between 13th and 14th streets
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,18 @@
+id: C000059
+subject: E000012
+property: date
+value: January 18, 1880
+date_edtf: '1880-01-18'
+status: unverified
+evidence:
+- citation: T000021
+  information: secondary
+  evidence: direct
+  quote: In this city, Sunday, January 18th, 1880
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: died at 8 o'clock on Sunday evening
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

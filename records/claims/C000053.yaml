@@ -1,0 +1,14 @@
+id: C000053
+subject: P000004
+property: name
+value: John H. Bartlett
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: Mrs. Bartlett, widow of John H. Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
