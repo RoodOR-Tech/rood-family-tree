@@ -1,0 +1,20 @@
+id: H000015
+statement: Judge Simeon L. Rood of Elmira and Watkins was the father of T. Palmer Rood.
+status: open
+about:
+- P000001
+- P000012
+- T000041
+- T000016
+for:
+- He lived in or near Elmira in 1840.
+against:
+- S. L. Rood's daughter Hannah was born about February 5, 1840, by her age at death (T000041).
+  His wife could not also have had T. Palmer on July 31, 1840.
+- He stayed in Chemung and Schuyler Counties and was still a lawyer in 1879.
+test:
+- None needed unless the 1841 abstract proves wrong. A human should decide whether to close
+  this.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

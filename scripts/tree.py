@@ -5,7 +5,7 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 import archive as A
 
-W, H, GX, GY, M, TOP = 206, 124, 26, 84, 40, 118
+W, H, GX, GY, M, TOP = 206, 140, 26, 84, 40, 118
 MONTHS = "Jan. Feb. March April May June July Aug. Sept. Oct. Nov. Dec.".split()
 
 
