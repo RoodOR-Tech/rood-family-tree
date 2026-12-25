@@ -1,0 +1,26 @@
+id: A000001
+title: Administrator's notice, estate of Peleg Tallman
+description: Cropped newspaper clipping with a yellow search highlight.
+kind: clipping
+date_edtf: 1866-10~
+date_note: Notice is dated Oct 5, 1866; the issue date is unknown.
+persons:
+- P000001
+- P000009
+places:
+- L000001
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000001.png
+original_file_location: null
+acquisition: Supplied by the archive owner in a chat, 2026-12-25. Earlier history not recorded.
+digitization: Database screen capture; low resolution. Replace with a full-page image.
+format: image/png
+sha256: 38aaeea7ad76b084b02870de8baaa6ea93bcfdc058f451bd1c729c72d3f3068c
+rights: Undetermined; database terms may apply.
+transcription: transcriptions/A000001.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

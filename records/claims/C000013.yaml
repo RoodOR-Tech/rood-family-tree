@@ -1,0 +1,13 @@
+id: C000013
+subject: B000003
+property: exists
+value: John Bartlett was the father of Angie B. Rood
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: Her parents were Mr. and Mrs. John Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

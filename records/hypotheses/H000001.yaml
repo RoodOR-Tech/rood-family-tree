@@ -1,0 +1,21 @@
+id: H000001
+statement: The 1866 administrator, the cavalry lieutenant and Angie Rood's lawyer husband are
+  one man.
+status: open
+about:
+- P000001
+- T000001
+- T000002
+- T000003
+for:
+- Unusual matching name in all three.
+- All three connect to a law practice with a partner named Allison.
+against:
+- No clipping states the match outright.
+- The Rood in the firm name could be a relative.
+test:
+- Pension or compiled service file.
+- A biography, probate file or his own obituary covering both careers.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

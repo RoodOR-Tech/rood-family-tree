@@ -1,0 +1,9 @@
+id: B000002
+type: parent_child
+from: P000001
+to: P000003
+nature: unspecified
+description: T. Palmer Rood is parent of William A. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

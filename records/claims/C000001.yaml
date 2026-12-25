@@ -1,0 +1,20 @@
+id: C000001
+subject: P000001
+property: name
+value: T. Palmer Rood
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000001
+  information: undetermined
+  evidence: direct
+- citation: T000002
+  information: undetermined
+  evidence: direct
+- citation: T000003
+  information: secondary
+  evidence: direct
+reasoning: Expansion of the initial T. is unknown (Q000002).
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

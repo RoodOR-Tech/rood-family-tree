@@ -1,0 +1,13 @@
+id: C000015
+subject: B000005
+property: exists
+value: Mrs. H. F. Hetherington was a sister of Angie B. Rood
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: Mrs. H. F. Hetherington was a sister
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

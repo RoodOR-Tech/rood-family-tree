@@ -1,0 +1,17 @@
+id: H000002
+statement: The 6th Cavalry is the 6th Iowa Volunteer Cavalry.
+status: open
+about:
+- C000003
+- T000002
+for:
+- He was connected with a law office the obituary places in Dubuque.
+- Local people sending letters to the regiment suggests a locally raised unit.
+against:
+- The clipping names no state, and the U.S. Army also had a 6th Cavalry.
+test:
+- Iowa Adjutant General rosters.
+- Compiled service records and pension index.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

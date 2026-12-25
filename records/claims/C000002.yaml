@@ -1,0 +1,18 @@
+id: C000002
+subject: P000001
+property: occupation
+value: Lawyer in Dubuque
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: a Dubuque lawyer
+- citation: T000001
+  information: undetermined
+  evidence: indirect
+  quote: Allison, Crane & Rood, Att'ys.
+reasoning: T000001 names a Rood in the firm but does not say it is T. Palmer.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

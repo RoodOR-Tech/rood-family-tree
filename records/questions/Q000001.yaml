@@ -1,0 +1,14 @@
+id: Q000001
+question: Which newspaper, date and page did each clipping come from?
+status: open
+about:
+- T000001
+- T000002
+- T000003
+- T000004
+next_steps:
+- 'Owner: check the search history or saved links in the newspaper database.'
+- Save full-page images showing the masthead and date.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

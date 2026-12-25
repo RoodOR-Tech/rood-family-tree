@@ -1,0 +1,15 @@
+id: C000019
+subject: E000004
+property: date
+value: On or before October 5, 1866
+date_edtf: ../1866-10-05
+status: unverified
+evidence:
+- citation: T000001
+  information: undetermined
+  evidence: indirect
+  quote: Oct 5, 1866.
+reasoning: This is the date on the notice. Letters had already been issued.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

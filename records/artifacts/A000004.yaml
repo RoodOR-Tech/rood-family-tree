@@ -1,0 +1,23 @@
+id: A000004
+title: Petition on Third Street gutter
+description: Cropped newspaper clipping with a yellow search highlight.
+kind: clipping
+date_edtf: XXXX
+date_note: Undated.
+persons: []
+places: []
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000004.png
+original_file_location: null
+acquisition: Supplied by the archive owner in a chat, 2026-12-25. Earlier history not recorded.
+digitization: Database screen capture; low resolution. Replace with a full-page image.
+format: image/png
+sha256: 461abc04e67d05b4b28bf35eba748f157ae00028607202674a36fea20cbd1561
+rights: Undetermined; database terms may apply.
+transcription: transcriptions/A000004.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

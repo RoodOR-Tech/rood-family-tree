@@ -1,0 +1,9 @@
+id: B000001
+type: parent_child
+from: P000002
+to: P000003
+nature: unspecified
+description: Angie B. Rood is parent of William A. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

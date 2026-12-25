@@ -1,0 +1,9 @@
+id: B000004
+type: parent_child
+from: P000005
+to: P000002
+nature: unspecified
+description: Mrs. John Bartlett is parent of Angie B. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

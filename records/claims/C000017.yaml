@@ -1,0 +1,14 @@
+id: C000017
+subject: F000003
+property: exists
+value: H. F. Hetherington was married to Angie B. Rood's sister
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: indirect
+  quote: Mrs. H. F. Hetherington
+reasoning: Inferred from the form of her name.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

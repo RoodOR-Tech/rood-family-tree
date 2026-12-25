@@ -1,0 +1,34 @@
+id: A000003
+title: Mrs. Rood, Former Dubuquer, Succumbs
+description: Cropped newspaper clipping with a yellow search highlight.
+kind: clipping
+date_edtf: XXXX
+date_note: Undated. Issue date would fix the death date.
+persons:
+- P000002
+- P000001
+- P000003
+- P000004
+- P000005
+- P000006
+- P000007
+- P000008
+- P000010
+places:
+- L000001
+- L000002
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000003.png
+original_file_location: null
+acquisition: Supplied by the archive owner in a chat, 2026-12-25. Earlier history not recorded.
+digitization: Database screen capture; low resolution. Replace with a full-page image.
+format: image/png
+sha256: 241f5eb06715314de9c8cf54f77a6fabdc7395ff0f6d94f224882f80d27c880b
+rights: Undetermined; database terms may apply.
+transcription: transcriptions/A000003.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

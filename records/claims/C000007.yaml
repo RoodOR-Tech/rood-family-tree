@@ -1,0 +1,15 @@
+id: C000007
+subject: E000001
+property: date
+value: Aug. 9, 1846
+date_edtf: '1846-08-09'
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: She was born Aug. 9, 1846.
+reasoning: The year is slightly blurred.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,16 @@
+id: C000004
+subject: E000003
+property: date
+value: '1880'
+date_edtf: '1880'
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: after Mr. Rood's death in 1880
+reasoning: Stated many years later. The middle digits are blurred; 1880 is the best reading,
+  so check a sharper scan.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

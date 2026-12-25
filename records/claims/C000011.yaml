@@ -1,0 +1,13 @@
+id: C000011
+subject: B000001
+property: exists
+value: William A. Rood was the son of Angie B. Rood
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: her son, William A. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

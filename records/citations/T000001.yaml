@@ -1,0 +1,14 @@
+id: T000001
+source: S000001
+locator: Administrator's Notice, dated Oct 5, 1866
+artifacts:
+- A000001
+accessed: null
+missing:
+- newspaper title
+- issue date
+- page and column
+- database name and URL
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

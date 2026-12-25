@@ -1,0 +1,15 @@
+id: H000003
+statement: Senator Allison is William Boyd Allison of Dubuque, U.S. Senator from Iowa.
+status: open
+about:
+- P000010
+- B000007
+for:
+- A Dubuque lawyer named Allison who became a Senator fits him (background knowledge, not yet
+  sourced here).
+against: []
+test:
+- A biography or directory naming the firm Allison, Crane & Rood.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

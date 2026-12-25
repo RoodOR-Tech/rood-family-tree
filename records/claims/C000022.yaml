@@ -1,0 +1,13 @@
+id: C000022
+subject: F000002
+property: exists
+value: John Bartlett and Mrs. John Bartlett were a couple
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: Mr. and Mrs. John Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

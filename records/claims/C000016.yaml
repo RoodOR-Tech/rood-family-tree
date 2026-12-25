@@ -1,0 +1,14 @@
+id: C000016
+subject: B000006
+property: exists
+value: Clara Hetherington was a step-niece of Angie B. Rood
+status: unverified
+evidence:
+- citation: T000003
+  information: undetermined
+  evidence: direct
+  quote: her step-niece, Miss Clara Hetherington
+reasoning: Would fit a daughter of H. F. Hetherington by another marriage. Not stated.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

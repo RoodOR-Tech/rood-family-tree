@@ -1,0 +1,13 @@
+id: C000008
+subject: E000002
+property: place
+value: Portland, Oregon
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: died Saturday in Portland, Ore.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000014
+subject: B000004
+property: exists
+value: Mrs. John Bartlett was the mother of Angie B. Rood
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: Her parents were Mr. and Mrs. John Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

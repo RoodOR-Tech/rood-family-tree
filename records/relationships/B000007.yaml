@@ -1,0 +1,8 @@
+id: B000007
+type: associate
+from: P000010
+to: P000001
+description: Law partners
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

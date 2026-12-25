@@ -1,0 +1,15 @@
+id: C000006
+subject: P000002
+property: name
+value: Angie Bartlett
+name_type: birth
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: indirect
+  quote: Her parents were Mr. and Mrs. John Bartlett
+reasoning: Birth surname inferred from her parents' surname. B. may stand for Bartlett.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

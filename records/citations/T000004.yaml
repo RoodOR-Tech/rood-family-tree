@@ -1,0 +1,14 @@
+id: T000004
+source: S000004
+locator: Item beginning 'Petition of T. Palmer Rood'
+artifacts:
+- A000004
+accessed: null
+missing:
+- newspaper title
+- issue date
+- page and column
+- database name and URL
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

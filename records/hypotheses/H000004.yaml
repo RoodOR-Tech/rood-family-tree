@@ -1,0 +1,17 @@
+id: H000004
+statement: The Third Street petitioner is P000001.
+status: open
+about:
+- P000001
+- E000006
+- T000004
+for:
+- Same unusual name.
+against:
+- The clipping gives no city, date or occupation.
+test:
+- Identify the newspaper.
+- Dubuque council minutes naming Alderman Kingman; deeds on Third Street.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

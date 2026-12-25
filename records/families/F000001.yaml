@@ -1,0 +1,8 @@
+id: F000001
+label: Rood and Bartlett
+partners:
+- P000001
+- P000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

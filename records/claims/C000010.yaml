@@ -1,0 +1,13 @@
+id: C000010
+subject: F000001
+property: exists
+value: T. Palmer Rood and Angie B. Rood were married
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: She was the widow of T. Palmer Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

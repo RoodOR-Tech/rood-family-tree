@@ -1,0 +1,12 @@
+id: C000021
+subject: P000002
+property: affiliation
+value: Honorary member and former president, Dubuque Woman's Club
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

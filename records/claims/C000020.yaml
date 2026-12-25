@@ -1,0 +1,14 @@
+id: C000020
+subject: E000007
+property: date
+value: Ten years before the obituary
+date_edtf: XXXX
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: indirect
+  quote: Ten years ago she moved to Portland
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

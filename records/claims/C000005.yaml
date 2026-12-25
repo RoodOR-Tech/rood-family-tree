@@ -1,0 +1,13 @@
+id: C000005
+subject: P000002
+property: name
+value: Angie B. Rood
+name_type: married
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

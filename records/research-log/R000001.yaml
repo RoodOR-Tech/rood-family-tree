@@ -1,0 +1,19 @@
+id: R000001
+date: '2026-12-25'
+goal: Transcribe and extract claims from four supplied clippings
+searched:
+- media/A000001.png
+- media/A000002.png
+- media/A000003.png
+- media/A000004.png
+result: partial
+summary: All four read directly from enlarged images. Text legible. None shows a newspaper title
+  or issue date.
+about:
+- A000001
+- A000002
+- A000003
+- A000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,1192 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Family archive records",
+ "$defs": {
+  "person": {
+   "type": "object",
+   "required": [
+    "id",
+    "label",
+    "living",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[P][0-9]{6}$"
+    },
+    "label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "living": {
+     "enum": [
+      true,
+      false,
+      "unknown",
+      "presumed_deceased"
+     ]
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[P][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "family": {
+   "type": "object",
+   "required": [
+    "id",
+    "label",
+    "partners",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[F][0-9]{6}$"
+    },
+    "label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "partners": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[P][0-9]{6}$"
+     },
+     "minItems": 1
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[F][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "relationship": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "from",
+    "to",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[B][0-9]{6}$"
+    },
+    "type": {
+     "enum": [
+      "parent_child",
+      "sibling",
+      "step",
+      "guardian",
+      "associate",
+      "other"
+     ]
+    },
+    "from": {
+     "type": "string",
+     "pattern": "^[P][0-9]{6}$"
+    },
+    "to": {
+     "type": "string",
+     "pattern": "^[P][0-9]{6}$"
+    },
+    "nature": {
+     "enum": [
+      "biological",
+      "adoptive",
+      "foster",
+      "step",
+      "donor",
+      "unspecified"
+     ]
+    },
+    "description": {
+     "type": "string",
+     "minLength": 1
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[B][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "event": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "label",
+    "participants",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[E][0-9]{6}$"
+    },
+    "type": {
+     "type": "string",
+     "minLength": 1
+    },
+    "label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "participants": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "person",
+       "role"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "person": {
+        "type": "string",
+        "pattern": "^[P][0-9]{6}$"
+       },
+       "role": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "minItems": 0
+    },
+    "place": {
+     "type": "string",
+     "pattern": "^[L][0-9]{6}$"
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[E][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "place": {
+   "type": "object",
+   "required": [
+    "id",
+    "name",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[L][0-9]{6}$"
+    },
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "historical_names": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string",
+        "minLength": 1
+       },
+       "dates": {
+        "type": "string",
+        "pattern": "^(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?)(/(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?))?$"
+       }
+      }
+     },
+     "minItems": 0
+    },
+    "within": {
+     "type": "string",
+     "pattern": "^[L][0-9]{6}$"
+    },
+    "coordinates": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[L][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "type",
+    "class",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[S][0-9]{6}$"
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "type": {
+     "enum": [
+      "newspaper",
+      "census",
+      "vital",
+      "immigration",
+      "military",
+      "land",
+      "probate_court",
+      "religious",
+      "correspondence",
+      "photograph",
+      "oral_history",
+      "book",
+      "website",
+      "object",
+      "map",
+      "other"
+     ]
+    },
+    "class": {
+     "enum": [
+      "original",
+      "derivative",
+      "authored"
+     ]
+    },
+    "creator": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "publication": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "date_edtf": {
+     "type": "string",
+     "pattern": "^(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?)(/(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?))?$"
+    },
+    "repository": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "url": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[S][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "citation": {
+   "type": "object",
+   "required": [
+    "id",
+    "source",
+    "locator",
+    "artifacts",
+    "missing",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[T][0-9]{6}$"
+    },
+    "source": {
+     "type": "string",
+     "pattern": "^[S][0-9]{6}$"
+    },
+    "locator": {
+     "type": "string",
+     "minLength": 1
+    },
+    "artifacts": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[A][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "accessed": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "missing": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[T][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "artifact": {
+   "type": "object",
+   "required": [
+    "id",
+    "title",
+    "description",
+    "kind",
+    "date_edtf",
+    "persons",
+    "places",
+    "creator",
+    "original_owner",
+    "custodian",
+    "physical_location",
+    "digital_location",
+    "original_file_location",
+    "acquisition",
+    "digitization",
+    "format",
+    "sha256",
+    "rights",
+    "transcription",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[A][0-9]{6}$"
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "description": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kind": {
+     "enum": [
+      "photograph",
+      "document",
+      "letter",
+      "clipping",
+      "audio",
+      "video",
+      "map",
+      "heirloom",
+      "other"
+     ]
+    },
+    "date_edtf": {
+     "type": "string",
+     "pattern": "^(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?)(/(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?))?$"
+    },
+    "date_note": {
+     "type": "string",
+     "minLength": 1
+    },
+    "persons": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[P][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "places": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[L][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "creator": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "original_owner": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "custodian": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "physical_location": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "digital_location": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "original_file_location": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "acquisition": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "digitization": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "format": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "sha256": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "rights": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "transcription": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[A][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "claim": {
+   "type": "object",
+   "required": [
+    "id",
+    "subject",
+    "property",
+    "value",
+    "status",
+    "evidence",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[C][0-9]{6}$"
+    },
+    "subject": {
+     "type": "string",
+     "pattern": "^[PFBELA][0-9]{6}$"
+    },
+    "property": {
+     "type": "string",
+     "minLength": 1
+    },
+    "value": {
+     "type": "string",
+     "minLength": 1
+    },
+    "name_type": {
+     "enum": [
+      "birth",
+      "married",
+      "alias",
+      "variant",
+      "as_recorded"
+     ]
+    },
+    "date_edtf": {
+     "type": "string",
+     "pattern": "^(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?)(/(\\.\\.|[0-9X]{4}(-[0-9X]{2}){0,2}[?~%]?))?$"
+    },
+    "status": {
+     "enum": [
+      "established",
+      "probable",
+      "possible",
+      "unverified",
+      "disputed",
+      "disproven"
+     ]
+    },
+    "evidence": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "citation",
+       "information",
+       "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "citation": {
+        "type": "string",
+        "pattern": "^[T][0-9]{6}$"
+       },
+       "information": {
+        "enum": [
+         "primary",
+         "secondary",
+         "undetermined"
+        ]
+       },
+       "evidence": {
+        "enum": [
+         "direct",
+         "indirect",
+         "negative"
+        ]
+       },
+       "quote": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "minItems": 1
+    },
+    "reasoning": {
+     "type": "string",
+     "minLength": 1
+    },
+    "conclusion": {
+     "type": "string",
+     "pattern": "^[K][0-9]{6}$"
+    },
+    "review": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^human:.+"
+      },
+      "date": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     }
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[C][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "hypothesis": {
+   "type": "object",
+   "required": [
+    "id",
+    "statement",
+    "status",
+    "about",
+    "for",
+    "against",
+    "test",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[H][0-9]{6}$"
+    },
+    "statement": {
+     "type": "string",
+     "minLength": 1
+    },
+    "status": {
+     "enum": [
+      "open",
+      "supported",
+      "rejected"
+     ]
+    },
+    "about": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[PFBELSTACH][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "for": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "against": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "test": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "review": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^human:.+"
+      },
+      "date": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     }
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[H][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "conclusion": {
+   "type": "object",
+   "required": [
+    "id",
+    "statement",
+    "claims",
+    "reasoning",
+    "conflicts",
+    "research_scope",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[K][0-9]{6}$"
+    },
+    "statement": {
+     "type": "string",
+     "minLength": 1
+    },
+    "claims": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[C][0-9]{6}$"
+     },
+     "minItems": 1
+    },
+    "reasoning": {
+     "type": "string",
+     "minLength": 1
+    },
+    "conflicts": {
+     "type": "string",
+     "minLength": 1
+    },
+    "research_scope": {
+     "type": "string",
+     "minLength": 1
+    },
+    "review": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^human:.+"
+      },
+      "date": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      }
+     }
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[K][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "question": {
+   "type": "object",
+   "required": [
+    "id",
+    "question",
+    "status",
+    "about",
+    "next_steps",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[Q][0-9]{6}$"
+    },
+    "question": {
+     "type": "string",
+     "minLength": 1
+    },
+    "status": {
+     "enum": [
+      "open",
+      "answered",
+      "abandoned"
+     ]
+    },
+    "about": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[PFBELSTACH][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "next_steps": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "answered_by": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[CK][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[Q][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  },
+  "research": {
+   "type": "object",
+   "required": [
+    "id",
+    "date",
+    "goal",
+    "searched",
+    "result",
+    "summary",
+    "recorded"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[R][0-9]{6}$"
+    },
+    "date": {
+     "type": "string",
+     "minLength": 1
+    },
+    "goal": {
+     "type": "string",
+     "minLength": 1
+    },
+    "searched": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 0
+    },
+    "result": {
+     "enum": [
+      "found",
+      "partial",
+      "nothing_found",
+      "inaccessible"
+     ]
+    },
+    "summary": {
+     "type": "string",
+     "minLength": 1
+    },
+    "about": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^[PFBELSTACHQ][0-9]{6}$"
+     },
+     "minItems": 0
+    },
+    "notes": {
+     "type": "string",
+     "minLength": 1
+    },
+    "superseded_by": {
+     "type": "string",
+     "pattern": "^[R][0-9]{6}$"
+    },
+    "recorded": {
+     "type": "object",
+     "required": [
+      "by",
+      "date"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "by": {
+       "type": "string",
+       "pattern": "^(human|ai):.+"
+      },
+      "date": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    }
+   }
+  }
+ }
+}

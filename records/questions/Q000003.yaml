@@ -1,0 +1,11 @@
+id: Q000003
+question: When exactly did T. Palmer Rood die?
+status: open
+about:
+- E000003
+next_steps:
+- Dubuque newspapers for 1880.
+- Dubuque County probate and cemetery records.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

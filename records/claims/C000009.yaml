@@ -1,0 +1,15 @@
+id: C000009
+subject: E000002
+property: date
+value: Saturday before the obituary appeared
+date_edtf: XXXX
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: indirect
+  quote: died Saturday
+reasoning: Can be calculated once the issue date is known (Q000001).
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

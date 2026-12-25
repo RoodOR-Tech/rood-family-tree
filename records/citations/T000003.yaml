@@ -1,0 +1,14 @@
+id: T000003
+source: S000003
+locator: Mrs. Rood, Former Dubuquer, Succumbs
+artifacts:
+- A000003
+accessed: null
+missing:
+- newspaper title
+- issue date
+- page and column
+- database name and URL
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

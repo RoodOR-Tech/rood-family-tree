@@ -1,0 +1,21 @@
+id: C000018
+subject: B000007
+property: exists
+value: T. Palmer Rood and Senator Allison were law partners
+status: unverified
+evidence:
+- citation: T000003
+  information: secondary
+  evidence: direct
+  quote: a partner of the late Senator Allison
+- citation: T000001
+  information: undetermined
+  evidence: indirect
+  quote: Allison, Crane & Rood
+- citation: T000002
+  information: undetermined
+  evidence: indirect
+  quote: the office of Allison, Crane & Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

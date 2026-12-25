@@ -1,0 +1,9 @@
+id: E000005
+type: military
+label: Lieut. T. Palmer Rood leaves to rejoin his regiment
+participants:
+- person: P000001
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

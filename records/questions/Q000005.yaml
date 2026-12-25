@@ -1,0 +1,12 @@
+id: Q000005
+question: What were the given names of Mrs. John Bartlett and Mrs. H. F. Hetherington?
+status: open
+about:
+- P000005
+- P000006
+next_steps:
+- 1850 and 1860 census for the Bartlett household.
+- Marriage and cemetery records.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

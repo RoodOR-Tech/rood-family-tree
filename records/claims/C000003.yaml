@@ -1,0 +1,14 @@
+id: C000003
+subject: P000001
+property: military_service
+value: Lieutenant, 6th Cavalry
+status: unverified
+evidence:
+- citation: T000002
+  information: undetermined
+  evidence: direct
+  quote: Lieut. T. Palmer Rood of the 6th Cavalry
+reasoning: The clipping does not say whether this is an Iowa or a U.S. regiment (H000002).
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

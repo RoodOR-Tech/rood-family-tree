@@ -1,0 +1,24 @@
+id: A000002
+title: For the Sixth Cavalry
+description: Cropped newspaper clipping with a yellow search highlight.
+kind: clipping
+date_edtf: XXXX
+date_note: Undated. Printed on a Tuesday, since it calls Wednesday to-morrow.
+persons:
+- P000001
+places: []
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000002.png
+original_file_location: null
+acquisition: Supplied by the archive owner in a chat, 2026-12-25. Earlier history not recorded.
+digitization: Database screen capture; low resolution. Replace with a full-page image.
+format: image/png
+sha256: c73d7e4dcbbb970ceb27da49730a20dbc809ef5941943c96e3d232dd2d6dce62
+rights: Undetermined; database terms may apply.
+transcription: transcriptions/A000002.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
