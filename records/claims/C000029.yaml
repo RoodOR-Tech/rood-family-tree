@@ -1,0 +1,15 @@
+id: C000029
+subject: P000002
+property: residence
+value: Widow, 1323 Main Street, Dubuque, about February 1880
+status: unverified
+evidence:
+- citation: T000013
+  information: undetermined
+  evidence: direct
+  quote: Rood Mrs. T. P. widow, res. 1323 Main.
+reasoning: Entry names Mrs. T. P. Rood, not Angie. Matched by husband's initials and the same
+  address as in 1875-76. It assumes he had no other wife.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

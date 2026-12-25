@@ -1,0 +1,19 @@
+id: C000023
+subject: P000011
+property: name
+value: Tyler P. Rood
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000005
+  information: undetermined
+  evidence: direct
+- citation: T000006
+  information: undetermined
+  evidence: direct
+- citation: T000007
+  information: undetermined
+  evidence: direct
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

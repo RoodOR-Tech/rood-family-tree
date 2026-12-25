@@ -1,0 +1,10 @@
+id: T000012
+source: S000009
+locator: Page 190 or 191, 'Rood T. Palmer'
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

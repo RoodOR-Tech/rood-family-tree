@@ -1,0 +1,14 @@
+id: C000025
+subject: P000011
+property: birth_estimate
+value: Born about 1840 or 1841 in New York
+status: unverified
+evidence:
+- citation: T000005
+  information: undetermined
+  evidence: indirect
+  quote: Age 22. Residence Dubuque, nativity New York.
+reasoning: Calculated from age 22, assumed to be his age on joining in the winter of 1862-63.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

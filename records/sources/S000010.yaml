@@ -1,0 +1,14 @@
+id: S000010
+title: Dubuque City Directory for 1880
+type: book
+class: original
+creator: Ham & Carver, publishers
+publication: 'Dubuque: Herald Printing House. Preface dated Feb. 1, 1880.'
+date_edtf: 1880-02
+repository: Internet Archive
+url: https://archive.org/details/dubuquedirectory1868wolf
+notes: The Internet Archive catalogue wrongly gives the date as 1868 and the publisher as J.
+  M. Wolfe. The title page and preface say 1880.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -3,14 +3,14 @@ subject: E000003
 property: date
 value: '1880'
 date_edtf: '1880'
-status: unverified
+status: disputed
 evidence:
 - citation: T000003
   information: secondary
   evidence: direct
   quote: after Mr. Rood's death in 1880
-reasoning: Stated many years later. The middle digits are blurred; 1880 is the best reading,
-  so check a sharper scan.
+reasoning: 'Stated many years later. The middle digits are blurred; 1880 is the best reading,
+  so check a sharper scan. Compare C000030: he was already dead by about February 1, 1880.'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

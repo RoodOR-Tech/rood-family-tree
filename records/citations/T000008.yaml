@@ -1,0 +1,10 @@
+id: T000008
+source: S000007
+locator: Page 539, list of aldermen, 1867 and 1868
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

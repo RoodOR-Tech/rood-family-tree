@@ -1,12 +1,12 @@
 id: Q000002
-question: What does the T. in T. Palmer Rood stand for, and who were his parents?
+question: Does the T. in T. Palmer Rood stand for Tyler (H000005), and who were his parents?
 status: open
 about:
 - P000001
 next_steps:
-- Service and pension file.
-- 1850-1880 census.
-- Bar admission and probate records.
+- Service and pension file for Tyler P. Rood.
+- 1850 and 1860 census for a Tyler Rood born in New York about 1840-41.
+- Marriage, probate and gravestone records.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

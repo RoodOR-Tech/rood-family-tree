@@ -1,0 +1,18 @@
+id: H000006
+statement: Clipping A000004 is from a Dubuque newspaper of about 1867 to early 1869.
+status: open
+about:
+- A000004
+- S000004
+- E000006
+- T000008
+for:
+- The 1880 history lists M. Kingman as alderman only in 1867 and 1868.
+- The streets match Dubuque (see H000004).
+against:
+- The list may have gaps or errors, and the clipping gives no first name.
+test:
+- Search Dubuque council proceedings from April 1867 to April 1869.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

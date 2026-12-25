@@ -1,0 +1,20 @@
+id: C000030
+subject: E000003
+property: date
+value: Between the 1878 bar banquet and about February 1, 1880
+date_edtf: 1878/1880-02
+status: disputed
+evidence:
+- citation: T000013
+  information: undetermined
+  evidence: indirect
+  quote: Rood Mrs. T. P. widow
+- citation: T000011
+  information: secondary
+  evidence: indirect
+reasoning: He attended a banquet in 1878, and a directory with a preface dated Feb. 1, 1880
+  lists his wife as a widow. This agrees with the obituary's 1880 (C000004) only if he died
+  in January 1880. Otherwise the obituary year is wrong or misread.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

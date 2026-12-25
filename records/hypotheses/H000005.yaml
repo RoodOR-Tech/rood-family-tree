@@ -1,0 +1,24 @@
+id: H000005
+statement: T. Palmer Rood (P000001) is Tyler P. Rood of the 6th Iowa Cavalry.
+status: open
+about:
+- P000001
+- P000011
+- T000002
+- T000005
+- T000006
+- T000007
+for:
+- Same surname, and T. P. fits T. Palmer. A local history also calls the lawyer T. P. Rood.
+- 'Same rank and regiment number: the clipping has Lieut. T. Palmer Rood of the 6th Cavalry.'
+- 'Same town: the roster gives Dubuque, and the clipping connects him with the law office of
+  Allison, Crane & Rood.'
+- No other Rood was found in the 6th Iowa Cavalry pages of the roster.
+against:
+- No source found spells out Tyler Palmer Rood.
+test:
+- Pension or compiled service file.
+- A record giving his full name, such as probate, marriage, census or gravestone.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

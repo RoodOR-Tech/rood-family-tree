@@ -1,0 +1,13 @@
+id: C000027
+subject: P000001
+property: residence
+value: 1323 Main Street, Dubuque, 1875-76
+status: unverified
+evidence:
+- citation: T000012
+  information: undetermined
+  evidence: direct
+  quote: res 1323 Main
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

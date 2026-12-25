@@ -1,0 +1,10 @@
+id: T000013
+source: S000010
+locator: Page 188 or 189, 'Rood Mrs. T. P.'
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,11 @@
+id: T000014
+source: S000011
+locator: Whole entry
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- author
+- sources behind the entry were not checked
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
