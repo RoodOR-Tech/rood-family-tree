@@ -18,8 +18,8 @@ people:
   P000021: {row: 4, col: 6.5}
   P000018: {row: 5, col: 6, note: "Moved to Calais, Maine. Likely Aurelia's father, not proven (H000013)"}
   P000019: {row: 5, col: 7, note: "Of Belgrade, Maine. Likely Aurelia's mother, not proven"}
-  P000044: {row: 5, col: 3.5, note: "Likely Lydia A.'s father, not proven (H000019). Born Conn."}
-  P000045: {row: 5, col: 4.5, note: "Likely Lydia A.'s mother, not proven"}
+  P000044: {row: 5, col: 3.5, note: "Likely Lydia A.'s father (H000019). Perhaps born 1792, Montville, Conn. (H000020)"}
+  P000045: {row: 5, col: 4.5, note: "Likely Lydia A.'s mother. Perhaps Lydia Cook, born 1797"}
   P000036: {row: 6, col: 3, note: "Father of T. Palmer by strong inference (H000016)"}
   P000037: {row: 6, col: 4, note: "Mother by the same inference. Born in Connecticut"}
   P000038: {row: 7, col: 0}
@@ -46,4 +46,4 @@ inferred_children:
 - {parents: [P000007], child: P000008}
 gap: {row: 9, col: 4, text: "Link to the present-day family: not yet recorded", from: P000003}
 # P000012 and P000013 are the unnamed-parent placeholders, kept in records/ until a human decides.
-not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013]
+not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013, P000046, P000047, P000048, P000049]

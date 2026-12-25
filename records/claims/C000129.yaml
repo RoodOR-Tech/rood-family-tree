@@ -9,6 +9,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: Simeon; father; July 17, 1814 - Feb. 11, 1896
+- citation: T000047
+  information: secondary
+  evidence: direct
+  quote: Simeon 81 Feb. 11, 1896
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

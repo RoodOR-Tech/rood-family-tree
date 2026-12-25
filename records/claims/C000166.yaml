@@ -1,0 +1,15 @@
+id: C000166
+subject: E000045
+property: date
+value: January 15, 1815
+date_edtf: '1815-01-15'
+status: unverified
+evidence:
+- citation: T000048
+  information: secondary
+  evidence: direct
+  quote: Tyler Palmer, born March 4, 1792; married, Jan. 15, 1815, Lydia Cook, who died Sept.
+    20, 1873.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

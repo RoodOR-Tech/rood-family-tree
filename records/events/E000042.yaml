@@ -1,0 +1,9 @@
+id: E000042
+type: birth
+label: Birth of Tyler Palmer
+participants:
+- person: P000046
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

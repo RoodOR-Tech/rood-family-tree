@@ -12,6 +12,7 @@ about:
 - T000044
 - T000046
 - T000016
+- T000047
 for:
 - The 1850 household has Tyler P., aged 9, born in New York. T. Palmer Rood was born July 31,
   1840, so he was 9 on the census date of June 1.
@@ -26,10 +27,13 @@ for:
 against:
 - Neither census states relationships. No source seen names T. Palmer Rood of Dubuque as Simeon's
   son.
-- No 1870 or 1880 census entry for the couple has been found.
+- The couple were not found in 1880 at Brockport or on the pages read for Perry, so there is
+  still no census that states the relationships.
 test:
-- 'Obituary of Simeon Rood, Brockport, February 1896: it may name surviving children and his
-  own parents.'
+- The Brockport Republic for February 13 and 20, 1896 (Simeon) and August 30, 1894 (Lydia A.).
+  It is free at NYS Historic Newspapers, but the site refuses automated reading, so a person
+  must look.
+- The original books of the Daily-Fowler Funeral Home, Brockport.
 - Simeon Rood's probate file, Monroe County, 1896.
 - 1855 and 1865 New York State censuses, which state relationships and county of birth.
 recorded:

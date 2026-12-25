@@ -10,18 +10,24 @@ about:
 - T000043
 - T000044
 - T000045
+- P000046
+- P000047
+- H000020
 for:
 - Her eldest known son was named Tyler Palmer Rood.
 - Tyler and Lydia Palmer lived at Perry in 1870, where the Roods had lived in 1860.
 - 'All three were born in Connecticut, and the ages fit: Lydia Palmer was about 22 when Lydia
   A. was born.'
 - The mother would also share the name Lydia.
+- If the Perry couple are the Montville couple (H000020), they married January 15, 1815, which
+  fits a daughter born March 31, 1819.
 against:
 - No source seen gives Lydia A. Rood's maiden name.
 - The names could honour another relative.
 test:
 - Tyler Palmer's will or estate papers, Wyoming County, after 1870.
 - Death notice of Lydia A. Rood, Brockport, August 1894.
+- The Walter Palmer genealogy named under H000020.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

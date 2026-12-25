@@ -1,0 +1,9 @@
+id: B000034
+type: parent_child
+from: P000049
+to: P000046
+nature: unspecified
+description: Lucretia Tyler is parent of Tyler Palmer
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

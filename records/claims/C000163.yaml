@@ -1,0 +1,14 @@
+id: C000163
+subject: E000043
+property: date
+value: January 13, 1797
+date_edtf: '1797-01-13'
+status: unverified
+evidence:
+- citation: T000050
+  information: secondary
+  evidence: direct
+  quote: COOK, Lydia, [d. Rev. Rozel], b. Jan. 13, 1797; m. Tyler PALMER, [ ]
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

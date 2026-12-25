@@ -1,0 +1,27 @@
+id: H000020
+statement: Tyler Palmer and Lydia Palmer of Perry (P000044, P000045) were Tyler Palmer and Lydia
+  Cook of Montville, Connecticut (P000046, P000047).
+status: open
+about:
+- P000044
+- P000045
+- P000046
+- P000047
+- T000045
+- T000048
+- T000049
+- T000050
+for:
+- Same pair of names.
+- 'Both ages in the 1870 census fit exactly: he was 78 and she was 73.'
+- The Perry couple were born in Connecticut.
+against:
+- No source seen places the Montville couple at Perry.
+test:
+- 'Gravestones of Tyler and Lydia Palmer at Perry: the wife should have died September 20, 1873.'
+- Elmer Hall Palmer's genealogy of Walter Palmer's descendants, which lists this couple's children.
+  It can be borrowed from the Internet Archive with a free account. Look for a daughter Lydia
+  who married a Rood.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

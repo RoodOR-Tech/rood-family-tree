@@ -1,0 +1,13 @@
+id: C000161
+subject: E000041
+property: place
+value: Auburn, New York (the index says only 'Auburn')
+status: unverified
+evidence:
+- citation: T000047
+  information: secondary
+  evidence: direct
+  quote: Viola Auburn 36 Feb. 10, 1895 2/170
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

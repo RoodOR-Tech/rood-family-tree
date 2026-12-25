@@ -1,0 +1,11 @@
+id: E000045
+type: marriage
+label: Marriage of Tyler Palmer and Lydia Cook
+participants:
+- person: P000046
+  role: principal
+- person: P000047
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

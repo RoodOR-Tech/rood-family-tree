@@ -1,0 +1,10 @@
+id: T000048
+source: S000032
+locator: Entry 545, Lucretia Tyler; child 1578, Tyler Palmer
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'
