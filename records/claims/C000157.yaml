@@ -1,0 +1,13 @@
+id: C000157
+subject: P000045
+property: birthplace
+value: Connecticut
+status: unverified
+evidence:
+- citation: T000045
+  information: secondary
+  evidence: direct
+  quote: Palmer Lydia, 73, F, W, Conn.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

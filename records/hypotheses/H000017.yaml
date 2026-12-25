@@ -1,0 +1,26 @@
+id: H000017
+statement: Simeon Rood of Brockport (P000036) was the attorney Simeon Rood of Elmira (P000034).
+status: open
+about:
+- P000036
+- P000034
+- H000014
+- T000016
+- T000040
+- T000043
+for:
+- T. Palmer Rood was born at Elmira in 1840, son of a lawyer who left the law for farming (T000016).
+  The attorney was at Elmira in 1841 to 1845.
+- By 1850 this Simeon was a farmer, and the attorney is not in the lawyers' lists of 1851 to
+  1854.
+- He was 26 in 1840, old enough to practise.
+against:
+- No source seen says that the Brockport man had been a lawyer at Elmira. The link runs through
+  T. Palmer's biography.
+- It depends on the parentage hypothesis H000016.
+test:
+- Obituary, Brockport, February 1896.
+- Genesee County deed for his Oakfield farm, which may give his former home.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

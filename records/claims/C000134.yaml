@@ -1,0 +1,14 @@
+id: C000134
+subject: E000040
+property: date
+value: September 27, 1858
+date_edtf: '1858-09-27'
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Viola, dau. of Simeon & Lydia A.; Sept. 27, 1858 - Feb. 10, 1895
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

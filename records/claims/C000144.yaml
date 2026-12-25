@@ -1,0 +1,14 @@
+id: C000144
+subject: P000036
+property: residence
+value: Perry, Wyoming County, New York, 1860
+date_edtf: 1860-07
+status: unverified
+evidence:
+- citation: T000044
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood, Farmer
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

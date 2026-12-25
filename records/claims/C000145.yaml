@@ -1,0 +1,15 @@
+id: C000145
+subject: P000037
+property: birth_estimate
+value: About 1820, from age 30 in 1850. The gravestone date of March 31, 1819 would make her
+  31.
+date_edtf: 1820~
+status: disputed
+evidence:
+- citation: T000043
+  information: secondary
+  evidence: indirect
+  quote: Lydia A., 30, F, Ct.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

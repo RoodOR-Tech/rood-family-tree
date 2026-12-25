@@ -1,0 +1,17 @@
+id: C000142
+subject: P000036
+property: occupation
+value: Farmer
+status: unverified
+evidence:
+- citation: T000043
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood, 35, M, Farmer, 4,500, N.Y.
+- citation: T000044
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood, Farmer
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

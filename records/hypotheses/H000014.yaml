@@ -12,6 +12,9 @@ about:
 - T000040
 - T000041
 - T000042
+- P000036
+- H000016
+- H000017
 for:
 - T. Palmer Rood was born at Elmira in 1840, son of a lawyer who later farmed.
 - Simeon is the only Rood found among Elmira attorneys. He was living in Elmira village in August
@@ -20,15 +23,12 @@ for:
   Simeon L. was not a lawyer until about 1859. So they look like two men.
 - He is not in Livingston's lawyers' lists for 1851 to 1854, which fits a man who gave up the
   law.
+- A Simeon Rood, farmer, had a boy Tyler P. in his household at Oakfield, next to Alabama, in
+  1850 (H000016). If he is the attorney (H000017), this hypothesis holds.
 against:
-- No source seen names T. Palmer, or any Tyler, as his son.
-- Nothing seen puts him in the town of Alabama, Genesee County.
-- If Le Grand D. Rood was his son, the family was at Perry, Wyoming County, by 1862.
+- No source seen names T. Palmer Rood of Dubuque as the attorney's son.
 test:
-- Mona Rood, Rood/Roode/Rude Records of United States 1626-1999 (1999).
-- 1850 and 1855 census for Alabama (Genesee County) and Perry (Wyoming County).
-- Le Grand D. Rood's pension file, and the family-tree entry that names his parents.
-- Genesee and Wyoming County deeds.
+- Tests listed under H000016 and H000017.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

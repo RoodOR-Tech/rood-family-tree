@@ -1,0 +1,14 @@
+id: C000143
+subject: P000036
+property: residence
+value: Oakfield, Genesee County, New York, 1850
+date_edtf: '1850-08-29'
+status: unverified
+evidence:
+- citation: T000043
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood, 35, M, Farmer, 4,500, N.Y.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

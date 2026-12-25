@@ -1,0 +1,14 @@
+id: C000149
+subject: P000041
+property: residence
+value: Household of Simeon Rood, Perry, 1860
+date_edtf: 1860-07
+status: unverified
+evidence:
+- citation: T000044
+  information: secondary
+  evidence: direct
+  quote: Elmira
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

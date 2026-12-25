@@ -1,0 +1,37 @@
+id: H000016
+statement: Simeon Rood (P000036) and Lydia A. Rood (P000037) were the parents of T. Palmer Rood
+  (P000001).
+status: open
+about:
+- P000001
+- P000036
+- P000037
+- P000012
+- P000013
+- T000043
+- T000044
+- T000046
+- T000016
+for:
+- The 1850 household has Tyler P., aged 9, born in New York. T. Palmer Rood was born July 31,
+  1840, so he was 9 on the census date of June 1.
+- The 1860 household has the same family, and there the same son is written T. Palmer. That
+  is the name T. Palmer Rood used in Dubuque.
+- He has another name on record as Tyler Palmer Rood (T000022).
+- In 1850 they lived at Oakfield, next to the town of Alabama, where the 1880 history puts his
+  boyhood.
+- That history, from January 1880, says his father was living in New York State and was a farmer.
+  This Simeon farmed and lived until 1896.
+- No other Rood household with a Tyler or T. Palmer was found.
+against:
+- Neither census states relationships. No source seen names T. Palmer Rood of Dubuque as Simeon's
+  son.
+- No 1870 or 1880 census entry for the couple has been found.
+test:
+- 'Obituary of Simeon Rood, Brockport, February 1896: it may name surviving children and his
+  own parents.'
+- Simeon Rood's probate file, Monroe County, 1896.
+- 1855 and 1865 New York State censuses, which state relationships and county of birth.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

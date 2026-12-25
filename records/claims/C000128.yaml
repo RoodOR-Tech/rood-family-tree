@@ -1,0 +1,14 @@
+id: C000128
+subject: E000034
+property: date
+value: July 17, 1814
+date_edtf: '1814-07-17'
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Simeon; father; July 17, 1814 - Feb. 11, 1896
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

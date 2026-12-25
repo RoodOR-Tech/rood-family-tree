@@ -1,0 +1,9 @@
+id: B000029
+type: parent_child
+from: P000036
+to: P000038
+nature: unspecified
+description: Simeon Rood is parent of Louisa M. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

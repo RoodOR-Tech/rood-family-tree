@@ -1,0 +1,14 @@
+id: C000131
+subject: E000037
+property: date
+value: August 26, 1894
+date_edtf: '1894-08-26'
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Lydia A., wife of Simeon; mother; March 31, 1819 - Aug. 26, 1894
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

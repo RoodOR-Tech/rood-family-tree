@@ -1,0 +1,13 @@
+id: C000136
+subject: B000029
+property: exists
+value: Simeon Rood was the father of Louisa M. Rood
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Louisa M., dau. of Simeon & Lydia A.; July 25, 1844 - March 3, 1906
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

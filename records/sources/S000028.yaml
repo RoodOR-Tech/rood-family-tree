@@ -1,0 +1,13 @@
+id: S000028
+title: 1860 United States census, population schedule, Wyoming County, New York
+type: census
+class: original
+creator: William Bingham, assistant marshal
+publication: NARA microfilm M653
+date_edtf: '1860'
+repository: Internet Archive
+url: https://archive.org/details/populationschedu883unit
+notes: The census form for this year does not state how people in a household are related.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

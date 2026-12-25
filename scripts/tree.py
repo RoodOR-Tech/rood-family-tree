@@ -42,8 +42,8 @@ def main():
     if hidden: sys.exit(f"living or unknown, refusing to draw: {hidden}")
     parents = {}
     for r in data["relationship"].values():
-        if r["type"] == "parent_child": parents.setdefault(r["to"], set()).add(r["from"])
-    couples = {frozenset(f["partners"]) for f in data["family"].values()} | {frozenset(v) for v in parents.values() if len(v) == 2}
+        if r["type"] == "parent_child" and r["from"] in pos and r["to"] in pos: parents.setdefault(r["to"], set()).add(r["from"])
+    couples = {frozenset(f["partners"]) for f in data["family"].values() if set(f["partners"]) <= set(pos)} | {frozenset(v) for v in parents.values() if len(v) == 2}
     svg, mid = [], lambda p: pos[p][0] + W / 2
 
     def line(d, dash=False): svg.append(f'<path d="{d}" class="{"dash" if dash else "line"}"/>')
@@ -53,6 +53,7 @@ def main():
         line(f"M{x} {y0}V{y1-GY/2}H{mid(child)}V{y1}", dash)
     for c in couples:
         a, b = sorted(c, key=lambda p: pos[p][0]); line(f"M{pos[a][0]+W} {pos[a][1]+H/2}H{pos[b][0]}")
+    for a, b in {tuple(i["parents"]) for i in lay["inferred_children"] if len(i["parents"]) == 2} - {tuple(sorted(c, key=lambda p: pos[p][0])) for c in couples}: line(f"M{pos[a][0]+W} {pos[a][1]+H/2}H{pos[b][0]}", True)
     for i in lay["inferred_children"]: drop(i["parents"], i["child"], True)
     for child, ps in parents.items():
         ps = next((sorted(c) for c in couples if c & ps), sorted(ps)); drop(ps, child, False)
