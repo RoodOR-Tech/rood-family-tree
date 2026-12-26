@@ -1,0 +1,11 @@
+id: T000089
+source: S000065
+locator: Angie Rood, certificate number 2982
+artifacts:
+- A000017
+accessed: '2026-12-26'
+missing:
+- The death certificate was not examined, only the index entry.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,20 @@
+id: R000038
+date: '2026-12-26'
+goal: Find the year Angie Rood died
+searched:
+- 'FamilySearch, Oregon Death Index, screenshot from the owner: Angie Rood, August 28, 1937,
+  Portland, spouse Tyler Rood, certificate 2982'
+- 'Calendar: August 28, 1937 was a Saturday, the day the obituary gives'
+- 'Telegraph-Herald, August 30, 1937, pages 1, 2, 5, 7, 8 and 9: headlines read, obituary not
+  there. Google then refused more pages, so pages 3, 4, 6 and 10 to 12 were not seen'
+- The FamilySearch tree calls her Angie Nettie Bartlett. That is a user-made tree, so not used
+  as evidence
+result: found
+summary: Angie Rood died on Saturday, August 28, 1937, in Portland.
+about:
+- P000002
+- E000002
+- Q000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

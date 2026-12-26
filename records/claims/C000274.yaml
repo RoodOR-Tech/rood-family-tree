@@ -1,0 +1,13 @@
+id: C000274
+subject: P000001
+property: name
+value: Tyler Rood
+status: unverified
+evidence:
+- citation: T000089
+  information: secondary
+  evidence: direct
+  quote: Tyler Rood, Spouse
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

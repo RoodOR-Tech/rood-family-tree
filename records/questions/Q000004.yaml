@@ -4,14 +4,15 @@ status: open
 about:
 - E000002
 next_steps:
-- 'Oregon death index on FamilySearch: Angie Rood, Portland. Try 1935 to 1937 first.'
-- Find the database the clipping (A000003) came from. Its page there should show the date.
-- Check the Dubuque directories of 1925, 1927 and 1929 at cityofdubuque.advantage-preservation.com.
-  The site works only in a browser.
-- 'Telegraph-Herald, Google News Archive (nid aEyKTaVlRPYC): issues for 1935, 1936 and 1937
-  are there. Once the date is known, read the Sunday or Monday after the Saturday she died.'
+- Oregon death certificate 2982 of 1937, Portland. It should name her parents and say where
+  she was buried.
+- 'Telegraph-Herald, Google News Archive (nid aEyKTaVlRPYC): August 29, 1937, and pages 3, 4,
+  6 and 10 to 12 of August 30, then the following days, for the obituary and a burial notice.'
 - Linwood Cemetery, where her husband and mother were buried.
-- Dubuque cemetery records. The obituary only announces a planned burial.
+- Dubuque directories of 1925, 1927 and 1929 at cityofdubuque.advantage-preservation.com. The
+  site works only in a browser.
+notes: 'Date found on 2026-12-26: August 28, 1937, from the Oregon death index. The burial is
+  still open.'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

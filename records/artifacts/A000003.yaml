@@ -2,8 +2,9 @@ id: A000003
 title: Mrs. Rood, Former Dubuquer, Succumbs
 description: Cropped newspaper clipping with a yellow search highlight.
 kind: clipping
-date_edtf: XXXX
-date_note: Undated. Issue date would fix the death date.
+date_edtf: 1937-08~
+date_note: Undated. The Oregon death index gives August 28, 1937, a Saturday, so it was printed
+  within days of that. The issue has not been found.
 persons:
 - P000002
 - P000001
