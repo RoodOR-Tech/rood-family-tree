@@ -4,7 +4,11 @@ question: Is the 'Rood, William Allison' card in the Oregon State Library index 
 status: open
 about:
 - P000003
+- P000016
+- T000087
 next_steps:
+- A FamilySearch tree names the Portland man William Allison Rood, 1868-1953, which fits this
+  card.
 - Open https://digitalcollections.library.oregon.gov/nodes/view/281378 in a browser. It refused
   automated reading, so only the card's title has been seen.
 recorded:

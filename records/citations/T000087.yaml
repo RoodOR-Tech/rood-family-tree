@@ -1,0 +1,11 @@
+id: T000087
+source: S000064
+locator: Name and years, as shown on the 1910 census entry
+artifacts:
+- A000015
+accessed: '2026-12-26'
+missing:
+- The profile and the sources attached to it were not opened.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

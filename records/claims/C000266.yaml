@@ -1,0 +1,14 @@
+id: C000266
+subject: E000072
+property: date
+value: '1868'
+date_edtf: '1868'
+status: unverified
+evidence:
+- citation: T000087
+  information: secondary
+  evidence: direct
+  quote: William Allison Rood 1868–1953
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

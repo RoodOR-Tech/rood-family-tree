@@ -9,15 +9,24 @@ about:
 - P000069
 - T000085
 - A000014
+- T000086
+- T000087
+- A000015
 for:
 - Same name, and the obituary puts the son in Portland, Oregon.
 - He is the only William A. Rood in the volume.
 - His son was named John Bartlett Rood (John B. in the 1910 census index, in full in the son's
   obituary). Bartlett was Angie's maiden name, and her father was John H. Bartlett.
+- His middle name was Allison. Angie's obituary says her husband was a law partner of the late
+  Senator Allison, that is William B. Allison of Dubuque.
+- His wife and two daughters were born in Iowa, the elder girl about 1896, so the family came
+  from there.
+- Born in 1868, he fits a couple who married in January 1865.
 against:
 - The directory gives no parents or birthplace.
 - Angie is not listed at that address, though she may have moved there later.
-- No source seen yet gives this man's birthplace or parents.
+- No source seen states his own birthplace or his parents.
+- The name Allison and the birth year come from a family tree that anyone can edit.
 test:
 - '1910 census, Portland Ward 8, district 209: his birthplace should be Iowa and his father''s
   New York. His mother''s should match Angie''s.'

@@ -1,0 +1,14 @@
+id: C000260
+subject: P000073
+property: birth_estimate
+value: About 1871, from age in 1910
+date_edtf: 1871~
+status: unverified
+evidence:
+- citation: T000086
+  information: secondary
+  evidence: indirect
+  quote: Kate L Rood, Wife, F, 39, Iowa
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,12 @@
+id: T000086
+source: S000063
+locator: 'William A Rood''s household: wife and children'
+artifacts:
+- A000015
+accessed: '2026-12-26'
+missing:
+- William A. Rood's own age and birthplace were not in the screenshot.
+- The census page was not examined.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

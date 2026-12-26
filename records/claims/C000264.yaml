@@ -1,0 +1,14 @@
+id: C000264
+subject: P000075
+property: birth_estimate
+value: About 1896, from age in 1910
+date_edtf: 1896~
+status: unverified
+evidence:
+- citation: T000086
+  information: secondary
+  evidence: indirect
+  quote: Dorthy L Rood, Daughter, F, 14, Iowa
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
