@@ -1,0 +1,25 @@
+id: A000011
+title: 'Brockport Republic, Sept. 20, 1923: obituary of Benjamin F. Rood'
+description: Full page 1 of the Brockport Republic, 1923-09-20. The transcription covers only
+  the Rood obituary and card of thanks.
+kind: document
+date_edtf: '1923-09-20'
+persons:
+- P000052
+places: []
+creator: Brockport Republic
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000011.pdf
+original_file_location: https://nyshistoricnewspapers.org/
+acquisition: Downloaded from NYS Historic Newspapers by the archive's owner and supplied 2026-12-26.
+digitization: Scan of microfilm. The transcription was made by AI from the image and needs human
+  proofreading.
+format: application/pdf
+sha256: b4985cbacaac3d34ff02d35f8dcab093d534b4ecc6cce51b84ed04930b5a7b39
+rights: Published before 1931; public domain in the United States.
+transcription: transcriptions/A000011.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

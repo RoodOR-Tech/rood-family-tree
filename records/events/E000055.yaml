@@ -1,0 +1,9 @@
+id: E000055
+type: birth
+label: Birth of Benjamin F. Rood
+participants:
+- person: P000052
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,18 @@
+id: C000206
+subject: E000055
+property: date
+value: About 1846, by his age at death
+date_edtf: 1846~
+status: unverified
+evidence:
+- citation: T000063
+  information: secondary
+  evidence: indirect
+  quote: He was 77 years of age
+- citation: T000054
+  information: secondary
+  evidence: indirect
+  quote: Benjamin F., 9, child, in the household of Rockwell Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

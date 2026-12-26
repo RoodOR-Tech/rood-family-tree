@@ -1,0 +1,14 @@
+id: C000205
+subject: E000054
+property: date
+value: Friday, September 14, 1923
+date_edtf: '1923-09-14'
+status: unverified
+evidence:
+- citation: T000063
+  information: primary
+  evidence: indirect
+  quote: The death of Benjamin F. Rood, a Civil War veteran, of Brockport, occurred Friday morning
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

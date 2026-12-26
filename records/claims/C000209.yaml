@@ -1,0 +1,13 @@
+id: C000209
+subject: P000052
+property: name
+value: Benjamin F. Rood
+status: unverified
+evidence:
+- citation: T000063
+  information: secondary
+  evidence: direct
+  quote: The death of Benjamin F. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
