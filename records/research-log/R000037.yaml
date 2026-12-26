@@ -1,0 +1,21 @@
+id: R000037
+date: '2026-12-26'
+goal: Find the year Angie Rood died
+searched:
+- 'Lead from another AI tool, screenshot from the owner: Angie, Palmer''s widow, in the 1925
+  Dubuque directory at Clara Hetherington''s address, and absent in 1927 and 1929. That would
+  put her death about 1935 to 1937. Not checked, so not used as evidence'
+- 'City of Dubuque digital archive: refused automated loading'
+- 'Google News Archive, Telegraph-Herald: sample issues of June 1935, 1936 and 1937 exist. Not
+  read'
+- 'Web search for a burial at Linwood Cemetery: nothing'
+result: partial
+summary: A likely window of 1935 to 1937, resting on directories not yet seen. The newspaper
+  for those years is online but cannot be searched by word.
+about:
+- P000002
+- P000008
+- Q000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
