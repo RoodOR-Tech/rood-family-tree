@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2340" width="2490" height="2340"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1522.0 1084.0H1548.0" class="line"/>
-<path d="M1058.0 188.0H1084.0" class="line"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2340" width="2490" height="2340"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1754.0 860.0H1780.0" class="line"/>
 <path d="M942 1532.0H968" class="line"/>
+<path d="M1522.0 1084.0H1548.0" class="line"/>
+<path d="M1522.0 1532.0H1548.0" class="line"/>
+<path d="M1058.0 188.0H1084.0" class="line"/>
+<path d="M710 1084.0H736" class="line"/>
+<path d="M1174 412.0H1200" class="line"/>
+<path d="M1058.0 1756.0H1084.0" class="line"/>
+<path d="M1174 636.0H1200" class="line"/>
 <path d="M2218.0 1756.0H2244.0" class="line"/>
 <path d="M1290.0 860.0H1316.0" class="line"/>
-<path d="M1638 1308.0H1664" class="line"/>
-<path d="M1058.0 1756.0H1084.0" class="line"/>
-<path d="M1174 412.0H1200" class="line"/>
-<path d="M1522.0 1532.0H1548.0" class="line"/>
-<path d="M1174 636.0H1200" class="line"/>
-<path d="M710 1084.0H736" class="line"/>
 <path d="M1522.0 1756.0H1548.0" class="line"/>
-<path d="M1754.0 860.0H1780.0" class="line"/>
+<path d="M1638 1308.0H1664" class="line"/>
 <path d="M1058.0 1308.0H1084.0" class="dash"/>
 <path d="M1071.0 1308.0V1420.0H1071.0V1462" class="dash"/>
 <path d="M1651.0 1308.0V1420.0H1651.0V1462" class="dash"/>
@@ -211,6 +211,6 @@
 <rect x="2244.0" y="1910" width="206" height="140" rx="6" class="card"/>
 <text x="2256.0" y="1934" class="n">Clara Hetherington</text>
 <text x="2256.0" y="1955" class="f">Step-niece of Angie</text>
-<text x="40" y="2268" class="f">Solid line: stated in a source. Dashed line or card: inferred or missing. A question mark means sources disagree.</text>
+<text x="40" y="2268" class="f">Solid line: stated in a source, or accepted by the owner. Dashed line or card: inferred or missing. A question mark means sources disagree.</text>
 <text x="40" y="2288" class="f">No fact here has had human review yet.</text>
 <text x="40" y="2308" class="f">Not placed yet: Goulden Rood; Elmira Rood; Minnie Rood; Marshall Rood; Elmendorf Rood of Brooklyn; Harvey Rood of Michigan; B. F. Rood of Sweden, New York; Jeanette Rood (Mrs. Ellis) of Wisconsin; Matilda Taylor (Mrs. Thomas Vincent, then Mrs. Rockwell Rood); Marcus Rood of Dix, New York; Helen Burpee (Mrs. Benjamin F. Rood)</text></svg>

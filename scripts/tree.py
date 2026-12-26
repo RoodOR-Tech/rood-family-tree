@@ -80,7 +80,7 @@ def main():
     off = [p for p in data["person"] if p not in pos and p not in lay["not_family"] and not A.is_private(p, data)]
     right = max(x for x, _ in pos.values()) + W + M
     bottom = max([y for _, y in pos.values()] + ([TOP + g["row"] * (H + GY) - 40] if g else [])) + H + 34
-    foot = ["Solid line: stated in a source. Dashed line or card: inferred or missing. A question mark means sources disagree.",
+    foot = ["Solid line: stated in a source, or accepted by the owner. Dashed line or card: inferred or missing. A question mark means sources disagree.",
             "No fact here has had human review yet." if not any(c.get("review") for c in data["claim"].values()) else "See the claim records for review status."]
     if off: foot.append("Not placed yet: " + "; ".join(data["person"][p]["label"] for p in off))
     for n, t in enumerate(foot): svg.append(f'<text x="{M}" y="{bottom+n*20}" class="f">{escape(t)}</text>')
