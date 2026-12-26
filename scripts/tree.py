@@ -55,7 +55,9 @@ def main():
         a, b = sorted(c, key=lambda p: pos[p][0]); line(f"M{pos[a][0]+W} {pos[a][1]+H/2}H{pos[b][0]}")
     for a, b in {tuple(i["parents"]) for i in lay["inferred_children"] if len(i["parents"]) == 2} - {tuple(sorted(c, key=lambda p: pos[p][0])) for c in couples}: line(f"M{pos[a][0]+W} {pos[a][1]+H/2}H{pos[b][0]}", True)
     for i in lay["inferred_children"]: drop(i["parents"], i["child"], True)
+    weak = {i["child"] for i in lay["inferred_children"]}
     for child, ps in parents.items():
+        if child in weak: continue
         ps = next((sorted(c) for c in couples if c & ps), sorted(ps)); drop(ps, child, False)
     g = lay.get("gap")
     if g:
@@ -80,7 +82,7 @@ def main():
     off = [p for p in data["person"] if p not in pos and p not in lay["not_family"] and not A.is_private(p, data)]
     right = max(x for x, _ in pos.values()) + W + M
     bottom = max([y for _, y in pos.values()] + ([TOP + g["row"] * (H + GY) - 40] if g else [])) + H + 34
-    foot = ["Solid line: stated in a source, or accepted by the owner. Dashed line or card: inferred or missing. A question mark means sources disagree.",
+    foot = ["Solid line: stated in a source, or accepted by the owner. Dashed line or card: inferred, weakly sourced or missing. A question mark means sources disagree.",
             "No fact here has had human review yet." if not any(c.get("review") for c in data["claim"].values()) else "See the claim records for review status."]
     if off: foot += textwrap.wrap("Not placed yet: " + "; ".join(data["person"][p]["label"] for p in off), int((right - 2 * M) / 7))
     for n, t in enumerate(foot): svg.append(f'<text x="{M}" y="{bottom+n*20}" class="f">{escape(t)}</text>')
