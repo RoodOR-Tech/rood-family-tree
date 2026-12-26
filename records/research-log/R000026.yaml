@@ -1,0 +1,21 @@
+id: R000026
+date: '2026-12-26'
+goal: Find out where Benjamin F. Rood of Sweden came from, through his army record
+searched:
+- 1890 veterans' schedule, Sweden, New York, supplied by the owner
+- State roster of the 107th New York Infantry, pages 93 and 132
+- New York State Military Museum history of the 107th
+- 1879 history, Town of Dix soldier list, machine-read text and page image of page 611
+- '1855 census of Dix for Ladow: one household, with Judge Simeon L. Rood'
+- '1880 census microfilm, Monroe County, reel 862: the Sweden pages were located, frames 261
+  to 344, but not read'
+result: found
+summary: Benjamin of Sweden served in a company with many men from Dix and enlisted beside a
+  William W. Ladow. This supports his being Rockwell's son from Dix. No record seen names his
+  parents.
+about:
+- P000052
+- H000021
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

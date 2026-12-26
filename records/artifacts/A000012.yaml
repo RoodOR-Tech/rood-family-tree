@@ -1,0 +1,26 @@
+id: A000012
+title: '1890 veterans'' schedule, Sweden, New York: Benjamin F. Rood'
+description: Page 1 of the 1890 census special schedule of surviving soldiers, Enumeration District
+  71, Sweden, Monroe County, New York. The transcription covers only line 12. The PDF's second
+  page is FamilySearch's citation.
+kind: document
+date_edtf: 1890-06
+persons:
+- P000052
+places: []
+creator: United States Census Office; Byron C. Ketcham, enumerator
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000012.pdf
+original_file_location: https://www.familysearch.org/ark:/61903/3:1:939V-55S6-B6
+acquisition: Downloaded from FamilySearch by the archive's owner and supplied 2026-12-26.
+digitization: Scan of microfilm. The transcription was made by AI from the image and needs human
+  proofreading.
+format: application/pdf
+sha256: 2b60d574eab90a94646c521a1252b30b2ec57283cdd1c5700db55580eab6eff8
+rights: United States government record; public domain.
+transcription: transcriptions/A000012.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

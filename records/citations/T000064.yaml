@@ -1,0 +1,10 @@
+id: T000064
+source: S000049
+locator: Enumeration District 71, page 1, line 12
+artifacts:
+- A000012
+accessed: '2026-12-26'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
