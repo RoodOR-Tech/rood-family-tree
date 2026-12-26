@@ -1,0 +1,23 @@
+id: C000195
+subject: B000044
+property: exists
+value: Lydia A. Rood was the mother of T. Palmer Rood
+status: unverified
+evidence:
+- citation: T000052
+  information: undetermined
+  evidence: direct
+  quote: another, Tyler P., lived to be nearly 40, and was a law partner of Senator Allison
+    in Dubuque, Iowa.
+- citation: T000043
+  information: secondary
+  evidence: indirect
+  quote: Tyler P.
+- citation: T000044
+  information: secondary
+  evidence: indirect
+  quote: T. Palmer
+conclusion: K000001
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

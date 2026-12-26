@@ -1,0 +1,25 @@
+id: K000001
+statement: T. Palmer Rood (P000001) was the son of Simeon Rood (P000036) and Lydia A. Palmer
+  (P000037).
+claims:
+- C000194
+- C000195
+reasoning: Lydia's obituary of August 1894 names a son Tyler P. who was a law partner of Senator
+  Allison in Dubuque and lived to be nearly 40. T. Palmer Rood was a member of Allison, Crane
+  & Rood in Dubuque and died at 39. He is also on record as Tyler Palmer Rood. The 1850 and
+  1860 censuses, made long before, put a Tyler P., then T. Palmer, of the right age in the household
+  of Simeon and Lydia A. Rood. The 1880 county history says his father was a New York lawyer
+  who left the law for farming because of poor health. Simeon's obituary of 1896 says the same
+  of Simeon. Palmer was his mother's birth name.
+conflicts: None about the parentage. The obituary calls him Tyler P., while he usually signed
+  T. Palmer. The two obituaries disagree about when Simeon began practising law at Elmira, which
+  does not affect this conclusion.
+research_scope: 'Censuses of 1850, 1860 and 1870, gravestone and funeral indexes, both parents''
+  obituaries, New York legal registers and Dubuque histories. Simeon''s probate file and the
+  1855 and 1865 state censuses were not examined. The obituary''s informant is not named. Suggested
+  status: probable.'
+notes: Drafted by AI. The archive's owner accepted the parents on 2026-12-26. The review block,
+  and the status of the two claims, wait for the owner's name.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

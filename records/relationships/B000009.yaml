@@ -4,6 +4,7 @@ from: P000013
 to: P000001
 nature: unspecified
 description: Unnamed mother of T. Palmer Rood
+superseded_by: B000044
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

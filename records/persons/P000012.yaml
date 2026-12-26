@@ -1,6 +1,8 @@
 id: P000012
 label: Father of T. Palmer Rood (name unknown)
 living: presumed_deceased
+superseded_by: P000036
+notes: Placeholder. The archive's owner accepted P000036 as this person on 2026-12-26.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

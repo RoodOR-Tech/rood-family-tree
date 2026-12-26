@@ -1,6 +1,6 @@
 id: Q000002
 question: Who were T. Palmer Rood's parents?
-status: open
+status: answered
 about:
 - P000001
 - P000012
@@ -12,7 +12,9 @@ about:
 - H000016
 - H000019
 next_steps:
-- Lydia A. Rood's obituary answers this. A human should decide whether to accept H000016.
+- Sign the review of K000001.
+answered_by:
+- K000001
 recorded:
   by: ai:claude-code
   date: '2026-12-25'
