@@ -1,0 +1,13 @@
+id: C000252
+subject: B000059
+property: exists
+value: Kate L. Rood was the mother of John Bartlett Rood, Sr.
+status: unverified
+evidence:
+- citation: T000085
+  information: secondary
+  evidence: direct
+  quote: 'John B Rood; Relationship to Head: Son; Parents Kate L Rood, William A Rood'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

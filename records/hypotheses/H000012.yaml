@@ -6,15 +6,23 @@ about:
 - P000016
 - T000023
 - T000003
+- P000069
+- T000085
+- A000014
 for:
 - Same name, and the obituary puts the son in Portland, Oregon.
 - He is the only William A. Rood in the volume.
+- His son was named John Bartlett Rood (John B. in the 1910 census index, in full in the son's
+  obituary). Bartlett was Angie's maiden name, and her father was John H. Bartlett.
 against:
 - The directory gives no parents or birthplace.
 - Angie is not listed at that address, though she may have moved there later.
+- No source seen yet gives this man's birthplace or parents.
 test:
-- '1920 census for 44 E. 30th St. North, Portland: birthplace should be Iowa.'
-- Later Portland directories, for Angie at the same address.
+- '1910 census, Portland Ward 8, district 209: his birthplace should be Iowa and his father''s
+  New York. His mother''s should match Angie''s.'
+- 1900 and 1920 censuses, in case Angie lived with him.
+- His death certificate or obituary.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

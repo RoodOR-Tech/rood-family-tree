@@ -1,0 +1,9 @@
+id: B000061
+type: parent_child
+from: P000073
+to: P000074
+nature: unspecified
+description: Kate L. Rood is mother of Marjorie L. Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

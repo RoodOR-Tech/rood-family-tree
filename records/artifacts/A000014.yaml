@@ -1,0 +1,28 @@
+id: A000014
+title: 'FamilySearch index entry: John B Rood, 1910 census, Portland'
+description: Phone screenshot of a FamilySearch results list. The first entry is John B Rood
+  in 1910. A second entry, John Rood in 1920, is cut off.
+kind: document
+date_edtf: '1910'
+persons:
+- P000069
+- P000016
+- P000073
+- P000074
+- P000075
+places: []
+creator: FamilySearch
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000014.jpg
+original_file_location: null
+acquisition: Supplied by the archive's owner, 2026-12-26.
+digitization: Screenshot. The transcription was made by AI from the image and needs human proofreading.
+format: image/jpeg
+sha256: dfbcdbe7aa8fc9ac11d59c3a1d6a78524e7eb9a2aa3081ad2f69bdd5afd06843
+rights: FamilySearch index of a public-domain census. Keep private.
+transcription: transcriptions/A000014.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

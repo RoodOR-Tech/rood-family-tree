@@ -1,0 +1,9 @@
+id: B000058
+type: parent_child
+from: P000016
+to: P000069
+nature: unspecified
+description: William A. Rood of Portland is father of John Bartlett Rood, Sr.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
