@@ -1,0 +1,27 @@
+id: R000036
+date: '2026-12-26'
+goal: Find and read the soldier's pension file
+searched:
+- 'FamilySearch pension index, screenshots from the owner: Simeon Rood, Connecticut, pension
+  number S. 43964, ''Middlesex, Connecticut''. Pages not yet seen, so not yet matched to P000055'
+- 'Same results list: Simeon Rood, ''Bergen, New Jersey'', not opened. Simeon L Rood, ''New
+  Hampshire'', is probably the Elmira official who certified other men''s papers'
+- 'National Archives pension files, copy published by the Smithsonian on Hugging Face (RevolutionCrossroads/nara_revolutionary_war_pension_files):
+  all titles searched. No Rood file; the set lacks 84 rolls, and almost all names from Rob to
+  Row are missing'
+- 'Same copy, names on pages. File R. 5923, Walter Kimble, page 29, machine-read: Alice M. Weeks
+  of the Allegan, Michigan, DAR chapter wrote on April 3, 1914 for the records of ''Eli Rood
+  (Rude) of Conn.'' and ''Simeon Rood - Dato, N.Y.'', probably Cato'
+- 'Same copy. File W. 10068, William Graham, page 16, machine-read: a Simeon Rude of Saratoga
+  Springs, aged 74 in March 1838, had been at a wedding at Deerfield, Massachusetts, in 1782.
+  A different man from the soldier, who died about 1822'
+result: partial
+summary: A pension file number is found, S. 43964, but the file has not been read. It is not
+  in the National Archives' online set.
+about:
+- P000055
+- Q000012
+- H000023
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
