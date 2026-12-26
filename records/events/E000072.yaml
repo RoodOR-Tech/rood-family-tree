@@ -2,7 +2,7 @@ id: E000072
 type: birth
 label: Birth of William Allison Rood
 participants:
-- person: P000016
+- person: P000003
   role: principal
 recorded:
   by: ai:claude-code

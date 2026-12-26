@@ -1,9 +1,9 @@
 id: B000062
 type: parent_child
-from: P000016
+from: P000003
 to: P000075
 nature: unspecified
-description: William A. Rood of Portland is father of Dorothy L. Rood
+description: William Allison Rood is father of Dorothy L. Rood
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

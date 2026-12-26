@@ -8,6 +8,7 @@ evidence:
   information: secondary
   evidence: direct
   quote: Birth 1869 Estimated Iowa
+conclusion: K000005
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

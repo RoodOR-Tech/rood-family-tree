@@ -1,9 +1,9 @@
 id: B000060
 type: parent_child
-from: P000016
+from: P000003
 to: P000074
 nature: unspecified
-description: William A. Rood of Portland is father of Marjorie L. Rood
+description: William Allison Rood is father of Marjorie L. Rood
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

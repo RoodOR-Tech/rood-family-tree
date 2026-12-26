@@ -1,14 +1,15 @@
 id: Q000013
 question: Who were the parents of John B. Rood, Sr. of Portland, Oregon?
-status: open
+status: answered
 about:
 - P000069
 - P000003
 - H000027
 next_steps:
-- 'Answered as far as the 1910 census index goes: William A. and Kate L. Rood (P000016 and P000073).
-  A human should confirm.'
-- 'What remains is whether that William A. was Angie''s son: see H000012.'
+- 'Answered, subject to the owner''s signature: William Allison Rood and Kate L. Rood. See K000005.'
+- His birth entry, Douglas County Record of Births, November 1903, would confirm it.
+answered_by:
+- K000005
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

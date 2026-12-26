@@ -1,9 +1,9 @@
 id: P000016
 label: William Allison Rood (Portland Water Bureau accountant)
 living: presumed_deceased
-notes: 'Kept separate from P000003 until a human approves the match (H000012). His wife Kate
-  L. and daughter Marjorie are in both the 1910 census index and the 1920 directory. Presumed
-  deceased: a married man in 1910.'
+notes: The archive's owner accepted on 2026-12-26 that this was P000003. See K000005. Claims
+  made before that stay under this number.
+superseded_by: P000003
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

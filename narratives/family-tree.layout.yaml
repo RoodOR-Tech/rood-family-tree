@@ -41,16 +41,15 @@ people:
   P000015: {row: 7, col: 7.5}
   P000006: {row: 7, col: 8.5, note: May be Mrs. Tisdale remarried (H000010)}
   P000007: {row: 7, col: 9.5}
-  P000003: {row: 8, col: 4, note: Son of Angie. In Portland when she died}
+  P000003: {row: 8, col: 4, note: "Accountant, Portland Water Bureau, 1920. Two records, one man: K000005"}
   P000008: {row: 8, col: 9.5, note: Step-niece of Angie}
-  P000016: {row: 10, col: 4, note: "Very likely Angie's son (H000012)"}
-  P000073: {row: 10, col: 5}
-  P000074: {row: 11, col: 2}
-  P000075: {row: 11, col: 3}
-  P000069: {row: 11, col: 4.5}
-  P000072: {row: 11, col: 5.5, note: "Married 1925. Julia in the 1956 directory. Likely John B., Jr.'s mother, not stated"}
-  P000070: {row: 12, col: 5, note: "Patternmaker, Portland, 1956"}
-  P000071: {row: 12, col: 6}
+  P000073: {row: 8, col: 5}
+  P000074: {row: 9, col: 2}
+  P000075: {row: 9, col: 3}
+  P000069: {row: 9, col: 4.5}
+  P000072: {row: 9, col: 5.5, note: "Married 1925. Julia in the 1956 directory. Likely John B., Jr.'s mother, not stated"}
+  P000070: {row: 10, col: 5, note: "Patternmaker, Portland, 1956"}
+  P000071: {row: 10, col: 6}
 # Relationships drawn dashed: inferred, or stated only in a weak source. The soldier (P000055)
 # as father of Rockwell and Damaris rests mainly on one blog; dashed at the owner's request.
 inferred_children:
@@ -61,7 +60,7 @@ inferred_children:
 - {parents: [P000018, P000019], child: P000005}
 - {parents: [P000004, P000005], child: P000006}
 - {parents: [P000007], child: P000008}
-gap: {row: 9, col: 4, text: "Very likely, not proven: is this the same William A. Rood? (H000012)", from: P000003}
+gap: {row: 11, col: 5, text: "Living family: kept private, not recorded here", from: P000070}
 # P000012 and P000013 are placeholders, now superseded by P000036 and P000037.
-# P000034 is superseded by P000036.
-not_family: [P000009, P000010, P000011, P000034, P000012, P000013, P000046, P000047, P000048, P000049]
+# P000034 is superseded by P000036, and P000016 by P000003.
+not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013, P000046, P000047, P000048, P000049]

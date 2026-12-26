@@ -23,9 +23,11 @@ for:
 - The 1910 census index names John B. Rood's parents as William A. and Kate L. Rood, of Portland.
   They match the couple in the 1920 directory (P000016).
 against:
-- The remaining doubt is whether that William A. Rood was Angie's son. See H000012.
+- It rests on K000005, that the two William A. Roods were one man.
 test:
 - The tests under H000012.
+notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block
+  is signed. See K000005. The tests listed would strengthen it.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'
