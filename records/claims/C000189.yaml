@@ -1,0 +1,13 @@
+id: C000189
+subject: P000055
+property: residence
+value: Reading, New York, then Cato, Cayuga County, by 1820
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: direct
+  quote: Simeon's pension was transferred from Reading to Cato in Cayuga County in 1820
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -17,6 +17,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: Lydia A Rood (Palmer) 75 8/30 1894 3 5 August 26 1894 Brockport,NY
+- citation: T000052
+  information: primary
+  evidence: indirect
+  quote: which she succumbed on Sunday morning last at 7 o'clock
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

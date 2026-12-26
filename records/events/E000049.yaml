@@ -1,0 +1,9 @@
+id: E000049
+type: death
+label: Death of Simeon Rood of Sandgate
+participants:
+- person: P000055
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

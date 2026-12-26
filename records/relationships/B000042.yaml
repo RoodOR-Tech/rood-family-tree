@@ -1,0 +1,9 @@
+id: B000042
+type: parent_child
+from: P000056
+to: P000054
+nature: unspecified
+description: Damaris Munger is parent of Rockwell Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,10 @@
+id: T000052
+source: S000036
+locator: Page 3, column 5, 'Mrs. Simeon Rood'
+artifacts:
+- A000009
+accessed: '2026-12-26'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,14 @@
+id: C000174
+subject: P000036
+property: occupation
+value: Practising law at Elmira by 1839, staying there ten years
+status: disputed
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: Mr. Rood was then practicing law in Elmira, where he and his wife resided for the next
+    ten years.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

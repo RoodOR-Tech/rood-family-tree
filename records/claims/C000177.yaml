@@ -1,0 +1,13 @@
+id: C000177
+subject: P000036
+property: residence
+value: Brockport, New York, from the spring of 1867
+status: unverified
+evidence:
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: From there he came to Brockport in the spring of 1867
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

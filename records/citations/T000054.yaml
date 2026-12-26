@@ -1,0 +1,10 @@
+id: T000054
+source: S000038
+locator: District 1, page 1, households of Elmodorf Rood and Rockwell Rood
+artifacts: []
+accessed: '2026-12-26'
+missing:
+- The census page itself was not examined.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

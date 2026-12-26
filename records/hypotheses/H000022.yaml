@@ -1,0 +1,17 @@
+id: H000022
+statement: Elmira Rood (P000041) was Mrs. Myra E. Babcock of Brockport.
+status: open
+about:
+- P000041
+- T000052
+- T000053
+for:
+- The obituaries name a daughter Mrs. Babcock, called Myra E. in 1896. Myra is a natural short
+  form of Elmira.
+against:
+- No source seen says so.
+test:
+- Marriage or death record of Myra E. Babcock.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

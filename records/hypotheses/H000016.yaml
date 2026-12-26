@@ -14,7 +14,12 @@ about:
 - T000016
 - T000047
 - T000051
+- T000052
+- T000053
 for:
+- Lydia A. Rood's obituary (1894) names a son Tyler P. who 'lived to be nearly 40, and was a
+  law partner of Senator Allison in Dubuque, Iowa'. T. Palmer Rood was a partner in Allison,
+  Crane & Rood at Dubuque and died at 39.
 - The 1850 household has Tyler P., aged 9, born in New York. T. Palmer Rood was born July 31,
   1840, so he was 9 on the census date of June 1.
 - The 1860 household has the same family, and there the same son is written T. Palmer. That
@@ -28,18 +33,9 @@ for:
 - Lydia A.'s maiden name appears to have been Palmer (H000019), and T. Palmer's full name was
   Tyler Palmer Rood. That explains his middle name.
 against:
-- Neither census states relationships. No source seen names T. Palmer Rood of Dubuque as Simeon's
-  son.
-- The couple were not found in 1880 at Brockport or on the pages read for Perry, so there is
-  still no census that states the relationships.
+- The obituary calls him Tyler P., not T. Palmer. No other man fits.
 test:
-- 'The Brockport Republic, by page and column: Simeon, February 13, 1896, page 3 column 5 and
-  page 2 column 4; Lydia A., August 30, 1894, page 3 column 5; Viola, February 14, 1895. It
-  is free at NYS Historic Newspapers, but the site refuses automated reading, so a person must
-  look.'
-- The original books of the Daily-Fowler Funeral Home, Brockport.
-- Simeon Rood's probate file, Monroe County, 1896.
-- 1855 and 1865 New York State censuses, which state relationships and county of birth.
+- None needed. A human should decide.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

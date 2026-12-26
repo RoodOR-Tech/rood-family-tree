@@ -1,0 +1,13 @@
+id: C000176
+subject: P000036
+property: occupation
+value: Farmer and Justice of the Peace near Perry, for fourteen years
+status: unverified
+evidence:
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: then settled upon a farm near Perry, Wyoming county, where he remained fourteen years
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

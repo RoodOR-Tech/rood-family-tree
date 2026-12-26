@@ -1,0 +1,14 @@
+id: C000182
+subject: B000038
+property: exists
+value: Harvey Rood was a brother of Simeon Rood
+status: unverified
+evidence:
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: 'Three brothers and one sister also survive: Elmendorf Rood of Brooklyn; Harvey Rood
+    of Michigan; B. F. Rood of Sweden; Mrs. Jeanette Ellis of Wisconsin.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,42 @@
+id: H000021
+statement: Simeon Rood of Brockport (P000036) was a son of Rockwell Rood of Dix (P000054).
+status: open
+about:
+- P000036
+- P000054
+- P000055
+- P000056
+- P000050
+- P000051
+- P000052
+- P000053
+- T000053
+- T000054
+- T000056
+- T000058
+for:
+- His obituary names brothers Elmendorf and B. F. Rood of Sweden. In 1855 Rockwell Rood of Dix
+  had a son Benjamin F., aged 9. An Elmendorf Rood, 32, lived nearby and had a son named Simeon.
+- The Brockport paper's index has a Benjamin F. Rood dying in September 1923 at 77 or 78, which
+  fits the Dix boy of 9 in 1855. The blog's Benjamin Franklin Rood, a relative through Rockwell's
+  household, lived at Sweden.
+- Rockwell was about 25 when Simeon was born, and Rockwell's father was also named Simeon.
+- Simeon was born in northern Cayuga County. Rockwell's father moved to Cato there by 1820 and
+  Rockwell's sister lived at Victory.
+- Elmira is near Dix. Judge Simeon L. Rood of Elmira and Dix, born at Sandgate in 1804, looks
+  like Rockwell's brother.
+against:
+- No source seen names Rockwell as Simeon's father. The link runs through the two brothers.
+- The blog has Rockwell living at Reading by 1820; nothing seen places him in Cayuga County
+  in 1814.
+- The 1855 census does not name grown children living elsewhere. Elmendorf's own parents are
+  not stated.
+test:
+- Rockwell Rood's will or estate papers, Schuyler County, 1871.
+- The rest of the family line in the blog author's own files.
+- Death certificates of Elmendorf Rood (Brooklyn) and Benjamin F. Rood (Sweden, 1923), which
+  should name parents.
+- The Rood sketches in 'Descendants of Thomas Rood' (Plunkett) and the Rood genealogy by Haag.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

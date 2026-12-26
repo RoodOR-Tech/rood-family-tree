@@ -1,0 +1,9 @@
+id: B000036
+type: parent_child
+from: P000037
+to: P000040
+nature: unspecified
+description: Lydia A. Rood is parent of Goulden Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

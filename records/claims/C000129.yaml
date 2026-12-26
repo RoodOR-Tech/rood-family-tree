@@ -13,6 +13,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: Simeon 81 Feb. 11, 1896
+- citation: T000053
+  information: primary
+  evidence: indirect
+  quote: died at his home on Spring street last Tuesday night
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

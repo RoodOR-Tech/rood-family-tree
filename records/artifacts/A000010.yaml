@@ -1,0 +1,25 @@
+id: A000010
+title: 'Brockport Republic, Feb. 13, 1896: obituary of Simeon Rood'
+description: Full page 3 of the Brockport Republic, 1896-02-13. The transcription covers only
+  the Rood obituary.
+kind: document
+date_edtf: '1896-02-13'
+persons:
+- P000036
+places: []
+creator: Brockport Republic
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000010.pdf
+original_file_location: https://www.nyshistoricnewspapers.org/?a=d&d=tbr18960213-01.1.3
+acquisition: Downloaded from NYS Historic Newspapers by the archive's owner and supplied 2026-12-26.
+digitization: Scan of microfilm. The transcription was made by AI from the image and needs human
+  proofreading.
+format: application/pdf
+sha256: e52c2c106babdddbb21f57da3e8df6cce844f752e33cf77781056fa28f4888c8
+rights: Published before 1931; public domain in the United States.
+transcription: transcriptions/A000010.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

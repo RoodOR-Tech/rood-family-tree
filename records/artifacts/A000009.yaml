@@ -1,0 +1,26 @@
+id: A000009
+title: 'Brockport Republic, Aug. 30, 1894: obituary of Mrs. Simeon Rood'
+description: Full page 3 of the Brockport Republic, 1894-08-30. The transcription covers only
+  the Rood obituary.
+kind: document
+date_edtf: '1894-08-30'
+persons:
+- P000037
+- P000036
+places: []
+creator: Brockport Republic
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000009.pdf
+original_file_location: https://nyshistoricnewspapers.org/
+acquisition: Downloaded from NYS Historic Newspapers by the archive's owner and supplied 2026-12-26.
+digitization: Scan of microfilm. The transcription was made by AI from the image and needs human
+  proofreading.
+format: application/pdf
+sha256: 23cf2643bde954c86a6a7c381a383af265a84b99402aad4f81257f08327b54bc
+rights: Published before 1931; public domain in the United States.
+transcription: transcriptions/A000009.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

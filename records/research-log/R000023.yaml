@@ -1,0 +1,32 @@
+id: R000023
+date: '2026-12-26'
+goal: Read the Rood obituaries and trace Simeon Rood's parents
+searched:
+- Brockport Republic, August 30, 1894, and February 13, 1896, page 3, supplied by the owner
+- 1855 census of Dix, all ten transcribed pages
+- Beaver Dams Cemetery and about 50 other Schuyler County NYGenWeb pages
+- Ellie's Ancestors blog, all posts matching Rood
+- 'Internet Archive full-text search: several searches, including Rockwell Rood and Elmendorf
+  Rood, failed with server errors'
+result: found
+summary: Lydia A. Rood's obituary names Tyler P., law partner of Senator Allison in Dubuque,
+  as her son. Simeon's obituary puts his birth in northern Cayuga County and names three brothers
+  and a sister. Two of the brothers' names match the family of Rockwell Rood of Dix (H000021),
+  son of Simeon Rood of Sandgate, Vermont.
+about:
+- P000001
+- P000036
+- P000037
+- P000054
+- P000055
+- P000056
+- H000016
+- H000017
+- H000018
+- H000019
+- H000020
+- H000021
+- H000022
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

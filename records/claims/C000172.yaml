@@ -1,0 +1,14 @@
+id: C000172
+subject: E000034
+property: place
+value: A settlement in the northern part of Cayuga County, New York
+status: unverified
+evidence:
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: born on July 17th, 1814, in a settlement in the northern part of Cayuga county, this
+    State
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

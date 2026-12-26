@@ -1,0 +1,15 @@
+id: C000175
+subject: P000036
+property: occupation
+value: Studied law at Utica from about 1840; admitted to the bar and began practice at Elmira
+  in 1843, for three years
+status: disputed
+evidence:
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: There he labored until 1843, when he was admitted to the bar and began practice at
+    Elmira. For three years he followed the profession there
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

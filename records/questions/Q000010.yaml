@@ -3,11 +3,10 @@ question: Who were the parents of Simeon Rood (P000036), born in New York on Jul
 status: open
 about:
 - P000036
+- P000054
+- H000021
 next_steps:
-- His obituary and probate file, 1896.
-- 1855 or 1865 New York State census, for his county of birth.
-- A Revolutionary soldier Simeon Rood who married Demarius Mungar is in the D.A.R. lineage books.
-  Nothing links him to this family; the shared name is only a lead.
+- Tests listed under H000021.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

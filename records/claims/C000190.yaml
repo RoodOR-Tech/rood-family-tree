@@ -1,0 +1,13 @@
+id: C000190
+subject: P000055
+property: military_service
+value: Veteran of the Revolutionary War with a pension
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: direct
+  quote: His father Simeon was a veteran of the Revolutionary War
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

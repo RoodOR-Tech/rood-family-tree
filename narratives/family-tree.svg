@@ -1,16 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2340" width="2490" height="2340"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1058.0 1756.0H1084.0" class="line"/>
-<path d="M1290.0 860.0H1316.0" class="line"/>
-<path d="M1522.0 1532.0H1548.0" class="line"/>
-<path d="M1174 412.0H1200" class="line"/>
-<path d="M1522.0 1084.0H1548.0" class="line"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2340" width="2490" height="2340"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1522.0 1532.0H1548.0" class="line"/>
 <path d="M1754.0 860.0H1780.0" class="line"/>
 <path d="M1058.0 188.0H1084.0" class="line"/>
+<path d="M1058.0 1756.0H1084.0" class="line"/>
+<path d="M1522.0 1756.0H1548.0" class="line"/>
 <path d="M942 1532.0H968" class="line"/>
 <path d="M2218.0 1756.0H2244.0" class="line"/>
-<path d="M1174 636.0H1200" class="line"/>
-<path d="M1522.0 1756.0H1548.0" class="line"/>
+<path d="M1174 412.0H1200" class="line"/>
 <path d="M1638 1308.0H1664" class="line"/>
+<path d="M1522.0 1084.0H1548.0" class="line"/>
+<path d="M1174 636.0H1200" class="line"/>
+<path d="M710 1084.0H736" class="line"/>
+<path d="M1290.0 860.0H1316.0" class="line"/>
 <path d="M1058.0 1308.0H1084.0" class="dash"/>
+<path d="M723.0 1378V1420.0H839.0V1462" class="dash"/>
 <path d="M955.0 1532.0V1644.0H955.0V1686" class="dash"/>
 <path d="M955.0 1532.0V1644.0H375.0V1686" class="dash"/>
 <path d="M1071.0 1308.0V1420.0H1071.0V1462" class="dash"/>
@@ -31,6 +33,7 @@
 <path d="M1767.0 860.0V972.0H1651.0V1014" class="line"/>
 <path d="M955.0 1532.0V1644.0H143.0V1686" class="line"/>
 <path d="M955.0 1532.0V1644.0H607.0V1686" class="line"/>
+<path d="M723.0 1084.0V1196.0H723.0V1238" class="line"/>
 <path d="M1071.0 2050V2134" class="dash"/>
 <rect x="968" y="2134" width="206" height="100" rx="6" class="gap"/>
 <text x="1071.0" y="2170" class="f" text-anchor="middle">Link to the present-day</text>
@@ -114,20 +117,38 @@
 <text x="1096.0" y="1281" class="n">New York</text>
 <text x="1096.0" y="1302" class="f">Likely Lydia A.&#x27;s mother.</text>
 <text x="1096.0" y="1318" class="f">Perhaps Lydia Cook, born 1797</text>
+<rect x="504" y="1014" width="206" height="140" rx="6" class="card"/>
+<text x="516" y="1038" class="n">Simeon Rood of</text>
+<text x="516" y="1057" class="n">Sandgate, Vermont,</text>
+<text x="516" y="1076" class="n">Revolutionary soldier</text>
+<text x="516" y="1097" class="f">Died about 1822</text>
+<text x="516" y="1113" class="f">Revolutionary soldier, of</text>
+<text x="516" y="1129" class="f">Sandgate, Vermont</text>
+<rect x="736" y="1014" width="206" height="140" rx="6" class="card"/>
+<text x="748" y="1038" class="n">Damaris Munger</text>
+<rect x="620.0" y="1238" width="206" height="140" rx="6" class="card"/>
+<text x="632.0" y="1262" class="n">Rockwell Rood of Dix,</text>
+<text x="632.0" y="1281" class="n">New York</text>
+<text x="632.0" y="1302" class="f">Born 1789</text>
+<text x="632.0" y="1318" class="f">Died March 12, 1871</text>
+<text x="632.0" y="1334" class="f">Likely Simeon&#x27;s father, not</text>
+<text x="632.0" y="1350" class="f">proven (H000021)</text>
 <rect x="736" y="1462" width="206" height="140" rx="6" class="card"/>
 <text x="748" y="1486" class="n">Simeon Rood of</text>
 <text x="748" y="1505" class="n">Brockport</text>
 <text x="748" y="1526" class="f">Born July 17, 1814</text>
 <text x="748" y="1542" class="f">Died Feb. 11, 1896?</text>
-<text x="748" y="1558" class="f">Father of T. Palmer by strong</text>
-<text x="748" y="1574" class="f">inference (H000016)</text>
+<text x="748" y="1558" class="f">Lawyer, then farmer. Father of</text>
+<text x="748" y="1574" class="f">T. Palmer (H000016, awaiting</text>
+<text x="748" y="1590" class="f">your decision)</text>
 <rect x="968" y="1462" width="206" height="140" rx="6" class="card"/>
 <text x="980" y="1486" class="n">Lydia A. Rood of</text>
 <text x="980" y="1505" class="n">Brockport</text>
 <text x="980" y="1526" class="f">Born March 31, 1819</text>
 <text x="980" y="1542" class="f">Died Aug. 26, 1894</text>
-<text x="980" y="1558" class="f">Born Palmer, in Connecticut.</text>
-<text x="980" y="1574" class="f">Mother by the same inference</text>
+<text x="980" y="1558" class="f">Born Palmer, at Montville,</text>
+<text x="980" y="1574" class="f">Conn. Her obituary names T.</text>
+<text x="980" y="1590" class="f">Palmer as a son</text>
 <rect x="40" y="1686" width="206" height="140" rx="6" class="card"/>
 <text x="52" y="1710" class="n">Louisa M. Rood</text>
 <text x="52" y="1731" class="f">Born July 25, 1844</text>
@@ -136,7 +157,8 @@
 <text x="284" y="1710" class="n">Le Grand D. Rood of</text>
 <text x="284" y="1729" class="n">Perry, New York</text>
 <text x="284" y="1750" class="f">Died June 7, 1864</text>
-<text x="284" y="1766" class="f">Likely a brother (H000018)</text>
+<text x="284" y="1766" class="f">Soldier. Named as a son in</text>
+<text x="284" y="1782" class="f">Lydia&#x27;s obituary (H000018)</text>
 <rect x="504" y="1686" width="206" height="140" rx="6" class="card"/>
 <text x="516" y="1710" class="n">Viola Rood</text>
 <text x="516" y="1731" class="f">Born Sept. 27, 1858</text>
@@ -192,4 +214,4 @@
 <text x="2256.0" y="1955" class="f">Step-niece of Angie</text>
 <text x="40" y="2268" class="f">Solid line: stated in a source. Dashed line or card: inferred or missing. A question mark means sources disagree.</text>
 <text x="40" y="2288" class="f">No fact here has had human review yet.</text>
-<text x="40" y="2308" class="f">Not placed yet: Goulden Rood; Elmira Rood; Minnie Rood; Marshall Rood</text></svg>
+<text x="40" y="2308" class="f">Not placed yet: Goulden Rood; Elmira Rood; Minnie Rood; Marshall Rood; Elmendorf Rood of Brooklyn; Harvey Rood of Michigan; B. F. Rood of Sweden, New York; Jeanette Rood (Mrs. Ellis) of Wisconsin</text></svg>

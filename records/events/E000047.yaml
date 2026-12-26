@@ -1,0 +1,9 @@
+id: E000047
+type: birth
+label: Birth of Rockwell Rood
+participants:
+- person: P000054
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

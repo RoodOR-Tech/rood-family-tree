@@ -1,0 +1,13 @@
+id: Q000011
+question: Who was Rockwell Rood's first wife? If H000021 holds, she was probably Simeon Rood's
+  mother.
+status: open
+about:
+- P000054
+- P000036
+- H000021
+next_steps:
+- Cemetery and church records at Dix, Reading and Victory before 1844.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
