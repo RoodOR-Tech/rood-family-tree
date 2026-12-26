@@ -1,0 +1,19 @@
+id: C000224
+subject: E000061
+property: date
+value: July 27, 1765
+date_edtf: '1765-07-27'
+status: unverified
+evidence:
+- citation: T000073
+  information: secondary
+  evidence: direct
+  quote: Demaris, dau. of Benjamin and Mercy Munger, July 27.
+- citation: T000077
+  information: secondary
+  evidence: direct
+  quote: 'Benjamin Munger, b. East Guilford, Conn., July 12, 1731; m. Hercy Northrop. Children:
+    Damaris, b. Bethlem, Conn., July 27, 1765.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

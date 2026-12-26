@@ -1,0 +1,25 @@
+id: H000026
+statement: Simeon Rood of South Britain (P000064) was the husband of Jerusha Rockwell (P000062).
+status: open
+about:
+- P000064
+- P000062
+- P000063
+- P000065
+- P000054
+- T000074
+- T000071
+for:
+- A Jerusha Rood married at South Britain in 1774, in the same small parish. A daughter could
+  carry her mother's name.
+- The soldier's son was named Rockwell.
+against:
+- No record opened places Jerusha Rockwell at South Britain.
+- Search summaries of two sites give the husband's death as 1784, but neither page was opened,
+  so that is not used as evidence.
+test:
+- The same probate papers of 1784.
+- '''Descendants of Thomas Rood in America and Allied Families'', in a library.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

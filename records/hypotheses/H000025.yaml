@@ -1,0 +1,34 @@
+id: H000025
+statement: The soldier Simeon Rood (P000055) was the son of Simeon Rood of South Britain, Connecticut,
+  who died in 1784 (P000064).
+status: open
+about:
+- P000055
+- P000064
+- P000065
+- P000054
+- T000072
+- T000075
+- T000074
+- T000057
+- T000078
+for:
+- They share a name, and the soldier served in the Connecticut Line.
+- 'Sandgate in 1790 held families whose names match men married at Roxbury, then part of Woodbury,
+  in 1772 to 1775: Thomas Torrance, Ebenezer Lacey, Eldad Baker and Adam Hurd. South Britain
+  was part of Woodbury.'
+- The soldier's likely wife came from Bethlehem, also once part of Woodbury.
+- Benjamin Seely married Olive Rood at Sandgate in 1784. In 1790 a Benjamin Seely lived two
+  entries from Simeon there.
+- The soldier, David and Olive Rood all married at Sandgate in October and November 1784, some
+  eight months after the elder Simeon died.
+against:
+- No record seen states who the soldier's father was.
+- Other Roods lived in Woodbury, including Azariah and Joseph.
+test:
+- Probate papers of Simeon Rood, Woodbury district, 1784. These should name his widow and children.
+- Woodbury and Southbury land records and baptisms.
+- The soldier's pension file.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

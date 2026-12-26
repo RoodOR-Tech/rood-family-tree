@@ -1,0 +1,18 @@
+id: C000221
+subject: E000059
+property: date
+value: February 15, 1784
+date_edtf: '1784-02-15'
+status: unverified
+evidence:
+- citation: T000075
+  information: secondary
+  evidence: direct
+  quote: 1784. Simeon Rood, Feb. 15.
+- citation: T000076
+  information: secondary
+  evidence: direct
+  quote: 'Feb. 15 : 1784, Simeon Rood.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

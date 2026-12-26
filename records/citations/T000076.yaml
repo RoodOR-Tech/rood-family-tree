@@ -1,0 +1,10 @@
+id: T000076
+source: S000057
+locator: Page 24, rate bill for the minister's salary, 1777; and deaths, February 15, 1784
+artifacts: []
+accessed: '2026-12-26'
+missing:
+- Machine-read text seen, not the page image.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

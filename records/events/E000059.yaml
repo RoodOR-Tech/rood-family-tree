@@ -1,0 +1,9 @@
+id: E000059
+type: death
+label: Death of Simeon Rood of South Britain
+participants:
+- person: P000064
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

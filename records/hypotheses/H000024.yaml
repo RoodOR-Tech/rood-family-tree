@@ -1,0 +1,28 @@
+id: H000024
+statement: The Damaris Munger who married the soldier Simeon Rood (P000056) was the daughter
+  of Benjamin Munger of Bethlehem, Connecticut (P000066).
+status: open
+about:
+- P000056
+- P000066
+- P000067
+- T000073
+- T000077
+- T000057
+- T000078
+for:
+- The name is rare. She is the only Damaris Munger of the right age found in the first volume
+  of the Munger Book.
+- She would have been 19 at the marriage in October 1784.
+- 'Sandgate in 1790 held families whose names match men married at Roxbury, then part of Woodbury,
+  in 1772 to 1775: Thomas Torrance, Ebenezer Lacey, Eldad Baker and Adam Hurd. Bethlehem was
+  once part of Woodbury.'
+against:
+- The Munger Book gives no marriage for her and does not mention a Rood.
+- The second volume of the Munger Book was not read.
+test:
+- Widow's or soldier's pension papers.
+- Will or estate of Benjamin Munger.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
