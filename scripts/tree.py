@@ -82,7 +82,7 @@ def main():
     bottom = max([y for _, y in pos.values()] + ([TOP + g["row"] * (H + GY) - 40] if g else [])) + H + 34
     foot = ["Solid line: stated in a source, or accepted by the owner. Dashed line or card: inferred or missing. A question mark means sources disagree.",
             "No fact here has had human review yet." if not any(c.get("review") for c in data["claim"].values()) else "See the claim records for review status."]
-    if off: foot.append("Not placed yet: " + "; ".join(data["person"][p]["label"] for p in off))
+    if off: foot += textwrap.wrap("Not placed yet: " + "; ".join(data["person"][p]["label"] for p in off), int((right - 2 * M) / 7))
     for n, t in enumerate(foot): svg.append(f'<text x="{M}" y="{bottom+n*20}" class="f">{escape(t)}</text>')
     hgt = bottom + len(foot) * 20 + 12
     css = ("text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}"

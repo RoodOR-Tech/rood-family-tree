@@ -20,6 +20,8 @@ people:
   P000019: {row: 5, col: 7, note: "Of Belgrade, Maine. Likely Aurelia's mother, not proven"}
   P000044: {row: 5, col: 3.5, note: "Likely Lydia A.'s father (H000019). Perhaps born 1792, Montville, Conn. (H000020)"}
   P000045: {row: 5, col: 4.5, note: "Likely Lydia A.'s mother. Perhaps Lydia Cook, born 1797"}
+  P000062: {row: 3, col: 1.5, note: "Likely the soldier's father, not proven (H000023)"}
+  P000063: {row: 3, col: 2.5, note: "Likely the soldier's mother, not proven"}
   P000055: {row: 4, col: 2, note: "Connecticut Line, 1777-1780. Pensioned at Cato, N.Y."}
   P000056: {row: 4, col: 3}
   P000061: {row: 5, col: 0.5}
@@ -43,6 +45,7 @@ people:
   P000008: {row: 8, col: 9.5, note: Step-niece of Angie}
 # Relationships that are inferred rather than stated in a record: drawn dashed.
 inferred_children:
+- {parents: [P000062, P000063], child: P000055}
 - {parents: [P000044, P000045], child: P000037}
 - {parents: [P000018, P000019], child: P000005}
 - {parents: [P000004, P000005], child: P000006}
