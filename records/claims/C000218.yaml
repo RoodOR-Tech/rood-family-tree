@@ -1,0 +1,14 @@
+id: C000218
+subject: B000054
+property: exists
+value: Damaris Munger was the mother of Damaris Rood
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: indirect
+  quote: I hit paydirt with Rockwell's younger sister Damaris Rood. Damaris married William
+    Hagar, and their first child, Esther, was born in 1816.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

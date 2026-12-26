@@ -1,0 +1,13 @@
+id: C000219
+subject: E000058
+property: occurred
+value: Simeon Rood married Jerusha Rockwell
+status: unverified
+evidence:
+- citation: T000071
+  information: undetermined
+  evidence: direct
+  quote: SIMEON4 ROOD, m. JERUSHA ROCKWELL.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

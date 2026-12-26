@@ -1,0 +1,9 @@
+id: B000052
+type: parent_child
+from: P000056
+to: P000060
+nature: unspecified
+description: Damaris Munger is parent of Marcia Melowa Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,14 @@
+id: C000215
+subject: B000051
+property: exists
+value: Simeon Rood was the father of Marcia Melowa Rood
+status: unverified
+evidence:
+- citation: T000070
+  information: secondary
+  evidence: direct
+  quote: Granddaughter of Lewis Grandy and Marcia Melowa Rood, his wife. Gr.-granddaughter of
+    Simeon Rood and Demarius Mungar Fosmerly, his wife.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

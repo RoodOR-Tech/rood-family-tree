@@ -1,0 +1,9 @@
+id: B000051
+type: parent_child
+from: P000055
+to: P000060
+nature: unspecified
+description: Simeon Rood is parent of Marcia Melowa Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,14 @@
+id: C000216
+subject: B000052
+property: exists
+value: Damaris Munger was the mother of Marcia Melowa Rood
+status: unverified
+evidence:
+- citation: T000070
+  information: secondary
+  evidence: direct
+  quote: Granddaughter of Lewis Grandy and Marcia Melowa Rood, his wife. Gr.-granddaughter of
+    Simeon Rood and Demarius Mungar Fosmerly, his wife.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

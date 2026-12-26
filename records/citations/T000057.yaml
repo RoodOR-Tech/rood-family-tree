@@ -1,10 +1,11 @@
 id: T000057
 source: S000041
-locator: Marriages by Rev. James Murdock at Sandgate, Vermont
+locator: Entry 'ROOD', marriages by Rev. James Murdock at Sandgate, Vermont
 artifacts: []
 accessed: '2026-12-26'
 missing:
-- Only a search extract was seen; the page was not opened.
+- Machine-read text of the journal seen, not the page image. The church or town record it copies
+  was not examined.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'
