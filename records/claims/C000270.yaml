@@ -1,0 +1,13 @@
+id: C000270
+subject: P000016
+property: relative
+value: Father born in New York; mother born in Iowa
+status: unverified
+evidence:
+- citation: T000088
+  information: secondary
+  evidence: direct
+  quote: Father's Birthplace New York; Mother's Birthplace Iowa
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

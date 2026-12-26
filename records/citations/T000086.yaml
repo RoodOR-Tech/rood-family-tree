@@ -5,7 +5,6 @@ artifacts:
 - A000015
 accessed: '2026-12-26'
 missing:
-- William A. Rood's own age and birthplace were not in the screenshot.
 - The census page was not examined.
 recorded:
   by: ai:claude-code

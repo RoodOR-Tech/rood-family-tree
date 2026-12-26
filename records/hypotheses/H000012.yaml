@@ -12,6 +12,8 @@ about:
 - T000086
 - T000087
 - A000015
+- T000088
+- A000016
 for:
 - Same name, and the obituary puts the son in Portland, Oregon.
 - He is the only William A. Rood in the volume.
@@ -22,16 +24,16 @@ for:
 - His wife and two daughters were born in Iowa, the elder girl about 1896, so the family came
   from there.
 - Born in 1868, he fits a couple who married in January 1865.
+- The 1910 census index says he was born in Iowa about 1869, his father in New York and his
+  mother in Iowa. T. Palmer Rood was born at Elmira, New York, and the Bartletts were early
+  settlers of Dubuque, Iowa.
 against:
-- The directory gives no parents or birthplace.
 - Angie is not listed at that address, though she may have moved there later.
-- No source seen states his own birthplace or his parents.
 - The name Allison and the birth year come from a family tree that anyone can edit.
+- No source seen names his parents.
 test:
-- '1910 census, Portland Ward 8, district 209: his birthplace should be Iowa and his father''s
-  New York. His mother''s should match Angie''s.'
-- 1900 and 1920 censuses, in case Angie lived with him.
-- His death certificate or obituary.
+- The 1870 or 1880 census of Dubuque, for a son William in T. Palmer or Angie Rood's household.
+- His death certificate, 1953, which should name his parents.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

@@ -1,0 +1,15 @@
+id: R000035
+date: '2026-12-26'
+goal: Test whether William A. Rood of Portland was Angie's son
+searched:
+- 'FamilySearch 1910 census index entry for William A Rood, screenshot from the owner: read'
+result: found
+summary: Born in Iowa about 1869, father born in New York, mother born in Iowa. All as expected
+  for a son of T. Palmer and Angie Rood.
+about:
+- P000016
+- P000003
+- H000012
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

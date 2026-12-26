@@ -1,0 +1,14 @@
+id: C000269
+subject: P000016
+property: birth_estimate
+value: About 1869, from age 41 in 1910
+date_edtf: 1869~
+status: unverified
+evidence:
+- citation: T000088
+  information: secondary
+  evidence: indirect
+  quote: Age 41
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
