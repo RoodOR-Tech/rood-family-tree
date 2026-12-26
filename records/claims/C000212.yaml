@@ -1,0 +1,27 @@
+id: C000212
+subject: B000050
+property: exists
+value: Rockwell Rood was the father of Simeon Rood
+status: unverified
+evidence:
+- citation: T000053
+  information: undetermined
+  evidence: indirect
+  quote: 'Three brothers and one sister also survive: Elmendorf Rood of Brooklyn; Harvey Rood
+    of Michigan; B. F. Rood of Sweden'
+- citation: T000054
+  information: secondary
+  evidence: indirect
+  quote: Benjamin F., 9, child, in the household of Rockwell Rood
+- citation: T000056
+  information: secondary
+  evidence: indirect
+  quote: Matilda was born in Saratoga County, New York in November of 1802
+- citation: T000064
+  information: primary
+  evidence: indirect
+  quote: Enlisted in 107 N.Y. Vols and transfrd to 60th N.Y. Vet- Vols.
+conclusion: K000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

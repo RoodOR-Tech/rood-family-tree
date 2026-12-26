@@ -22,7 +22,7 @@ people:
   P000045: {row: 5, col: 4.5, note: "Likely Lydia A.'s mother. Perhaps Lydia Cook, born 1797"}
   P000055: {row: 4, col: 2, note: "Revolutionary soldier, of Sandgate, Vermont"}
   P000056: {row: 4, col: 3}
-  P000054: {row: 5, col: 2.5, note: "Simeon's father by strong indirect evidence (H000021)"}
+  P000054: {row: 5, col: 2.5, note: "Father of Simeon, probable (K000004)"}
   P000036: {row: 6, col: 3, note: "Lawyer, then farmer. Of Elmira, Oakfield and Perry"}
   P000037: {row: 6, col: 4, note: "Born Palmer, at Montville, Conn. Her obituary names T. Palmer"}
   P000038: {row: 7, col: 0}
@@ -41,7 +41,6 @@ people:
   P000008: {row: 8, col: 9.5, note: Step-niece of Angie}
 # Relationships that are inferred rather than stated in a record: drawn dashed.
 inferred_children:
-- {parents: [P000054], child: P000036}
 - {parents: [P000044, P000045], child: P000037}
 - {parents: [P000018, P000019], child: P000005}
 - {parents: [P000004, P000005], child: P000006}

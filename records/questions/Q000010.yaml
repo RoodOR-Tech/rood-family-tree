@@ -1,12 +1,14 @@
 id: Q000010
-question: Who were the parents of Simeon Rood (P000036), born in New York on July 17, 1814?
-status: open
+question: Who was the father of Simeon Rood (P000036), born in New York on July 17, 1814?
+status: answered
 about:
 - P000036
 - P000054
 - H000021
 next_steps:
-- Tests listed under H000021.
+- Sign the review of K000004. His mother is a separate question, Q000011.
+answered_by:
+- K000004
 recorded:
   by: ai:claude-code
   date: '2026-12-25'
