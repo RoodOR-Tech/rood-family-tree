@@ -1,18 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2848" width="2490" height="2848"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1754.0 860.0H1780.0" class="line"/>
-<path d="M1174 636.0H1200" class="line"/>
-<path d="M710 1084.0H736" class="line"/>
-<path d="M1174 2652.0H1200" class="line"/>
-<path d="M1638 1308.0H1664" class="line"/>
-<path d="M1058.0 188.0H1084.0" class="line"/>
-<path d="M942 1532.0H968" class="line"/>
-<path d="M2218.0 1756.0H2244.0" class="line"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2848" width="2490" height="2848"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1174 2428.0H1200" class="line"/>
+<path d="M1754.0 860.0H1780.0" class="line"/>
 <path d="M1174 412.0H1200" class="line"/>
-<path d="M594.0 860.0H620.0" class="line"/>
-<path d="M1058.0 1756.0H1084.0" class="line"/>
 <path d="M1522.0 1532.0H1548.0" class="line"/>
 <path d="M1290.0 860.0H1316.0" class="line"/>
-<path d="M1522.0 1084.0H1548.0" class="line"/>
+<path d="M594.0 860.0H620.0" class="line"/>
+<path d="M1174 2652.0H1200" class="line"/>
+<path d="M1058.0 188.0H1084.0" class="line"/>
+<path d="M2218.0 1756.0H2244.0" class="line"/>
 <path d="M1522.0 1756.0H1548.0" class="line"/>
+<path d="M1638 1308.0H1664" class="line"/>
+<path d="M1174 636.0H1200" class="line"/>
+<path d="M942 1532.0H968" class="line"/>
+<path d="M1058.0 1756.0H1084.0" class="line"/>
+<path d="M1522.0 1084.0H1548.0" class="line"/>
+<path d="M710 1084.0H736" class="line"/>
 <path d="M1058.0 1308.0H1084.0" class="dash"/>
 <path d="M723.0 1084.0V1196.0H723.0V1238" class="dash"/>
 <path d="M723.0 1084.0V1196.0H259.0V1238" class="dash"/>
@@ -39,11 +40,11 @@
 <path d="M955.0 1532.0V1644.0H375.0V1686" class="line"/>
 <path d="M723.0 1378V1420.0H839.0V1462" class="line"/>
 <path d="M723.0 1084.0V1196.0H491.0V1238" class="line"/>
-<path d="M1071.0 2498V2540.0H1071.0V2582" class="line"/>
+<path d="M1187.0 2428.0V2540.0H1071.0V2582" class="line"/>
 <path d="M1071.0 2050V2134" class="dash"/>
 <rect x="968" y="2134" width="206" height="100" rx="6" class="gap"/>
 <text x="1071.0" y="2170" class="f" text-anchor="middle">Missing link: who were</text>
-<text x="1071.0" y="2189" class="f" text-anchor="middle">John B. Rood, Sr.&#x27;s</text>
+<text x="1071.0" y="2189" class="f" text-anchor="middle">John Bartlett Rood, Sr.&#x27;s</text>
 <text x="1071.0" y="2208" class="f" text-anchor="middle">parents?</text>
 <rect x="852.0" y="118" width="206" height="140" rx="6" class="card"/>
 <text x="864.0" y="142" class="n">Hugh Clark</text>
@@ -237,11 +238,17 @@
 <text x="2256.0" y="1934" class="n">Clara Hetherington</text>
 <text x="2256.0" y="1955" class="f">Step-niece of Angie</text>
 <rect x="968" y="2358" width="206" height="140" rx="6" class="card"/>
-<text x="980" y="2382" class="n">John B. Rood, Sr.</text>
-<text x="980" y="2403" class="f">Vice-president, Pacific Steel</text>
-<text x="980" y="2419" class="f">Foundry Company, 1956</text>
-<text x="980" y="2435" class="f">Of Portland, Oregon. Perhaps</text>
-<text x="980" y="2451" class="f">William A.&#x27;s son (H000027)</text>
+<text x="980" y="2382" class="n">John Bartlett Rood, Sr.</text>
+<text x="980" y="2403" class="f">Born Nov. 9, 1903</text>
+<text x="980" y="2419" class="f">Died Dec. 23, 1999</text>
+<text x="980" y="2435" class="f">Perhaps William A.&#x27;s son</text>
+<text x="980" y="2451" class="f">(H000027)</text>
+<rect x="1200" y="2358" width="206" height="140" rx="6" class="card"/>
+<text x="1212" y="2382" class="n">Juliet Field</text>
+<text x="1212" y="2403" class="f">Died 1987</text>
+<text x="1212" y="2419" class="f">Married 1925. Julia in the</text>
+<text x="1212" y="2435" class="f">1956 directory. Likely John</text>
+<text x="1212" y="2451" class="f">B., Jr.&#x27;s mother, not stated</text>
 <rect x="968" y="2582" width="206" height="140" rx="6" class="card"/>
 <text x="980" y="2606" class="n">John B. Rood, Jr.</text>
 <text x="980" y="2627" class="f">Born Oct. 12, 1926</text>

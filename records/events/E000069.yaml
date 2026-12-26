@@ -1,0 +1,9 @@
+id: E000069
+type: death
+label: Death of John Bartlett Rood, Sr.
+participants:
+- person: P000069
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

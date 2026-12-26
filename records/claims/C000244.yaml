@@ -1,0 +1,13 @@
+id: C000244
+subject: P000072
+property: name
+value: Juliet Field
+status: disputed
+evidence:
+- citation: T000083
+  information: secondary
+  evidence: direct
+  quote: Wife of John Sr. Juliet Field Married 1925 · Died 1987
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

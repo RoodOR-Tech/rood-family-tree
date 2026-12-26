@@ -1,0 +1,13 @@
+id: C000245
+subject: P000072
+property: name
+value: Julia (Mrs. John B. Rood)
+status: disputed
+evidence:
+- citation: T000081
+  information: primary
+  evidence: direct
+  quote: John B (Julia) v-pres Pac Steel Fndry Co h 11841 SE Foster rd
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
