@@ -8,6 +8,12 @@ evidence:
   information: undetermined
   evidence: direct
   quote: SIMEON4 ROOD, m. JERUSHA ROCKWELL.
+- citation: T000079
+  information: secondary
+  evidence: direct
+  quote: Descendants of Simeon Rood (1733-1784), possibly son of David Rude and Joanna Parke,
+    who was possibly born in Stafford, Tolland Co., Ct. His death is recorded at South Britain
+    Church, a parish in Southbury, Ct. He was married to Jerusha Rockwell.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

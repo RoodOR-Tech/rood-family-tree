@@ -9,17 +9,20 @@ about:
 - P000054
 - T000074
 - T000071
+- T000079
 for:
+- The published Rood genealogy says so. Its description names the husband of Jerusha Rockwell
+  as Simeon Rood, 1733 to 1784, and says his death is recorded at South Britain Church. The
+  church record has one Simeon Rood, who died February 15, 1784.
 - A Jerusha Rood married at South Britain in 1774, in the same small parish. A daughter could
   carry her mother's name.
 - The soldier's son was named Rockwell.
 against:
-- No record opened places Jerusha Rockwell at South Britain.
-- Search summaries of two sites give the husband's death as 1784, but neither page was opened,
-  so that is not used as evidence.
+- The book itself has not been read, so its evidence for the marriage is unknown.
+- No record made at the time has been found that names Jerusha Rockwell as his wife.
 test:
-- The same probate papers of 1784.
-- '''Descendants of Thomas Rood in America and Allied Families'', in a library.'
+- The probate papers of Simeon Rood, 1784.
+- The book itself, in a library or at a FamilySearch center.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

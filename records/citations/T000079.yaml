@@ -1,0 +1,10 @@
+id: T000079
+source: S000059
+locator: Description on the Google Books listing
+artifacts: []
+accessed: '2026-12-26'
+missing:
+- The book itself was not examined, so its sources for the marriage are unknown.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
