@@ -9,6 +9,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: Wife of John Sr. Juliet Field Married 1925 · Died 1987
+- citation: T000084
+  information: secondary
+  evidence: direct
+  quote: In 1925, he married Juliet Field; she died in 1987.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

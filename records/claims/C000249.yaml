@@ -1,0 +1,13 @@
+id: C000249
+subject: P000069
+property: education
+value: Benson Polytechnic High School, Portland
+status: unverified
+evidence:
+- citation: T000084
+  information: secondary
+  evidence: direct
+  quote: He was raised in Portland and attended Benson Polytechnic High School.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

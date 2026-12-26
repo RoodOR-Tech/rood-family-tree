@@ -10,20 +10,25 @@ about:
 - T000080
 - T000081
 - T000083
+- T000084
+- A000013
 for:
 - Angie's obituary puts her son William A. Rood in Portland, Oregon. John B. Rood, Sr. lived
   there in 1956.
-- The owner's chart gives his middle name as Bartlett, which was Angie's maiden name.
+- His obituary gives his middle name as Bartlett, which was Angie's maiden name.
 - 'The dates allow it: he was born in 1903, and William A. was born before 1881.'
+- His obituary says he was raised in Portland.
 against:
 - No source seen names John B. Rood, Sr.'s parents.
 - The 1956 Portland directory lists several unrelated-looking Rood households, so sharing the
   surname and city proves little.
-- The middle name rests only on the owner's chart, and where the chart got it is not yet known.
+- He was born in Roseburg. No source seen places William A. Rood there.
+- The obituary does not name his parents.
 test:
-- Where the chart's added details came from. That source may name his parents.
-- 1910 or 1920 census of William A. Rood's household, for a son John born about 1903.
-- Birth record of November 1903, marriage record of 1925, or death certificate of December 1999.
+- 'Douglas County, Oregon, Record of Births, 1903-1911, on FamilySearch: the state archives
+  guide says it gives the father''s and mother''s names.'
+- 1910 or 1920 census of William A. Rood's household, for a son John born about 1903 in Oregon.
+- Marriage record of 1925, or death certificate of December 1999.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

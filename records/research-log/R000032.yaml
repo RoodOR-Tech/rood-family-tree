@@ -1,0 +1,23 @@
+id: R000032
+date: '2026-12-26'
+goal: Find the parents of John Bartlett Rood, Sr., born at Roseburg in 1903
+searched:
+- 'Obituary, the Oregonian, January 22, 2000: read'
+- 'Oregon State Archives guide to Douglas County records: read. Record of Births, 1903-1911,
+  is on FamilySearch with images: https://familysearch.org/ark:/61903/3:1:3QSQ-G927-2SDV'
+- 'FamilySearch: not opened, needs an account'
+- 'Historic Oregon Newspapers: search needs a human check, not attempted further'
+- 'Library of Congress newspapers and Internet Archive full-text search: errors'
+- 'Web search: a summary says a garbled ''Rood'' is among election judges in the Roseburg Plaindealer,
+  January 13, 1902, page 1. Page not opened; not used as evidence'
+result: partial
+summary: The obituary confirms his name, dates, birthplace, trade and wife. It does not name
+  his parents. The birth register should.
+about:
+- P000069
+- P000003
+- H000027
+- Q000013
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

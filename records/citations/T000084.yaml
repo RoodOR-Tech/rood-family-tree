@@ -1,0 +1,11 @@
+id: T000084
+source: S000062
+locator: Page B06, Obituaries
+artifacts:
+- A000013
+accessed: '2026-12-26'
+missing:
+- The printed page was not examined, only the database's text.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
