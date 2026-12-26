@@ -24,7 +24,7 @@ people:
   P000063: {row: 3, col: 2.5, note: "Likely the soldier's mother, not proven"}
   P000055: {row: 4, col: 2, note: "Connecticut Line, 1777-1780. Pensioned at Cato, N.Y."}
   P000056: {row: 4, col: 3}
-  P000061: {row: 5, col: 0.5}
+  P000061: {row: 5, col: 0.5, note: "Mrs. William Hagar. Likely the soldier's daughter, not proven"}
   P000060: {row: 5, col: 1.5}
   P000054: {row: 5, col: 2.5, note: "Father of Simeon, probable (K000004). Likely the soldier's son, not proven"}
   P000036: {row: 6, col: 3, note: "Lawyer, then farmer. Of Elmira, Oakfield and Perry"}
@@ -44,9 +44,10 @@ people:
   P000003: {row: 8, col: 4, note: Perhaps the Water Bureau accountant in Portland in 1920 (H000012)}
   P000008: {row: 8, col: 9.5, note: Step-niece of Angie}
 # Relationships drawn dashed: inferred, or stated only in a weak source. The soldier (P000055)
-# as Rockwell's father rests mainly on one blog; dashed at the owner's request.
+# as father of Rockwell and Damaris rests mainly on one blog; dashed at the owner's request.
 inferred_children:
 - {parents: [P000055, P000056], child: P000054}
+- {parents: [P000055, P000056], child: P000061}
 - {parents: [P000062, P000063], child: P000055}
 - {parents: [P000044, P000045], child: P000037}
 - {parents: [P000018, P000019], child: P000005}
