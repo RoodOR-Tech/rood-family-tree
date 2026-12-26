@@ -26,7 +26,7 @@ people:
   P000036: {row: 6, col: 3, note: "Lawyer, then farmer. Of Elmira, Oakfield and Perry"}
   P000037: {row: 6, col: 4, note: "Born Palmer, at Montville, Conn. Her obituary names T. Palmer"}
   P000038: {row: 7, col: 0}
-  P000035: {row: 7, col: 1, note: "Soldier. Named as a son in Lydia's obituary (H000018)"}
+  P000035: {row: 7, col: 1, note: "Union soldier, died at Andersonville"}
   P000039: {row: 7, col: 2}
   P000004: {row: 6, col: 5.5}
   P000005: {row: 6, col: 6.5}
@@ -42,11 +42,11 @@ people:
 # Relationships that are inferred rather than stated in a record: drawn dashed.
 inferred_children:
 - {parents: [P000054], child: P000036}
-- {parents: [P000036, P000037], child: P000035}
 - {parents: [P000044, P000045], child: P000037}
 - {parents: [P000018, P000019], child: P000005}
 - {parents: [P000004, P000005], child: P000006}
 - {parents: [P000007], child: P000008}
 gap: {row: 9, col: 4, text: "Link to the present-day family: not yet recorded", from: P000003}
 # P000012 and P000013 are placeholders, now superseded by P000036 and P000037.
+# P000034 is superseded by P000036.
 not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013, P000046, P000047, P000048, P000049]

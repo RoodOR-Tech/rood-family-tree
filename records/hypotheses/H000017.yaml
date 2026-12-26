@@ -19,8 +19,13 @@ for:
 - He was 26 in 1840, old enough to practise.
 against:
 - 'The obituaries disagree about when he began at Elmira: by 1839, or in 1843.'
+- Dorus, infant son of a Simeon Rood, Esq., died at Elmira in August 1841. That fits this family
+  only if he was a few weeks old, as T. Palmer was born July 31, 1840. He may belong to Simeon
+  L. Rood.
 test:
-- None needed. A human should decide.
+- None needed.
+notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block
+  is signed. See K000002.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

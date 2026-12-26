@@ -1,0 +1,18 @@
+id: K000003
+statement: Le Grand D. Rood, who died at Andersonville (P000035), was the son of Simeon Rood
+  (P000036) and Lydia A. Palmer (P000037).
+claims:
+- C000197
+- C000198
+reasoning: Lydia's obituary names a son Lagrand D. who died a soldier and was buried at Andersonville.
+  The soldier Le Grand D. Rood enlisted from Perry, where the family lived, and died at Andersonville
+  on June 7, 1864. A Le Grand D. of the right age is in the household in 1850 and 1860.
+conflicts: 'None. The spelling differs: Lagrand, Le Grand.'
+research_scope: 'The 1850 and 1860 censuses, the battery''s published roster and the obituary.
+  His service file and any pension file for his parents were not examined. Suggested status:
+  probable.'
+notes: Drafted by AI. The archive's owner accepted this on 2026-12-26. The review block, and
+  the status of the claims, wait for the owner to sign.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
