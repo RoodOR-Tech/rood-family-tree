@@ -1,0 +1,13 @@
+id: C000234
+subject: B000057
+property: exists
+value: John B. Rood, Sr. was the father of John B. Rood, Jr.
+status: unverified
+evidence:
+- citation: T000080
+  information: secondary
+  evidence: direct
+  quote: Great-Grandfather John Rood Sr.; Grandfather John B. Rood Jr. (joined by a line)
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

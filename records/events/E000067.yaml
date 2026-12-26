@@ -1,0 +1,9 @@
+id: E000067
+type: death
+label: Death of Jeanette M. Rood
+participants:
+- person: P000071
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

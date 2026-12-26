@@ -1,0 +1,26 @@
+id: R000030
+date: '2026-12-26'
+goal: Connect the owner's family chart to William A. Rood
+searched:
+- 'Owner''s chart: living people not recorded or searched for'
+- 'Polk''s Portland directory, 1956: pages 915 and 916 read as images'
+- 'Polk''s Portland directory, 1920: machine-read text. No John B. A ''J B'' Rood, finisher
+  at Freeland Furniture Co., is listed; not matched to anyone'
+- 'Portland directories for 1957 and 1959: not read, site unavailable. The 1912 volumes online
+  are Portland, Maine'
+- 'River View Cemetery list, Portland, on interment.net: no John B. Rood'
+- 'Web searches: no obituary found. Summaries of people-search sites give a middle name for
+  John B. Rood, Jr. that would support H000027. Pages not opened; not used as evidence'
+- 'Library of Congress newspapers and Internet Archive full-text search: server errors'
+result: partial
+summary: The 1956 directory places both John B. Roods in Portland, in the foundry and pattern
+  trades. Nothing found names the elder one's parents.
+about:
+- P000069
+- P000070
+- P000003
+- H000027
+- Q000013
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

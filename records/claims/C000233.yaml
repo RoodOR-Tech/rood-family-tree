@@ -1,0 +1,14 @@
+id: C000233
+subject: E000067
+property: date
+value: August 17, 2020
+date_edtf: '2020-08-17'
+status: unverified
+evidence:
+- citation: T000080
+  information: secondary
+  evidence: direct
+  quote: Jeanette M. Rood Sep 26, 1930 – Aug 17, 2020
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

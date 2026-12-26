@@ -1,0 +1,9 @@
+id: B000057
+type: parent_child
+from: P000069
+to: P000070
+nature: unspecified
+description: John B. Rood, Sr. is father of John B. Rood, Jr.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,14 @@
+id: C000238
+subject: P000070
+property: residence
+value: Portland, Oregon, 1956
+date_edtf: '1956'
+status: unverified
+evidence:
+- citation: T000082
+  information: primary
+  evidence: direct
+  quote: John B jr (Jeanette) ptrnmkr Dependable Ptrn Wks h5633 SE Harold
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

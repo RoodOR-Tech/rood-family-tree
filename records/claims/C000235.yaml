@@ -1,0 +1,14 @@
+id: C000235
+subject: P000069
+property: occupation
+value: Vice-president, Pacific Steel Foundry Company, 1956
+date_edtf: '1956'
+status: unverified
+evidence:
+- citation: T000081
+  information: primary
+  evidence: direct
+  quote: John B [wife's name omitted] v-pres Pac Steel Fndry Co h 11841 SE Foster rd
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

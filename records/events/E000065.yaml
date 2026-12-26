@@ -1,0 +1,9 @@
+id: E000065
+type: death
+label: Death of John B. Rood, Jr.
+participants:
+- person: P000070
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

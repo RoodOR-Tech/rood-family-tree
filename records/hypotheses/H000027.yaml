@@ -1,0 +1,30 @@
+id: H000027
+statement: John B. Rood, Sr. (P000069) was a son of William A. Rood, the son of T. Palmer and
+  Angie B. Rood (P000003).
+status: open
+about:
+- P000069
+- P000003
+- P000002
+- H000012
+- T000080
+- T000081
+for:
+- Angie's obituary puts her son William A. Rood in Portland, Oregon. John B. Rood, Sr. lived
+  there in 1956.
+- His middle initial is B. Angie's maiden name was Bartlett.
+- 'The dates allow it: a son of William A., who was born before 1881, could have a child in
+  1926.'
+against:
+- No source seen names John B. Rood, Sr.'s parents.
+- The 1956 Portland directory lists several unrelated-looking Rood households, so sharing the
+  surname and city proves little.
+- No source opened for this archive says what the B. stands for.
+test:
+- 'What the B. stood for: a birth certificate, obituary or family Bible. Bartlett would be strong
+  support.'
+- 1910 or 1920 census of William A. Rood's household, for a son John.
+- Birth, marriage or death certificate of John B. Rood, Sr., which should name his parents.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

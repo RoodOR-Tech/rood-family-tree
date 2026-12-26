@@ -1,0 +1,14 @@
+id: Q000013
+question: Who were the parents of John B. Rood, Sr. of Portland, Oregon?
+status: open
+about:
+- P000069
+- P000003
+- H000027
+next_steps:
+- Ask the family what the B. in John B. Rood stood for.
+- Look for his death certificate or obituary, and his marriage record.
+- Look for William A. Rood's household in the 1910 and 1920 censuses on FamilySearch.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
