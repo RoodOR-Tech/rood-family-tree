@@ -14,29 +14,42 @@ about:
 - T000054
 - T000056
 - T000058
+- P000057
+- T000060
+- T000061
+- T000062
+- T000059
 for:
+- Simeon's obituary calls B. F. Rood of Sweden his brother. B. F. was the son of Rockwell Rood
+  and Rockwell's second wife, Matilda Taylor.
+- The two brothers cannot have shared a mother. Matilda was born in November 1802, so she was
+  11 when Simeon was born in July 1814. She was the wife, then widow, of Thomas Vincent until
+  about 1844. The parent they shared must be Rockwell.
+- That the Benjamin of Dix was the B. F. of Sweden rests on his age and on Matilda. She lived
+  her last years with her oldest Rood son, who was buried at Brockport, and she died in Monroe
+  County in 1890.
 - His obituary names brothers Elmendorf and B. F. Rood of Sweden. In 1855 Rockwell Rood of Dix
   had a son Benjamin F., aged 9. An Elmendorf Rood, 32, lived nearby and had a son named Simeon.
-- The Brockport paper's index has a Benjamin F. Rood dying in September 1923 at 77 or 78, which
-  fits the Dix boy of 9 in 1855. The blog's Benjamin Franklin Rood, a relative through Rockwell's
-  household, lived at Sweden.
 - Rockwell was about 25 when Simeon was born, and Rockwell's father was also named Simeon.
 - Simeon was born in northern Cayuga County. Rockwell's father moved to Cato there by 1820 and
   Rockwell's sister lived at Victory.
 - Elmira is near Dix. Judge Simeon L. Rood of Elmira and Dix, born at Sandgate in 1804, looks
   like Rockwell's brother.
+- Marcus Rood, whom the blog calls Rockwell's son, was born in Cayuga County about 1826 by the
+  1855 census. That puts the family in the county at least once.
 against:
-- No source seen names Rockwell as Simeon's father. The link runs through the two brothers.
-- The blog has Rockwell living at Reading by 1820; nothing seen places him in Cayuga County
+- No source seen says outright that Rockwell was Simeon's father. The proof runs through B.
+  F. Rood.
+- It depends on the obituary meaning 'brother' literally. Simeon was about 32 years older than
+  B. F.
+- The blog has Rockwell living at Reading by 1820. Nothing seen places him in Cayuga County
   in 1814.
-- The 1855 census does not name grown children living elsewhere. Elmendorf's own parents are
-  not stated.
 test:
-- Rockwell Rood's will or estate papers, Schuyler County, 1871.
-- The rest of the family line in the blog author's own files.
-- Death certificates of Elmendorf Rood (Brooklyn) and Benjamin F. Rood (Sweden, 1923), which
-  should name parents.
-- The Rood sketches in 'Descendants of Thomas Rood' (Plunkett) and the Rood genealogy by Haag.
+- Obituary of Benjamin F. Rood, who died September 14, 1923, in the Brockport Republic. It may
+  name his parents.
+- Death notice of Matilda Rood, 1890, in the Brockport Republic. It may name her stepson Simeon.
+- Rockwell Rood's estate papers, Schuyler County, 1871.
+- Death certificate of Elmendorf Rood, Brooklyn.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

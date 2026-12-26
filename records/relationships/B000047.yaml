@@ -1,0 +1,9 @@
+id: B000047
+type: parent_child
+from: P000054
+to: P000052
+nature: unspecified
+description: Rockwell Rood is parent of B. F. Rood of Sweden, New York
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

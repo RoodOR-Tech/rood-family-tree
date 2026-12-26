@@ -1,0 +1,10 @@
+id: T000061
+source: S000045
+locator: Whole post
+artifacts: []
+accessed: '2026-12-26'
+missing:
+- The censuses and marriage records the author describes were not examined.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

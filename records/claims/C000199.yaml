@@ -1,0 +1,14 @@
+id: C000199
+subject: E000051
+property: date
+value: November 1802
+date_edtf: 1802-11
+status: unverified
+evidence:
+- citation: T000060
+  information: secondary
+  evidence: direct
+  quote: Matilda was born in Saratoga County, New York in November of 1802
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

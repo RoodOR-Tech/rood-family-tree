@@ -1,0 +1,32 @@
+id: R000024
+date: '2026-12-26'
+goal: Prove whether Rockwell Rood was the father of Simeon Rood of Brockport
+searched:
+- 'Ellie''s Ancestors blog: searches for Rockwell, Matilda Rood, Brockport and Burpee'
+- 'Portrait and biographical record of Seneca and Schuyler counties, machine-read text: one
+  Rood mention that matters'
+- 'A biographical record of Schuyler County, machine-read text: no Rood found'
+- 'Brown and Rood family typescript, 1951, machine-read text: a different Rood line'
+- 'Cayuga County NYGenWeb: 377 pages read of about 1,050 found; no Rockwell, Simeon or Damaris
+  Rood'
+- 'Web searches for Rockwell, Elmendorf, Harvey, Benjamin F. and Stephen Rockwell Rood and Jeanette
+  Ellis: nothing beyond the blog'
+- 'Internet Archive full-text search: Elmendorf Rood appears in Brooklyn property and court
+  records; some searches failed'
+- 'FamilySearch tree page for Phebe A. Wilber: did not load'
+- 'Find a Grave and CourtListener searches: refused'
+result: found
+summary: The 1890 death of Matilda Rood links Benjamin F. Rood of Sweden to Rockwell's household
+  at Dix. As Simeon's obituary calls B. F. his brother, and Matilda was too young to be Simeon's
+  mother, Rockwell must be the parent they shared. This is strong indirect evidence. No source
+  states the parentage outright.
+about:
+- P000036
+- P000054
+- P000052
+- P000057
+- P000058
+- H000021
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
