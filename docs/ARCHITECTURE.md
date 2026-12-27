@@ -21,6 +21,7 @@
 | JSON | Schema | Hard to hand-edit |
 | CSV | Generated, for spreadsheets | Cannot hold nested evidence |
 | SQLite | Generated, for queries and apps | Binary; Git cannot show changes |
+| HTML | Generated reading copy, for people | One large file; not editable |
 | GEDCOM 5.5.1 | Generated, for genealogy programs | Loses claim status, reasoning and hypotheses |
 
 GEDCOM 5.5.1 is used because it is widely importable. The export contains reviewed facts
@@ -35,7 +36,7 @@ only; `build --all` includes the rest. It carries core facts, not citations.
 | Photographs, heirlooms | `records/artifacts/`, by `kind` |
 | Conflicting evidence | Claims with `status: disputed` |
 | Hypotheses, unresolved questions, research logs | `hypotheses/`, `questions/`, `research-log/` |
-| Timelines | Generated: query date claims in SQLite |
+| Timelines | Generated: the Timeline page of `family-archive.html`, or query SQLite |
 | Narratives | `narratives/` |
 | Exports | `build/`; attach a copy to a yearly GitHub release |
 | Future application | A separate repository that reads `archive.sqlite` |

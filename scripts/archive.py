@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive tool: new, validate, guard, build. Records in records/ are authoritative;
+"""Archive tool: status, find, show, new, validate, guard, build. Records in records/ are authoritative;
 everything in build/ is generated and disposable."""
 import csv, datetime, hashlib, json, re, sqlite3, subprocess, sys
 from collections import defaultdict
@@ -7,6 +7,8 @@ from pathlib import Path
 
 import yaml
 from jsonschema import Draft202012Validator
+
+import views
 
 ROOT = Path(__file__).resolve().parent.parent
 TYPES = {  # type: (ID letter, folder)
@@ -123,7 +125,9 @@ def validate():
         for p in persons_of(c["subject"], data):
             if is_private(p, data):
                 errors.append(f"{i}: describes {p}, who is or may be living")
-        if c["property"] in ("date", "place") and c["status"] != "disproven":
+        # XXXX means "unknown", so it cannot disagree with a real date.
+        if c["property"] in ("date", "place") and c["status"] != "disproven" \
+                and c.get("date_edtf") != "XXXX" and "superseded_by" not in c:
             values[c["subject"], c["property"]].append(c)
     for (sid, prop), cs in values.items():
         if len({c.get("date_edtf", c["value"]) for c in cs}) > 1 and \
@@ -133,6 +137,14 @@ def validate():
     for i, h in data["hypothesis"].items():
         if h["status"] != "open" and "review" not in h:
             errors.append(f"{i}: only a human can close a hypothesis")
+    asserted = {c["subject"] for c in data["claim"].values() if c["property"] == "exists"}
+    for kind in ("family", "relationship"):
+        for i, rec in data[kind].items():
+            if i not in asserted and "superseded_by" not in rec:
+                warnings.append(f"{i}: no 'exists' claim, so nothing cites a source for it")
+    for i, q in data["question"].items():
+        if q["status"] == "answered" and not q.get("answered_by"):
+            warnings.append(f"{i}: answered, but answered_by is empty")
 
     for i, a in data["artifact"].items():
         for key in ("digital_location", "transcription"):
@@ -183,7 +195,14 @@ def new(kind):
     letter, folder = TYPES[kind]
     d = ROOT / "records" / folder
     d.mkdir(parents=True, exist_ok=True)
-    n = max([int(p.stem[1:]) for p in d.glob(f"{letter}*.yaml")] or [0]) + 1
+    names = [p.stem for p in d.glob(f"{letter}*.yaml")]
+    try:  # IDs on other fetched branches are taken too
+        for ref in git("for-each-ref", "--format=%(refname)", "refs/heads", "refs/remotes").split():
+            names += [Path(x).stem for x in
+                      git("ls-tree", "-r", "--name-only", ref, "--", f"records/{folder}/").splitlines()]
+    except (OSError, subprocess.CalledProcessError):
+        print("note: could not check other branches for used IDs", file=sys.stderr)
+    n = max([int(x[1:]) for x in names if ID_RE.fullmatch(x)] or [0]) + 1
     path = d / f"{letter}{n:06d}.yaml"
     spec = SCHEMA["$defs"][kind]
     rec = {k: ([] if spec["properties"][k].get("type") == "array" else None)
@@ -246,12 +265,25 @@ def build(all_claims):
     db.commit()
     db.close()
 
+    import report
+    r = report.Report(public, ROOT, hidden, parse)
+    (out / "family-archive.html").write_text(r.html(), encoding="utf-8")
+    with (out / "facts.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        r.facts_csv(f)
+
+    # GEDCOM has no notion of a merged record: point at the current one, and list it once.
+    def now(i):
+        return views.current(i, public)
+
+    def live(kind):
+        return {i: r for i, r in public[kind].items() if "superseded_by" not in r}
+
     # GEDCOM carries reviewed facts only, unless --all is given.
     ok = {"established", "probable"} | ({"possible", "unverified", "disputed"} if all_claims else set())
     claims = defaultdict(list)
     for c in public["claim"].values():
-        if c["status"] in ok:
-            claims[c["subject"], c["property"]].append(c)
+        if c["status"] in ok and "superseded_by" not in c:
+            claims[now(c["subject"]), c["property"]].append(c)
 
     def clean(s):
         return " ".join(str(s).split()).replace("@", "@@")
@@ -271,27 +303,28 @@ def build(all_claims):
          "1 CHAR UTF-8", "1 SUBM @U1@", "0 @U1@ SUBM", "1 NAME Family Archive"]
     fams = []
     kids = defaultdict(set)
-    for b, r in public["relationship"].items():
+    for b, r in live("relationship").items():
         if r["type"] == "parent_child" and claims[b, "exists"]:
-            kids[r["to"]].add(r["from"])
+            kids[now(r["to"])].add(now(r["from"]))
     links = defaultdict(list)
-    for f, fam in public["family"].items():
+    for f, fam in live("family").items():
         if not claims[f, "exists"]:
             continue
+        partners = [now(p) for p in fam["partners"]]
         lines = [f"0 @{f}@ FAM", "1 NOTE Partners' sex is not asserted; HUSB/WIFE order is only a GEDCOM slot"]
-        for tag, p in zip(("HUSB", "WIFE"), fam["partners"]):
+        for tag, p in zip(("HUSB", "WIFE"), partners):
             lines.append(f"1 {tag} @{p}@")
             links[p].append(f"1 FAMS @{f}@")
         for child, parents in kids.items():
-            if set(fam["partners"]) <= parents:
+            if set(partners) <= parents:
                 lines.append(f"1 CHIL @{child}@")
                 links[child].append(f"1 FAMC @{f}@")
         fams += lines
-    for p in public["person"]:
+    for p in live("person"):
         names, facts = claims[p, "name"], []
-        for e, ev in public["event"].items():
+        for e, ev in live("event").items():
             tag = {"birth": "BIRT", "death": "DEAT", "burial": "BURI"}.get(ev["type"])
-            if tag and any(x["person"] == p and x["role"] == "principal" for x in ev["participants"]) \
+            if tag and any(now(x["person"]) == p and x["role"] == "principal" for x in ev["participants"]) \
                     and (claims[e, "date"] or claims[e, "place"]):
                 fact(facts, tag, e)
         if not (names or facts or links[p]):
@@ -306,7 +339,28 @@ def build(all_claims):
     return []
 
 
+def look(a):
+    """status, find and show: read-only, and usable even while some records are broken."""
+    data, errors = load()
+    for e in errors:
+        print("ERROR", e, file=sys.stderr)
+    if a[0] == "status":
+        print(views.status(data))
+    elif a[0] == "show":
+        for i in a[1:]:
+            text = views.show(i.upper(), data, refs, lambda r: yaml.safe_dump(
+                r, sort_keys=False, allow_unicode=True, width=100))
+            print(text or f"{i}: no such record")
+    else:
+        notes = {p.relative_to(ROOT).as_posix(): p.read_text(encoding="utf-8")
+                 for p in sorted((ROOT / "transcriptions").glob("*.txt"))}
+        hits, near = views.find(" ".join(a[1:]).split(), data, notes)
+        print("\n".join(hits) or "Nothing found." + (f" Similar words: {', '.join(near)}" if near else ""))
+
+
 def main(a):
+    if a == ["status"] or len(a) > 1 and a[0] in ("find", "show"):
+        return look(a)
     if len(a) == 2 and a[0] == "new" and a[1] in TYPES:
         return new(a[1])
     warnings = []
@@ -318,7 +372,8 @@ def main(a):
     elif a in (["build"], ["build", "--all"]):
         errors = build("--all" in a)
     else:
-        sys.exit("usage: archive.py new <type> | validate | guard <base> | build [--all]\n"
+        sys.exit("usage: archive.py status | find <words> | show <ID>... | new <type> | validate |\n"
+                 "                  guard <base> | build [--all]\n"
                  "types: " + ", ".join(TYPES))
     for w in warnings:
         print("WARNING", w)
