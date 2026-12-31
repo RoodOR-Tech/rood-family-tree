@@ -1,0 +1,16 @@
+id: R000043
+date: '2026-12-31'
+goal: Find where William Allison and Kate Rood were buried
+searched:
+- Interment.net, Mountain View Cemetery, Altadena, records Roc to Ryu
+result: partial
+summary: Both are listed as removals (REM), State Ship-out, with IOWA segment numbers. No destination
+  is named. The family research package reports an inquiry to Linwood Cemetery on 2026-12-17, still
+  unanswered.
+about:
+- P000003
+- P000073
+- T000103
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

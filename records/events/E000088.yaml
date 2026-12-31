@@ -1,0 +1,9 @@
+id: E000088
+type: death
+label: Death of Kate L. Rood
+participants:
+- person: P000073
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

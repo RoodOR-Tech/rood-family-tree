@@ -1,0 +1,16 @@
+id: C000288
+subject: P000001
+property: name
+value: Tyler Palmer Rood
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Tyler Palmer Rood — Died Jan. 1st 1880
+reasoning: The entry is on the death page, with 'my father' in the margin. The Bible also names William
+  A. Rood's father as T. Palmer Rood on the birth page.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

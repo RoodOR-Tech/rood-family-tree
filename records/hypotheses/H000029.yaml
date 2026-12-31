@@ -1,0 +1,18 @@
+id: H000029
+statement: The young woman in the cased portrait A000022 is Angie Bartlett Rood.
+status: open
+about:
+- P000002
+- A000022
+- A000021
+for:
+- Her case looks like the one labelled T. Palmer Rood, and both came down in the family.
+against:
+- No name is visible on the case.
+- The family research package calls this a guess.
+test:
+- Look inside the lid and behind the photograph for a name.
+- A dated, named portrait of Angie, for example from the Dubuque Woman's Club.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

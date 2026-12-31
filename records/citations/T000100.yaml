@@ -1,0 +1,10 @@
+id: T000100
+source: S000071
+locator: Left panel and muster certificate
+artifacts:
+- A000020
+accessed: '2026-12-31'
+missing: []
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,9 @@
+id: E000092
+type: birth
+label: Birth of Marjorie L. Rood
+participants:
+- person: P000074
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

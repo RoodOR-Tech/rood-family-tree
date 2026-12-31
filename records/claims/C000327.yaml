@@ -1,0 +1,17 @@
+id: C000327
+subject: E000002
+property: date
+value: August 18, 1939
+date_edtf: '1939-08-18'
+status: disputed
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Angie Bartlett Rood — Died Aug 18, 1939. My mother. Died here in Portland 8/18/39.
+reasoning: Written by her son, who lived in Portland. It conflicts with the Oregon death index, August
+  28, 1937 (C000272). The transcription repeats the date in figures, so a slip by the transcriber
+  is less likely than a late or mistaken entry.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

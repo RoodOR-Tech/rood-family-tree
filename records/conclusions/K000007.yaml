@@ -1,0 +1,26 @@
+id: K000007
+statement: Mrs. Edgar Tisdale (P000014) and Mrs. H. F. Hetherington (P000006) were one woman, Harriet
+  Eveline Bartlett.
+claims:
+- C000310
+- C000312
+- C000314
+- C000116
+- C000063
+- C000015
+reasoning: 'The family Bible lists the Bartlett daughters: Aurelia Ann, Urania, Harriet Eveline and
+  Angie B. Urania died in 1841. Aurelia Ann married Jesse H. Hollingsworth. Angie married T. Palmer
+  Rood. That leaves Harriet. The Bible''s death page names her Harriet Bartlett Hetherington, and
+  her age there fits the birth on August 31, 1842. Mrs. Tisdale, a Bartlett daughter and sister of
+  Mrs. Rood, was called Hattie, a short form of Harriet. She was a widow by 1867, and the 1880 notices
+  name only two sisters, Mrs. Tisdale and Mrs. Hollingsworth. The likely reading is that Hattie Tisdale
+  later married H. F. Hetherington.'
+conflicts: No record of a Tisdale to Hetherington marriage has been seen. The case needs the Bible
+  list to be complete.
+research_scope: 'Bible read only in a transcription; 1880 and 1937 newspaper items and the 1867 sworn
+  statements read earlier. Not examined: Dubuque marriage records after January 1880. Suggested status:
+  probable.'
+notes: Drafted by AI. If the owner agrees, P000006 and P000014 can be merged.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

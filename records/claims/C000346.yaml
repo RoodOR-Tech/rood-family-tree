@@ -1,0 +1,14 @@
+id: C000346
+subject: E000095
+property: date
+value: February 27, 1914
+date_edtf: '1914-02-27'
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Born February 27, 1914, At Portland Oregon (Friday)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

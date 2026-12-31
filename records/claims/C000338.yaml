@@ -1,0 +1,14 @@
+id: C000338
+subject: E000091
+property: date
+value: September 17, 1895
+date_edtf: '1895-09-17'
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Dorothy Langstaff Rood — Born September 17, 1895, At Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

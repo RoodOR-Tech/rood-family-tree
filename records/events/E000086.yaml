@@ -1,0 +1,10 @@
+id: E000086
+type: burial
+label: Burial of Angie B. Rood
+participants:
+- person: P000002
+  role: principal
+place: L000006
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

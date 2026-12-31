@@ -1,0 +1,13 @@
+id: C000318
+subject: F000023
+property: exists
+value: Jesse H. Hollingsworth and Amelia (Aurelia) A. Bartlett were married
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: (Husband of Amelia A. Bartlett)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,13 @@
+id: C000355
+subject: A000025
+property: depicts
+value: William A. Rood, father of John B. Rood, according to the caption
+status: unverified
+evidence:
+- citation: T000102
+  information: undetermined
+  evidence: direct
+  quote: William A. Rood John B. Roods fath
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

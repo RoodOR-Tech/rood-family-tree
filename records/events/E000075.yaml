@@ -1,0 +1,9 @@
+id: E000075
+type: death
+label: Death of Wm. A. Bartlett
+participants:
+- person: P000076
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,14 @@
+id: C000303
+subject: E000082
+property: date
+value: March 4, 1908
+date_edtf: '1908-03-04'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Jesse H. Hollingsworth — Died March 4, 1908, at Minneapolis, Minn., aged 81 years
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,16 @@
+id: C000286
+subject: P000001
+property: military_service
+value: First Lieutenant, Company B, 6th Iowa Cavalry; the company was mustered in on January 31,
+  1863
+date_edtf: '1863-01-31'
+status: unverified
+evidence:
+- citation: T000100
+  information: undetermined
+  evidence: direct
+  quote: COMPANY B, SIXTH CAVALRY, IOWA VOL'RS. ... T. PALMER ROOD, First Lieutenant. ... Mustered
+    into U. S. Service JANUARY 31, 1863
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

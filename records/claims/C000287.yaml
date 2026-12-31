@@ -1,0 +1,14 @@
+id: C000287
+subject: P000011
+property: military_service
+value: Took the oath as First Lieutenant on March 9, 1863, in Scott County, Iowa
+date_edtf: '1863-03-09'
+status: unverified
+evidence:
+- citation: T000099
+  information: primary
+  evidence: direct
+  quote: Tyler P. Rood this Ninth day of March, A. D. 1863
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

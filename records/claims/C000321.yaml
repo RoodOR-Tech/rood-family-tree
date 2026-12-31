@@ -1,0 +1,15 @@
+id: C000321
+subject: B000066
+property: exists
+value: John H. Bartlett was a parent of Urania Bartlett
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: indirect
+  quote: Urania Bartlett — Born August 17th 1840
+reasoning: The page is headed as a family record of births and lists the Bartletts together. It does
+  not state the parents.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,14 @@
+id: C000297
+subject: E000079
+property: date
+value: September 25, 1857
+date_edtf: '1857-09-25'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: John H. Bartlett Jr. — Died Sep. 25, 1857, Aged two years & ten months (Dubuque)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

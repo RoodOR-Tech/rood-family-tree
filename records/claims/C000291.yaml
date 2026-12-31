@@ -1,0 +1,14 @@
+id: C000291
+subject: E000075
+property: date
+value: August 21, 1835
+date_edtf: '1835-08-21'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Died August 21, 1835, Aged nine months
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

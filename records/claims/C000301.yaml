@@ -1,0 +1,15 @@
+id: C000301
+subject: E000081
+property: date
+value: June 4, 1908
+date_edtf: '1908-06-04'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Amelia A. Hollingsworth (Born Bartlett) — Died June 4, 1908, At Minneapolis, Minnesota,
+    Aged 72 years and three months
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

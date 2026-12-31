@@ -1,0 +1,16 @@
+id: C000337
+subject: E000090
+property: disposition
+value: 'Listed at Mountain View Cemetery, Altadena, California, as removed: location REM, segment
+  IOWA-13939, State Ship-out'
+status: unverified
+evidence:
+- citation: T000103
+  information: secondary
+  evidence: direct
+reasoning: The key on the page defines REM as 'Removal (Disinterment)'. The segment suggests Iowa
+  as the destination, but the page does not explain it and names no receiving cemetery. The date
+  shown is the date of death, not of removal.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

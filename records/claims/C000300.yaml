@@ -1,0 +1,13 @@
+id: C000300
+subject: E000080
+property: place
+value: Maine
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Aurelia Ann Bartlett — Born March 6, 1836 (In Maine)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

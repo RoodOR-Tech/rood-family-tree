@@ -1,0 +1,9 @@
+id: E000095
+type: birth
+label: Birth of Katharine Joy Rood
+participants:
+- person: P000080
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

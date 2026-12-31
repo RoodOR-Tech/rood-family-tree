@@ -1,0 +1,9 @@
+id: E000078
+type: birth
+label: Birth of John H. Bartlett, Jr.
+participants:
+- person: P000078
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

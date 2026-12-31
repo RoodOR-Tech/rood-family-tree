@@ -1,0 +1,15 @@
+id: C000320
+subject: B000065
+property: exists
+value: Aurelia Clark Bartlett was a parent of Wm. A. Bartlett
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: indirect
+  quote: Wm. A. Bartlett
+reasoning: The page is headed as a family record of births and lists the Bartletts together. It does
+  not state the parents. The transcriber read the initial as A, possibly S.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

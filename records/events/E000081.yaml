@@ -1,0 +1,9 @@
+id: E000081
+type: death
+label: Death of Aurelia Ann Bartlett Hollingsworth
+participants:
+- person: P000015
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

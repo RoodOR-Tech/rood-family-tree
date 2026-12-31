@@ -1,0 +1,20 @@
+id: C000334
+subject: E000073
+property: date
+value: February 13, 1953
+date_edtf: '1953-02-13'
+status: unverified
+evidence:
+- citation: T000103
+  information: secondary
+  evidence: direct
+- citation: T000087
+  information: secondary
+  evidence: indirect
+  quote: William Allison Rood 1868–1953
+reasoning: The cemetery list has William Allison Rood beside Kate L. Rood. Her date matches the death
+  of his wife in the family Bible, so this is taken to be the same couple. The year alone was recorded
+  before as C000267.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

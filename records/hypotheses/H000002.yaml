@@ -4,11 +4,14 @@ status: open
 about:
 - C000003
 - T000002
+- T000100
 for:
 - He was connected with a law office the obituary places in Dubuque.
 - Local people sending letters to the regiment suggests a locally raised unit.
 - The 6th Iowa Cavalry had a First Lieutenant Tyler P. Rood of Dubuque (T000005, T000006, T000007).
 - His obituary and the Dubuque Veteran Corps both say 6th Iowa Cavalry (T000016, T000018).
+- The roster of Company B, Sixth Cavalry, Iowa Volunteers, lists T. Palmer Rood as First Lieutenant
+  (T000100).
 against:
 - The clipping names no state, and the U.S. Army also had a 6th Cavalry.
 test:

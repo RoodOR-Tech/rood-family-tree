@@ -1,0 +1,26 @@
+id: A000019
+title: Commission of Tyler P. Rood as First Lieutenant, 6th Iowa Cavalry, 1863
+description: State of Iowa commission, a printed form filled in by hand, with a gold seal. His oath
+  of office, with his signature, is at the foot.
+kind: document
+date_edtf: '1863-01-31'
+persons:
+- P000011
+places: []
+creator: State of Iowa
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000019.jpg
+original_file_location: null
+acquisition: Gathered by the archive owner's brother and supplied by the owner through Google Drive,
+  2026-12-31.
+digitization: Phone photograph of the original. File kept as received. The transcription was made
+  by AI from the image and needs human proofreading.
+format: image/jpeg
+sha256: 26fcf05860ba3305a2d968c4b2402b9797cff5a5997fff9c11dab0442a3dcb62
+rights: Made 1863; public domain in the United States.
+transcription: transcriptions/A000019.txt
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

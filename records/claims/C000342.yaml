@@ -1,0 +1,14 @@
+id: C000342
+subject: E000093
+property: date
+value: October 8, 1901
+date_edtf: '1901-10-08'
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: William Allison Rood, Junior — Born October 8, 1901, At Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

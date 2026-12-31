@@ -1,0 +1,10 @@
+id: T000101
+source: S000072
+locator: Label inside the oval case
+artifacts:
+- A000021
+accessed: '2026-12-31'
+missing: []
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

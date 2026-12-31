@@ -1,0 +1,9 @@
+id: E000076
+type: birth
+label: Birth of Urania Bartlett
+participants:
+- person: P000077
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

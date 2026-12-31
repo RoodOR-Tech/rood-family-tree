@@ -1,0 +1,14 @@
+id: C000351
+subject: B000073
+property: exists
+value: William Allison Rood was a parent of Katharine Joy Rood
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Daughters and sons of William Allison Rood & Kate Langstaff Rood, Dubuque Iowa ... Katharine
+    Joy Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

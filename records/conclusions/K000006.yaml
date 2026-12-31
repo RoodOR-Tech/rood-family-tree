@@ -1,0 +1,24 @@
+id: K000006
+statement: T. Palmer Rood, the Dubuque lawyer (P000001), was Tyler P. Rood, First Lieutenant of Company
+  B, 6th Iowa Cavalry (P000011).
+claims:
+- C000286
+- C000288
+- C000287
+- C000023
+- C000024
+reasoning: Two documents kept by the family name the First Lieutenant of Company B, 6th Iowa Cavalry,
+  from January 31, 1863. The governor's commission calls him Tyler P. Rood, and he signed the oath
+  that way. The company roster, certified by Captain Cram, calls him T. Palmer Rood. One post in
+  one company on one date points to one man. The family Bible gives the full name, Tyler Palmer Rood,
+  for the man who died at Dubuque on January 1, 1880, and calls him T. Palmer Rood as father of William
+  Allison Rood. The 1880 obituary says the lawyer had been a lieutenant in Captain Cram's company.
+conflicts: None found on identity. The date he left the regiment is given as May 10 and May 31, 1864.
+research_scope: 'Commission and roster read from photographs; the Bible read only in a transcription.
+  Published rosters and the 1880 newspapers were read earlier. Not examined: his compiled service
+  record and any pension file. Suggested status: probable or established, once the Bible scans are
+  checked.'
+notes: Drafted by AI. If the owner agrees, P000011 can be merged into P000001 with superseded_by.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

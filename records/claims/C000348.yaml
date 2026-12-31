@@ -1,0 +1,14 @@
+id: C000348
+subject: P000075
+property: name
+value: Dorothy Langstaff Rood
+name_type: birth
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Dorothy Langstaff Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

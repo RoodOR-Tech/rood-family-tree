@@ -1,0 +1,17 @@
+id: C000316
+subject: P000015
+property: name
+value: Amelia A. Hollingsworth, born Bartlett
+name_type: married
+status: disputed
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Amelia A. Hollingsworth (Born Bartlett)
+reasoning: The birth page has Aurelia and the death page Amelia. The death page also has Amelia for
+  her mother, whom two 1880 notices call Aurelia. Either the writer or the transcriber may have misread
+  the name. The scan should settle it.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

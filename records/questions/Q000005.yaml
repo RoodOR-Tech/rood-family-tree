@@ -1,16 +1,20 @@
 id: Q000005
-question: What were the given names of Mrs. H. F. Hetherington, Mrs. Tisdale and Mrs. J. H.
-  Hollingsworth?
+question: What were the given names of Mrs. H. F. Hetherington, Mrs. Tisdale and Mrs. J. H. Hollingsworth?
 status: open
 about:
 - P000006
 - P000014
 - P000015
+- T000096
+- T000098
 next_steps:
 - 1850 and 1860 census for the Bartlett household.
 - Marriage records.
+- 'Owner: review K000007.'
 notes: 'Mrs. John Bartlett''s name is now known: Aurelia Clark Bartlett. Mrs. Tisdale was Hattie
-  (sworn statement of 1867).'
+  (sworn statement of 1867). The family Bible, read in transcription on 2026-12-31, gives Harriet
+  Bartlett Hetherington, and Aurelia Ann (or Amelia A.) for Mrs. Hollingsworth. It suggests Mrs.
+  Tisdale and Mrs. Hetherington were the same woman (K000007).'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

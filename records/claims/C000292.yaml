@@ -1,0 +1,14 @@
+id: C000292
+subject: E000076
+property: date
+value: August 17, 1840
+date_edtf: '1840-08-17'
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Urania Bartlett — Born August 17th 1840
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

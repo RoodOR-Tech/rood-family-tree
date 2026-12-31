@@ -14,28 +14,35 @@ about:
 - A000015
 - T000088
 - A000016
+- T000097
+- T000094
+- T000095
 for:
 - Same name, and the obituary puts the son in Portland, Oregon.
 - He is the only William A. Rood in the volume.
-- His son was named John Bartlett Rood (John B. in the 1910 census index, in full in the son's
-  obituary). Bartlett was Angie's maiden name, and her father was John H. Bartlett.
-- His middle name was Allison. Angie's obituary says her husband was a law partner of the late
-  Senator Allison, that is William B. Allison of Dubuque.
-- His wife and two daughters were born in Iowa, the elder girl about 1896, so the family came
-  from there.
+- His son was named John Bartlett Rood (John B. in the 1910 census index, in full in the son's obituary).
+  Bartlett was Angie's maiden name, and her father was John H. Bartlett.
+- His middle name was Allison. Angie's obituary says her husband was a law partner of the late Senator
+  Allison, that is William B. Allison of Dubuque.
+- His wife and two daughters were born in Iowa, the elder girl about 1896, so the family came from
+  there.
 - Born in 1868, he fits a couple who married in January 1865.
-- The 1910 census index says he was born in Iowa about 1869, his father in New York and his
-  mother in Iowa. T. Palmer Rood was born at Elmira, New York, and the Bartletts were early
-  settlers of Dubuque, Iowa.
+- The 1910 census index says he was born in Iowa about 1869, his father in New York and his mother
+  in Iowa. T. Palmer Rood was born at Elmira, New York, and the Bartletts were early settlers of
+  Dubuque, Iowa.
+- 'The family Bible names him: William Allison Rood, son of T. Palmer Rood and Angie Bartlett Rood,
+  born at Dubuque on September 17, 1868. The next column lists his children with Kate Langstaff Rood:
+  Dorothy, Marjorie and John Bartlett, the three children in the 1910 census household, with two
+  others (T000097).'
 against:
 - Angie is not listed at that address, though she may have moved there later.
 - The name Allison and the birth year come from a family tree that anyone can edit.
-- No source seen names his parents.
+- The Bible has been read only in a transcription.
 test:
 - The 1870 or 1880 census of Dubuque, for a son William in T. Palmer or Angie Rood's household.
 - His death certificate, 1953, which should name his parents.
-notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block
-  is signed. See K000005. The tests listed would strengthen it.
+notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block is signed.
+  See K000005. The tests listed would strengthen it.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

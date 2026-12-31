@@ -1,0 +1,9 @@
+id: E000091
+type: birth
+label: Birth of Dorothy Langstaff Rood
+participants:
+- person: P000075
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

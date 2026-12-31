@@ -1,0 +1,14 @@
+id: C000310
+subject: P000006
+property: name
+value: Harriet Bartlett Hetherington
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Harriet Bartlett Hetherington — Died June 20th 1926
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

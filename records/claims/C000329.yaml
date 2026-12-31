@@ -1,0 +1,21 @@
+id: C000329
+subject: E000072
+property: date
+value: September 17, 1868
+date_edtf: '1868-09-17'
+status: unverified
+evidence:
+- citation: T000097
+  information: primary
+  evidence: direct
+  quote: 'William Allison Rood, Son of T. Palmer Rood and Angie [Annette?] Bartlett Rood: Born September
+    17th 1868, At Dubuque Iowa'
+- citation: T000087
+  information: secondary
+  evidence: indirect
+  quote: William Allison Rood 1868–1953
+reasoning: A note beside the entry says 'my mothers handwriting'. If so, his mother wrote it. The
+  year alone was recorded before as C000266.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

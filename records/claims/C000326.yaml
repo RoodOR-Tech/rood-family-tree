@@ -1,0 +1,13 @@
+id: C000326
+subject: E000001
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Angie B. Bartlett — Born August 9, 1846, Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

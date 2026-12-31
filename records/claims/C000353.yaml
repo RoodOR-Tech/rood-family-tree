@@ -1,0 +1,24 @@
+id: C000353
+subject: E000070
+property: date
+value: November 24, 1987
+date_edtf: '1987-11-24'
+status: unverified
+evidence:
+- citation: T000104
+  information: secondary
+  evidence: indirect
+  quote: died Tuesday in a Portland hospital
+- citation: T000083
+  information: secondary
+  evidence: indirect
+  quote: Wife of John Sr. Juliet Field Married 1925 · Died 1987
+- citation: T000084
+  information: secondary
+  evidence: indirect
+  quote: In 1925, he married Juliet Field; she died in 1987.
+reasoning: The paper is dated Sunday, November 29, 1987. The Tuesday before was November 24, which
+  is also written on the clipping by hand. The year alone was recorded before as C000242.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

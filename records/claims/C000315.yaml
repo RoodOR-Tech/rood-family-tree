@@ -1,0 +1,16 @@
+id: C000315
+subject: P000015
+property: name
+value: Aurelia Ann Bartlett
+name_type: birth
+status: disputed
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: indirect
+  quote: Aurelia Ann Bartlett — Born March 6, 1836 (In Maine)
+reasoning: 'Matched to Mrs. Hollingsworth by date: 72 years and three months at June 4, 1908 gives
+  a birth about March 1836.'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

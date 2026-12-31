@@ -13,10 +13,15 @@ evidence:
   information: secondary
   evidence: direct
   quote: died suddenly January 1st, 1880, in this city
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Tyler Palmer Rood — Died Jan. 1st 1880, Aged thirty nine years and six months (At Dubuque
+    Iowa)
 reasoning: A friend's statement printed on Saturday, January 3 says he died at '4:30 p. m. yesterday'.
-  That would be January 2, but the same article sets the events on Thursday, New Year's Day,
-  and two notices give January 1. The statement was probably worded a day earlier. That reading
-  is recorded as C000068. Agrees with C000004 and falls inside the range in C000030.
+  That would be January 2, but the same article sets the events on Thursday, New Year's Day, and
+  two notices give January 1. The statement was probably worded a day earlier. That reading is recorded
+  as C000068. Agrees with C000004 and falls inside the range in C000030.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

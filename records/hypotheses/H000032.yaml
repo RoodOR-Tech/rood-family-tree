@@ -1,0 +1,20 @@
+id: H000032
+statement: The couple in A000026 are William Allison Rood and Kate Langstaff.
+status: open
+about:
+- P000003
+- P000073
+- A000026
+for:
+- The family research package labels it that way.
+against:
+- No name, date or studio is visible.
+- They married in October 1894. The high lace collar and pouched blouse look more like the early
+  1900s. This is an impression, not an expert dating.
+test:
+- Photograph the back and the whole mount.
+- Ask a costume or photograph specialist to date it.
+- Ask relatives whether it could be another couple in the family.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

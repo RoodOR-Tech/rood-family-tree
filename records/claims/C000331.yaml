@@ -1,0 +1,14 @@
+id: C000331
+subject: P000003
+property: name
+value: William Allison Rood
+name_type: birth
+status: unverified
+evidence:
+- citation: T000097
+  information: primary
+  evidence: direct
+  quote: William Allison Rood, Son of T. Palmer Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

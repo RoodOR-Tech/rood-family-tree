@@ -1,0 +1,14 @@
+id: C000293
+subject: E000077
+property: date
+value: September 8, 1841
+date_edtf: '1841-09-08'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Urania Bartlett — Died Sept. 8, 1841, Aged thirteen months (Maquoketa, Iowa)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

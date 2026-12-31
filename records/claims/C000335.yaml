@@ -1,0 +1,17 @@
+id: C000335
+subject: E000088
+property: date
+value: September 30, 1954
+date_edtf: '1954-09-30'
+status: unverified
+evidence:
+- citation: T000095
+  information: undetermined
+  evidence: direct
+  quote: Kate L. Rood Passed away Sept. 30 1954
+- citation: T000103
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

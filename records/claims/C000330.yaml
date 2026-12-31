@@ -1,0 +1,14 @@
+id: C000330
+subject: E000072
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000097
+  information: primary
+  evidence: direct
+  quote: 'William Allison Rood, Son of T. Palmer Rood and Angie [Annette?] Bartlett Rood: Born September
+    17th 1868, At Dubuque Iowa'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

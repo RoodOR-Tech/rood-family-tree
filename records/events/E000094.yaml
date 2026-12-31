@@ -1,0 +1,9 @@
+id: E000094
+type: death
+label: Death of William Allison Rood, Jr.
+participants:
+- person: P000081
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

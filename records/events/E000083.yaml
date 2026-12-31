@@ -1,0 +1,9 @@
+id: E000083
+type: death
+label: Death of Harriet Bartlett Hetherington
+participants:
+- person: P000006
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

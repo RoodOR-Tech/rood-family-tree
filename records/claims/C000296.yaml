@@ -1,0 +1,13 @@
+id: C000296
+subject: E000078
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Born November 16, 1854, Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'
