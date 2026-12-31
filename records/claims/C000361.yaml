@@ -1,0 +1,18 @@
+id: C000361
+subject: B000077
+property: exists
+value: Rockwell Rood was the father of Mrs. Jeanette Ellis
+status: unverified
+evidence:
+- citation: T000108
+  information: secondary
+  evidence: direct
+  quote: Her father was Rockwell ROOD, and her mother was Sally DAVIS
+- citation: T000109
+  information: undetermined
+  evidence: direct
+reasoning: The sketch and the index are about the wife of Claudius Ellis of Dane County, Wisconsin.
+  Simeon Rood's 1896 obituary names his sister Mrs. Jeanette Ellis of Wisconsin.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

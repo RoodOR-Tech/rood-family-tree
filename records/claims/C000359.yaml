@@ -1,0 +1,13 @@
+id: C000359
+subject: B000075
+property: exists
+value: Alpheus Davis was the father of Sally Rood
+status: unverified
+evidence:
+- citation: T000105
+  information: primary
+  evidence: direct
+  quote: my daughter Sally Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

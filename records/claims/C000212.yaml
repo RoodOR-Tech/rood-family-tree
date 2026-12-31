@@ -7,8 +7,8 @@ evidence:
 - citation: T000053
   information: undetermined
   evidence: indirect
-  quote: 'Three brothers and one sister also survive: Elmendorf Rood of Brooklyn; Harvey Rood
-    of Michigan; B. F. Rood of Sweden'
+  quote: 'Three brothers and one sister also survive: Elmendorf Rood of Brooklyn; Harvey Rood of
+    Michigan; B. F. Rood of Sweden'
 - citation: T000054
   information: secondary
   evidence: indirect
@@ -21,6 +21,9 @@ evidence:
   information: primary
   evidence: indirect
   quote: Enlisted in 107 N.Y. Vols and transfrd to 60th N.Y. Vet- Vols.
+- citation: T000106
+  information: primary
+  evidence: indirect
 conclusion: K000004
 recorded:
   by: ai:claude-code

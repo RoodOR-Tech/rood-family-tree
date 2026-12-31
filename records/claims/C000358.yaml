@@ -1,0 +1,13 @@
+id: C000358
+subject: P000082
+property: birthplace
+value: Saratoga County, New York
+status: unverified
+evidence:
+- citation: T000108
+  information: secondary
+  evidence: direct
+  quote: Sally DAVIS, born in Saratoga [County], NY
+recorded:
+  by: ai:claude
+  date: '2026-12-31'
