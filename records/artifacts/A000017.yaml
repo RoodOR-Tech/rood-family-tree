@@ -9,16 +9,16 @@ persons:
 places:
 - L000002
 creator: FamilySearch
-original_owner: null
-custodian: null
-physical_location: null
+original_owner: 'null'
+custodian: 'null'
+physical_location: 'null'
 digital_location: media/A000017.jpg
-original_file_location: null
+original_file_location: 'null'
 acquisition: Supplied by the archive's owner, 2026-12-26.
 digitization: Screenshot. The transcription was made by AI from the image and needs human proofreading.
 format: image/jpeg
 sha256: 29364682b2af67be0ceef3269844bb9c0c61c2d16e3a94f8a6795aa0968a2c37
-rights: FamilySearch index entry. Keep private.
+rights: Public death index. The index entry and screen are FamilySearch's; its terms apply.
 transcription: transcriptions/A000017.txt
 recorded:
   by: ai:claude-code

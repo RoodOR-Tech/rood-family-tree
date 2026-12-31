@@ -11,8 +11,14 @@ Never add rules to those files; change this one.
 3. Run `find` for the person, place, source and image, including variant spellings,
    before creating a record. It also searches the research log, so you do not repeat a
    failed search.
-4. Run `git fetch` and check open pull requests. They may hold newer records than `main`.
+4. Run `git fetch`, then read every open pull request and every branch that `status` lists
+   as not yet on `main`. They may hold newer records than `main`. Research done without
+   this step has been duplicated before.
 5. Work on a branch. Never commit to `main` and never merge your own work.
+
+Keep pull requests small, about one question or 10 to 20 documents, and ask for them to be
+merged as soon as the checks pass. Unverified records belong on `main`; a missing signature
+is not a reason to hold research on a branch.
 
 ## Evidence rules
 - Never fabricate a fact, name, date, quotation, URL or citation. Use `null` or
@@ -32,7 +38,7 @@ Never add rules to those files; change this one.
 ## What needs a human
 You may set a claim to `unverified`, `possible` or `disputed`. Only a human may:
 - set or change `established`, `probable` or `disproven`
-- fill in any `review` block
+- fill in any `review` block, or run `archive.py sign`
 - merge identities, or change a claim that already has a `review` block
 - decide that a person is not living
 
@@ -60,6 +66,7 @@ content to an outside service without the owner's approval.
     python scripts/archive.py show P000001   # a record, its facts, family and links
     python scripts/archive.py new claim      # next ID unused on any fetched branch
     python scripts/archive.py validate       # must pass; explain any WARNING you leave
+    python scripts/archive.py summary        # the status table shown on GitHub
     python scripts/archive.py build          # reading copy, facts.csv, SQLite, GEDCOM into build/
     python -m unittest discover tests        # after changing anything in scripts/
 

@@ -1,0 +1,13 @@
+id: C000278
+subject: F000015
+property: exists
+value: Simeon Rood and Damaris Munger were married
+status: unverified
+evidence:
+- citation: T000057
+  information: secondary
+  evidence: direct
+  quote: Simeon Rood and Damaris Munger, 19 October, 1784
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

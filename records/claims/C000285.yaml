@@ -1,0 +1,13 @@
+id: C000285
+subject: F000022
+property: exists
+value: William Allison Rood and Kate L. Rood were married
+status: unverified
+evidence:
+- citation: T000086
+  information: undetermined
+  evidence: direct
+  quote: Kate L Rood, Wife
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

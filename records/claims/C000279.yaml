@@ -1,0 +1,13 @@
+id: C000279
+subject: F000016
+property: exists
+value: Rockwell Rood and Matilda Taylor were married
+status: unverified
+evidence:
+- citation: T000062
+  information: secondary
+  evidence: direct
+  quote: After Thomas' death in Victory, Matilda married Rockwell Rood around 1844
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

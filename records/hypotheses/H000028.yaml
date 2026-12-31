@@ -1,0 +1,29 @@
+id: H000028
+statement: T. Palmer Rood (P000001) was with the 6th Iowa Cavalry at Whitestone Hill on September
+  3, 1863.
+status: open
+about:
+- P000001
+- T000016
+- T000092
+- T000093
+for:
+- His 1880 obituary says he served with his regiment under General Sully on the frontier (T000016).
+  Sully led the 1863 expedition.
+- The regiment was in the attack (T000092, T000093).
+- His captain, D. C. Cram, led a two-company scout on the march there (T000093), so Company B appears
+  to have been on the expedition.
+against:
+- No source seen places him there by name.
+- General Sully reported leaving four companies at the wagon camp that day (T000093). They are not
+  named.
+- He was away from the regiment at least once (T000002), and the date of his gunshot wound is not
+  known.
+test:
+- Muster rolls of Company B for September and October 1863.
+- His compiled service record and pension file, which should date the wound.
+notes: The tribes remember the event as a massacre, and oral history holds that many women and children
+  were killed (T000092). Any narrative should say so.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

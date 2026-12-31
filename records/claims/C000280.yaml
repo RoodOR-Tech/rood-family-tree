@@ -1,0 +1,13 @@
+id: C000280
+subject: F000017
+property: exists
+value: Benjamin F. Rood and Helen Burpee were married
+status: unverified
+evidence:
+- citation: T000063
+  information: secondary
+  evidence: direct
+  quote: In 1879 he was united in marriage to Miss Helen Burpee, of Sweden.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

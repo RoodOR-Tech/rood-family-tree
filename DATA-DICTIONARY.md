@@ -31,7 +31,8 @@ IDs are a letter and six digits. They carry no meaning and never change.
   inventing one: `name`, `sex`, `exists`, `date`, `place`, `occupation`,
   `military_service`, `affiliation`, `residence`, `role`, `cause`.
 - `value`: plain-language value. `date_edtf`: machine date, required when property is `date`.
-- `evidence[]`: `citation`, `information`, `evidence`, optional `quote`.
+- `evidence[]`: `citation`, `information`, `evidence`, optional `quote`. A quote is exact. Use
+  `...` for anything left out and `;` between fields taken from a form or table.
 
 `exists` asserts a couple or relationship. The value says what is asserted.
 

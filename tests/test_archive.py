@@ -26,7 +26,7 @@ class Exports(unittest.TestCase):
         self.claim("C000001", "E000001", "date", "1850", date_edtf="1850")
         self.claim("C000002", "P000003", "occupation", "Weaver")
 
-    def put(self, kind, i, **fields):
+    def put(self, kind, i, /, **fields):
         d = archive.ROOT / "records" / archive.TYPES[kind][1]
         d.mkdir(parents=True, exist_ok=True)
         (d / f"{i}.yaml").write_text(archive.yaml.safe_dump({"id": i, "recorded": BY, **fields}))
@@ -79,6 +79,47 @@ class Exports(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()) as out:
             archive.new("claim")
         self.assertIn("C000010", out.getvalue())
+
+    def test_quote_must_be_in_the_transcription(self):
+        d = archive.ROOT / "transcriptions"
+        d.mkdir()
+        (d / "A000001.txt").write_text("She was born\nAug. 9, 18-\n46.")
+        self.put("artifact", "A000001", title="Clip", description="Clip", kind="clipping", date_edtf="XXXX",
+                 persons=[], places=[], transcription="transcriptions/A000001.txt", **dict.fromkeys(
+                     ("creator", "original_owner", "custodian", "physical_location", "digital_location",
+                      "original_file_location", "acquisition", "digitization", "format", "sha256", "rights")))
+        self.put("citation", "T000002", source="S000001", locator="Page 2", artifacts=["A000001"], missing=[])
+        for i, quote in (("C000003", "born Aug. 9, 1846"), ("C000004", "born ... 1849")):
+            self.put("claim", i, subject="P000001", property="note", value="x", status="unverified", evidence=[
+                {"citation": "T000002", "information": "secondary", "evidence": "direct", "quote": quote}])
+        warnings = " ".join(archive.validate()[2])
+        self.assertNotIn("C000003: quote", warnings)
+        self.assertIn("C000004: quote not found", warnings)
+
+    def sign(self, *answers):
+        answers = iter(answers)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return archive.sign("K000001", lambda _: next(answers))
+
+    def test_signing(self):
+        self.put("conclusion", "K000001", statement="Ann was a weaver", claims=["C000002"], reasoning="x",
+                 conflicts="None", research_scope="x")
+        path = archive.ROOT / "records/claims/C000002.yaml"
+        before = path.read_text()
+        self.assertTrue(self.sign(""))
+        self.assertTrue(self.sign("probable", "Pat Example", "no"))
+        self.assertEqual(before, path.read_text())
+        self.assertEqual(self.sign("probable", "Pat Example", "yes"), [])
+        claim = archive.load()[0]["claim"]["C000002"]
+        self.assertEqual((claim["status"], claim["conclusion"], claim["review"]["by"]),
+                         ("probable", "K000001", "human:Pat Example"))
+        self.assertEqual(archive.validate()[1], [])
+        self.assertTrue(self.sign("probable", "Pat Example", "yes"))  # already signed
+
+    def test_dashboard_counts_and_escapes(self):
+        out = self.build()["dashboard.html"]
+        self.assertIn("0 of 2 claims verified", out)
+        self.assertNotIn("<script>x", out)
 
 
 if __name__ == "__main__":

@@ -3,12 +3,13 @@ subject: E000038
 property: date
 value: July 25, 1844
 date_edtf: '1844-07-25'
-status: unverified
+status: disputed
 evidence:
 - citation: T000046
   information: secondary
   evidence: direct
   quote: Louisa M., dau. of Simeon & Lydia A.; July 25, 1844 - March 3, 1906
+reasoning: Conflicts with C000146. The 1850 census gives age 4, which would put her birth about 1846.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

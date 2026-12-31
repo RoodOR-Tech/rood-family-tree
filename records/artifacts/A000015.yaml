@@ -1,7 +1,7 @@
 id: A000015
 title: 'FamilySearch: William A Rood''s household, 1910 census, Portland'
-description: Phone screenshot of the index entry's list of wife and children, with a link to
-  a family-tree profile. The census page shows only as an unreadable thumbnail.
+description: Phone screenshot of the index entry's list of wife and children, with a link to a family-tree
+  profile. The census page shows only as an unreadable thumbnail.
 kind: document
 date_edtf: '1910'
 persons:
@@ -12,16 +12,17 @@ persons:
 - P000075
 places: []
 creator: FamilySearch
-original_owner: null
-custodian: null
-physical_location: null
+original_owner: 'null'
+custodian: 'null'
+physical_location: 'null'
 digital_location: media/A000015.jpg
-original_file_location: null
+original_file_location: 'null'
 acquisition: Supplied by the archive's owner, 2026-12-26.
 digitization: Screenshot. The transcription was made by AI from the image and needs human proofreading.
 format: image/jpeg
 sha256: ca3b8a6aa3a8b9d15a07efd120568c26463bdb1b9e56b604f06289da1b20dd76
-rights: FamilySearch index of a public-domain census. Keep private.
+rights: The census is in the public domain in the United States. The index and screen are FamilySearch's;
+  its terms apply.
 transcription: transcriptions/A000015.txt
 recorded:
   by: ai:claude-code

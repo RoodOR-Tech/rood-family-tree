@@ -1,7 +1,7 @@
 id: A000013
 title: 'Oregonian, Jan. 22, 2000: obituary of John Bartlett Rood, Sr.'
-description: Phone screenshot of a newspaper database's text of the obituary, not an image of
-  the printed page.
+description: Phone screenshot of a newspaper database's text of the obituary, not an image of the
+  printed page.
 kind: document
 date_edtf: '2000-01-22'
 persons:
@@ -11,16 +11,17 @@ persons:
 places:
 - L000009
 creator: The Oregonian
-original_owner: null
-custodian: null
-physical_location: null
+original_owner: 'null'
+custodian: 'null'
+physical_location: 'null'
 digital_location: media/A000013.jpg
-original_file_location: null
+original_file_location: 'null'
 acquisition: Supplied by the archive's owner, 2026-12-26.
 digitization: Screenshot. The transcription was made by AI from the image and needs human proofreading.
 format: image/jpeg
 sha256: 3270ff21ff8d1fbe265169978010de18ed4011e7ea61066834bfe0d9a80a7702
-rights: Published 2000; in copyright. Keep private.
+rights: Published in The Oregonian in 2000, so not private, but still in copyright. Cite or quote
+  briefly; do not reprint.
 transcription: transcriptions/A000013.txt
 recorded:
   by: ai:claude-code

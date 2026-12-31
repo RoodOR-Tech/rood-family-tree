@@ -1,0 +1,20 @@
+id: C000281
+subject: F000018
+property: exists
+value: Benjamin Munger and Mercy Northrop were married
+status: unverified
+evidence:
+- citation: T000073
+  information: secondary
+  evidence: indirect
+  quote: Demaris, dau. of Benjamin and Mercy Munger, July 27.
+- citation: T000077
+  information: secondary
+  evidence: indirect
+  quote: 'Benjamin Munger, b. East Guilford, Conn., July 12, 1731; m. Hercy Northrop. Children: Damaris,
+    b. Bethlem, Conn., July 27, 1765.'
+reasoning: 'Inferred: the sources name them as the parents of Damaris Munger. No marriage record
+  has been seen.'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

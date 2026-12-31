@@ -1,0 +1,13 @@
+id: C000275
+subject: F000012
+property: exists
+value: Simeon Rood and Lydia A. Palmer were married
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: ripened into marriage in 1839
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

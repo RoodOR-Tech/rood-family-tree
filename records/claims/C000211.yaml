@@ -1,21 +1,20 @@
 id: C000211
 subject: P000052
 property: military_service
-value: Private, Company E, 107th New York Infantry, from February 27, 1864; moved to Company
-  A, 60th New York Infantry, June 5, 1865; discharged July 31, 1865
+value: Private, Company E, 107th New York Infantry, from February 27, 1864; moved to Company A, 60th
+  New York Infantry, June 5, 1865; discharged July 31, 1865
 status: unverified
 evidence:
 - citation: T000064
   information: primary
   evidence: direct
-  quote: Benjamin F. Rood, Priv, A, 60th N.Y. V. Vol, Feby 27 1864, July 31 1865. Enlisted in
-    107 N.Y. Vols and transfrd to 60th N.Y. Vet- Vols.
+  quote: Benjamin F. Rood; Priv; 60th N.Y. V. Vol; Feby 27 1864; July 31 1865; Enlisted in 107 N.Y.
+    Vols and transfrd to 60th N.Y. Vet- Vols.
 - citation: T000065
   information: undetermined
   evidence: direct
   quote: ROOD, BENJAMIN F.-Age, 18 years. Enlisted at Westfield, to serve three years, and mustered
-    in as private, Co. E, February 27, 1864; transferred to Co. A, Sixtieth Infantry, June 5,
-    1865.
+    in as private, Co. E, February 27, 1864; transferred to Co. A, Sixtieth Infantry, June 5, 1865.
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

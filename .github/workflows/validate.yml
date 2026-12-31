@@ -19,10 +19,28 @@ jobs:
       - if: github.event_name == 'pull_request'
         run: python scripts/archive.py guard "origin/${{ github.base_ref }}"
       - run: python scripts/archive.py build
+      - run: python scripts/archive.py summary >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:
           name: family-archive
           path: |
             build/family-archive.html
             build/facts.csv
+            build/dashboard.html
           retention-days: ${{ github.event_name == 'pull_request' && 7 || 90 }}
+      - if: github.event_name == 'push'
+        run: mkdir site && cp build/dashboard.html site/index.html
+      - if: github.event_name == 'push' && github.event.repository.has_pages
+        uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+  # Publishes the dashboard only, never the reading copy (see PRIVACY.md). Runs once Pages is
+  # switched on: Settings, Pages, Source: GitHub Actions.
+  dashboard:
+    if: github.event_name == 'push' && github.event.repository.has_pages
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

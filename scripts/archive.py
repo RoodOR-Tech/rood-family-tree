@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Archive tool: status, find, show, new, validate, guard, build. Records in records/ are authoritative;
+"""Archive tool: status, find, show, new, sign, validate, guard, build. Records in records/ are authoritative;
 everything in build/ is generated and disposable."""
 import csv, datetime, hashlib, json, re, sqlite3, subprocess, sys
 from collections import defaultdict
@@ -156,11 +156,31 @@ def validate():
                 elif key == "digital_location" and \
                         hashlib.sha256(f.read_bytes()).hexdigest() != a["sha256"]:
                     errors.append(f"{i}: checksum mismatch, {loc} has changed")
+    warnings += unmatched_quotes(data)
     used = {a["digital_location"] for a in data["artifact"].values()}
     for f in (ROOT / "media").rglob("*"):
         if f.is_file() and f.relative_to(ROOT).as_posix() not in used:
             errors.append(f"{f.relative_to(ROOT)}: no artifact record")
     return data, errors, warnings
+
+
+def unmatched_quotes(data):
+    """Quotes that are not in the transcription they cite. Letters and digits are compared,
+    so line breaks and punctuation do not matter. '...' and ';' separate parts of a quote."""
+    def plain(s):
+        return re.sub(r"[\W_]+", "", s).casefold()
+    out, texts = [], {}
+    for a, rec in data["artifact"].items():
+        f = ROOT / (rec["transcription"] or "")
+        if f.is_file():
+            texts[a] = plain(re.sub(r"-\n\s*", "", f.read_text(encoding="utf-8")))
+    for i, c in data["claim"].items():
+        for e in c["evidence"]:
+            body = "".join(texts.get(a, "") for a in data["citation"][e["citation"]]["artifacts"])
+            parts = re.split(r"\.\.\.|\u2026|;|\[[^\]]*\]", e.get("quote", ""))
+            if body and not all(plain(x) in body for x in parts):
+                out.append(f"{i}: quote not found in the transcription cited by {e['citation']}")
+    return out
 
 
 def git(*args):
@@ -170,15 +190,20 @@ def git(*args):
 
 def guard(base):
     """Compare with a base branch: protects originals, IDs and reviewed records."""
-    errors = []
+    errors, warnings = [], []
     base = git("merge-base", base, "HEAD").strip()
     for line in git("diff", "--name-status", "--no-renames", base, "--",
-                    "media", "records").splitlines():
+                    "media", "records", "transcriptions").splitlines():
         state, path = line.split("\t", 1)
         if state == "A":
             continue
         if path.startswith("media/"):
             errors.append(f"{path}: originals must not be changed or removed")
+        elif path.startswith("transcriptions/"):
+            if state == "D":
+                errors.append(f"{path}: transcriptions must not be removed")
+            else:
+                warnings.append(f"{path}: transcription changed; check it against the image")
         elif state == "D":
             errors.append(f"{path}: records are never deleted; use superseded_by")
         else:
@@ -188,7 +213,7 @@ def guard(base):
                 errors.append(f"{path}: reviewed record changed without a new human review")
             elif old.get("review") and not new.get("review"):
                 errors.append(f"{path}: human review removed")
-    return errors
+    return errors, warnings
 
 
 def new(kind):
@@ -268,6 +293,8 @@ def build(all_claims):
     import report
     r = report.Report(public, ROOT, hidden, parse)
     (out / "family-archive.html").write_text(r.html(), encoding="utf-8")
+    import dashboard
+    (out / "dashboard.html").write_text(dashboard.page(public, ROOT, parse), encoding="utf-8")
     with (out / "facts.csv").open("w", newline="", encoding="utf-8-sig") as f:
         r.facts_csv(f)
 
@@ -339,6 +366,65 @@ def build(all_claims):
     return []
 
 
+def unmerged():
+    """Branches with work that is not on main yet."""
+    try:
+        refs_ = git("for-each-ref", "--no-merged=origin/main", "--sort=-committerdate",
+                    "--format=%(refname:short) %(committerdate:short)", "refs/remotes", "refs/heads")
+    except (OSError, subprocess.CalledProcessError):
+        return ["  could not check; run git fetch"]
+    return [f"  {x}" for x in refs_.splitlines()]
+
+
+def sign(i, ask=input):
+    """A person approves a conclusion or closes a hypothesis. Agents must not run this."""
+    data, errors, _ = validate()
+    if errors:
+        return errors
+    kind = {"K": "conclusion", "H": "hypothesis"}.get(i[:1])
+    rec = data.get(kind, {}).get(i)
+    if not rec:
+        return [f"{i}: give the ID of a conclusion (K) or hypothesis (H)"]
+    if "review" in rec:
+        return [f"{i}: already signed by {rec['review']['by'][6:]}"]
+    print(yaml.safe_dump({k: v for k, v in rec.items() if k not in ("recorded", "claims")},
+                         sort_keys=False, allow_unicode=True, width=95))
+    for c in rec.get("claims", []):
+        print(f"{c} {views.summary(c, data)}")
+        for e in data["claim"][c]["evidence"]:
+            t = data["citation"][e["citation"]]
+            files = [data["artifact"][a]["digital_location"] for a in t["artifacts"]]
+            print(f"   {views.summary(e['citation'], data)}\n   \"{e.get('quote', 'no quote')}\"")
+            print(f"   image: {', '.join(files) or 'none stored'}; missing: {'; '.join(t['missing']) or 'nothing'}")
+    choices = ("probable", "established", "disproven") if kind == "conclusion" else ("supported", "rejected")
+    status_ = ask(f"\nYour decision ({', '.join(choices)}), or Enter to stop: ").strip().lower()
+    if status_ not in choices:
+        return ["nothing was signed"]
+    name = ask("Your full name: ").strip()
+    if not name or ask("Have you read the evidence yourself, not only this summary? (yes/no): ").strip().lower() != "yes":
+        return ["nothing was signed"]
+    block = f"review:\n  by: {json.dumps('human:' + name, ensure_ascii=False)}\n  date: '{datetime.date.today()}'\n"
+    before = {}
+    for j in [i] + rec.get("claims", []):
+        k = "claim" if j[0] == "C" else kind
+        path = ROOT / "records" / TYPES[k][1] / f"{j}.yaml"
+        old = before[path] = path.read_text(encoding="utf-8")
+        text = old
+        if k != "conclusion":
+            text = re.sub(r"(?m)^status: .*$", f"status: {status_}", text, count=1)
+        if k == "claim":
+            text = re.sub(r"(?m)^conclusion: .*\n", "", text).rstrip("\n") + f"\nconclusion: {i}"
+        path.write_text(text.rstrip("\n") + "\n" + block, encoding="utf-8")
+    errors = validate()[1]
+    if errors:
+        for path, old in before.items():
+            path.write_text(old, encoding="utf-8")
+        return errors + ["nothing was signed"]
+    print(f"Signed {i}" + (f" and {len(before) - 1} claims" if len(before) > 1 else "")
+          + ". Commit the change and open a pull request.")
+    return []
+
+
 def look(a):
     """status, find and show: read-only, and usable even while some records are broken."""
     data, errors = load()
@@ -346,6 +432,9 @@ def look(a):
         print("ERROR", e, file=sys.stderr)
     if a[0] == "status":
         print(views.status(data))
+        waiting = unmerged()
+        print(f"\nBRANCHES NOT YET ON MAIN ({len(waiting)}) Read these before starting new research.")
+        print("\n".join(waiting))
     elif a[0] == "show":
         for i in a[1:]:
             text = views.show(i.upper(), data, refs, lambda r: yaml.safe_dump(
@@ -363,17 +452,24 @@ def main(a):
         return look(a)
     if len(a) == 2 and a[0] == "new" and a[1] in TYPES:
         return new(a[1])
+    if a == ["summary"]:
+        import dashboard
+        return print(dashboard.summary(load()[0]))
     warnings = []
     if a == ["validate"]:
         data, errors, warnings = validate()
         print(", ".join(f"{len(v)} {k}" for k, v in data.items() if v))
+    elif len(a) == 2 and a[0] == "sign":
+        if not sys.stdin.isatty():
+            sys.exit("sign needs a person at a keyboard")
+        errors = sign(a[1].upper())
     elif len(a) == 2 and a[0] == "guard":
-        errors = guard(a[1])
+        errors, warnings = guard(a[1])
     elif a in (["build"], ["build", "--all"]):
         errors = build("--all" in a)
     else:
         sys.exit("usage: archive.py status | find <words> | show <ID>... | new <type> | validate |\n"
-                 "                  guard <base> | build [--all]\n"
+                 "                  sign <K or H ID> | guard <base> | summary | build [--all]\n"
                  "types: " + ", ".join(TYPES))
     for w in warnings:
         print("WARNING", w)
