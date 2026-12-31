@@ -9,6 +9,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: She was born Aug. 9, 1846.
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Angie B. Bartlett — Born August 9, 1846, Dubuque Iowa
 reasoning: The year is slightly blurred.
 recorded:
   by: ai:claude-code

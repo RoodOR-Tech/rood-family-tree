@@ -1,0 +1,9 @@
+id: E000085
+type: birth
+label: Birth of Harriet Eveline Bartlett
+participants:
+- person: P000014
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

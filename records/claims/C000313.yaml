@@ -1,0 +1,15 @@
+id: C000313
+subject: E000085
+property: place
+value: Dubuque, Iowa
+status: possible
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: indirect
+  quote: Harriet Eveline Bartlett — Born August 31, 1842, Dubuque
+reasoning: The entry gives no married name. It is attached to Mrs. Tisdale because Hattie is a common
+  short form of Harriet, and the page lists only one Harriet among the Bartlett children. See H000010.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

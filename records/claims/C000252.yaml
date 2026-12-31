@@ -8,6 +8,11 @@ evidence:
   information: secondary
   evidence: direct
   quote: 'John B Rood; Relationship to Head: Son; Parents Kate L Rood, William A Rood'
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Daughters and sons of William Allison Rood & Kate Langstaff Rood, Dubuque Iowa ... John
+    Bartlett Rood — Born November 9th
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

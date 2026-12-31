@@ -1,0 +1,15 @@
+id: C000323
+subject: B000068
+property: exists
+value: John H. Bartlett was a parent of John H. Bartlett, Jr.
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: indirect
+  quote: John H. Bartlett Jr.
+reasoning: The page is headed as a family record of births and lists the Bartletts together. It does
+  not state the parents. He is Jr. to John H. Bartlett Sen. on the death page.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

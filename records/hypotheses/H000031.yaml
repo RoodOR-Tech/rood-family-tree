@@ -1,0 +1,18 @@
+id: H000031
+statement: The man with the moustache in A000024 is William Allison Rood (P000003).
+status: open
+about:
+- P000003
+- A000024
+for:
+- A pencil note on the back is reported to include 'W A Rood &'.
+- The studio on the back is reported to be in Dubuque, where he lived.
+against:
+- The back has not been seen, and the note does not say which man is which.
+- The reported age, 23, does not fit 1893.
+test:
+- Photograph the back of the print.
+- Dubuque newspapers of 1890 to 1893 for athletic or rowing clubs.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

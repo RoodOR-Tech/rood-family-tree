@@ -1,0 +1,14 @@
+id: C000350
+subject: B000072
+property: exists
+value: Kate L. Rood was a parent of William Allison Rood, Jr.
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Daughters and sons of William Allison Rood & Kate Langstaff Rood, Dubuque Iowa ... William
+    Allison Rood, Junior
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

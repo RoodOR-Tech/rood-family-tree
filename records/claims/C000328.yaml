@@ -1,0 +1,13 @@
+id: C000328
+subject: E000086
+property: place
+value: Rood plot, Linwood Cemetery, Dubuque (ashes)
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Ashes in Linwood in Rood Plot.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

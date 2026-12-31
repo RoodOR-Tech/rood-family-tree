@@ -1,0 +1,15 @@
+id: C000317
+subject: P000005
+property: name
+value: Amelia Clark Bartlett
+name_type: as_recorded
+status: disputed
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Amelia Clark Bartlett — Died Jan. 18th 1880, Aged sixty-five years (Dubuque)
+reasoning: Same death date and age as Aurelia Clark Bartlett (C000052, C000059).
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

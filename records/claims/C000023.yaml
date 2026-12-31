@@ -14,6 +14,10 @@ evidence:
 - citation: T000007
   information: undetermined
   evidence: direct
+- citation: T000099
+  information: primary
+  evidence: direct
+  quote: I, Tyler P. Rood solemnly swear
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

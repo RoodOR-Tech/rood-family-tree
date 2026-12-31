@@ -1,0 +1,14 @@
+id: C000289
+subject: E000074
+property: date
+value: November 21, 1834
+date_edtf: '1834-11-21'
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Born Nov. 21, 1834 (In Maine)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

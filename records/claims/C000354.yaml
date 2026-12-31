@@ -1,0 +1,14 @@
+id: C000354
+subject: A000021
+property: depicts
+value: T. Palmer Rood, according to the label
+status: unverified
+evidence:
+- citation: T000101
+  information: undetermined
+  evidence: direct
+  quote: T. Palmer Rood
+reasoning: The label is undated and its writer is unknown.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

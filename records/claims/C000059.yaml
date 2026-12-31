@@ -13,6 +13,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: died at 8 o'clock on Sunday evening
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Died Jan. 18th 1880, Aged sixty-five years (Dubuque)
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

@@ -1,0 +1,14 @@
+id: C000340
+subject: E000092
+property: date
+value: December 3, 1898
+date_edtf: '1898-12-03'
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Born December 3rd, 1898, At Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

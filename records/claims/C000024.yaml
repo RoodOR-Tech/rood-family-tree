@@ -1,8 +1,8 @@
 id: C000024
 subject: P000011
 property: military_service
-value: First Lieutenant, Company B, 6th Iowa Cavalry, from Jan. 31, 1863; left on promotion
-  to Captain and Assistant Quartermaster of Volunteers, May 1864
+value: First Lieutenant, Company B, 6th Iowa Cavalry, from Jan. 31, 1863; left on promotion to Captain
+  and Assistant Quartermaster of Volunteers, May 1864
 status: unverified
 evidence:
 - citation: T000005
@@ -18,10 +18,14 @@ evidence:
   information: undetermined
   evidence: direct
   quote: com. Jan. 31, 1863, capt. and asst. Q. M., U.S.V., May 10, 1864
-reasoning: Two sources give May 31, 1864 and one gives May 10. The earlier date may be the new
-  commission and the later one his leaving the regiment. Not confirmed. The three sources may
-  all draw on the same army records. The OCR of the county history reads 'L . S.V.', taken here
-  as U.S.V.
+- citation: T000099
+  information: primary
+  evidence: direct
+  quote: do commission him First Lieutenant of Company B in the said 6th Regiment, to take rank from
+    the Thirty first day of January 1863
+reasoning: Two sources give May 31, 1864 and one gives May 10. The earlier date may be the new commission
+  and the later one his leaving the regiment. Not confirmed. The three sources may all draw on the
+  same army records. The OCR of the county history reads 'L . S.V.', taken here as U.S.V.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

@@ -1,0 +1,9 @@
+id: E000082
+type: death
+label: Death of Jesse H. Hollingsworth
+participants:
+- person: P000079
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

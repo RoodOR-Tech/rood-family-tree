@@ -1,0 +1,9 @@
+id: E000079
+type: death
+label: Death of John H. Bartlett, Jr.
+participants:
+- person: P000078
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

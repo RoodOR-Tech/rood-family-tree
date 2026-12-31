@@ -1,0 +1,9 @@
+id: B000068
+type: parent_child
+from: P000004
+to: P000078
+nature: unspecified
+description: John H. Bartlett is parent of John H. Bartlett, Jr.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

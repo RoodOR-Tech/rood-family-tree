@@ -1,0 +1,27 @@
+id: A000025
+title: Portrait of William A. Rood in later life
+description: Studio portrait of an older man with a white moustache and round dark glasses, in a
+  mount with a handwritten caption. The right edge of the caption is cut off.
+kind: photograph
+date_edtf: XXXX
+persons:
+- P000003
+places: []
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000025.jpg
+original_file_location: null
+acquisition: Gathered by the archive owner's brother and supplied by the owner through Google Drive,
+  2026-12-31.
+digitization: Phone photograph of the original. File kept as received. The transcription was made
+  by AI from the image and needs human proofreading.
+format: image/jpeg
+sha256: ce85cda5b38c65696c149efa68f047e955b88a3c54b8cbb103d0c5c278ac50ce
+rights: Family photograph. Photographer and copyright status not known.
+transcription: transcriptions/A000025.txt
+notes: Who wrote the caption is not known.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

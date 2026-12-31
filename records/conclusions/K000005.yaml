@@ -1,26 +1,28 @@
 id: K000005
-statement: William Allison Rood of Portland, Oregon, Water Bureau accountant in 1920 (P000016),
-  was William A. Rood, son of T. Palmer and Angie B. Rood (P000003).
+statement: William Allison Rood of Portland, Oregon, Water Bureau accountant in 1920 (P000016), was
+  William A. Rood, son of T. Palmer and Angie B. Rood (P000003).
 claims:
 - C000069
 - C000265
 - C000268
 - C000269
 - C000270
-reasoning: Angie's obituary says she moved to Portland to live with her son, William A. Rood.
-  The Portland man is the only William A. Rood in the 1920 directory. The 1910 census index
-  says he was born in Iowa about 1869, his father in New York and his mother in Iowa. T. Palmer
-  Rood was born at Elmira, New York, married Angie in January 1865 and lived at Dubuque, Iowa.
-  His middle name was Allison, and Angie's obituary says her husband was a partner of Senator
-  Allison. He named his son John Bartlett; Angie was the daughter of John H. Bartlett.
-conflicts: No source seen names his parents. The name Allison, and the years 1868 and 1953,
-  come from a FamilySearch tree that anyone can edit. The 1910 age points to about 1869 and
-  the tree says 1868, which is consistent. Angie's own birthplace has not been found in a record.
+reasoning: Angie's obituary says she moved to Portland to live with her son, William A. Rood. The
+  Portland man is the only William A. Rood in the 1920 directory. The 1910 census index says he was
+  born in Iowa about 1869, his father in New York and his mother in Iowa. T. Palmer Rood was born
+  at Elmira, New York, married Angie in January 1865 and lived at Dubuque, Iowa. His middle name
+  was Allison, and Angie's obituary says her husband was a partner of Senator Allison. He named his
+  son John Bartlett; Angie was the daughter of John H. Bartlett.
+conflicts: No source seen names his parents. The name Allison, and the years 1868 and 1953, come
+  from a FamilySearch tree that anyone can edit. The 1910 age points to about 1869 and the tree says
+  1868, which is consistent. Angie's own birthplace has not been found in a record.
 research_scope: 'Angie''s obituary, the 1910 census index, the 1920 and 1956 Portland directories,
-  and his son''s obituary. Not examined: the 1910 census page itself, the 1870, 1880, 1900 and
-  1920 censuses, and his death certificate. Suggested status: probable.'
-notes: Drafted by AI. The archive's owner accepted this on 2026-12-26. The review block, and
-  the status of the claims, wait for the owner to sign.
+  and his son''s obituary. Not examined: the 1910 census page itself, the 1870, 1880, 1900 and 1920
+  censuses, and his death certificate. Suggested status: probable.'
+notes: 'Drafted by AI. The archive''s owner accepted this on 2026-12-26. The review block, and the
+  status of the claims, wait for the owner to sign. Added 2026-12-31: the family Bible, read in transcription,
+  names T. Palmer and Angie Bartlett Rood as his parents and lists the children found with him in
+  1910 (T000097). That answers the first conflict above.'
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

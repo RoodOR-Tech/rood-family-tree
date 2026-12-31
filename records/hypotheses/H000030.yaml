@@ -1,0 +1,19 @@
+id: H000030
+statement: The older man in A000023 is John H. Bartlett.
+status: open
+about:
+- P000004
+- P000036
+- A000023
+for:
+- The portrait came down in the family with that of T. Palmer Rood.
+against:
+- No name is visible.
+- Simeon Rood of Brockport is an equal possibility on what has been seen. The family research package
+  leans to Bartlett, about 60 to 40, as a guess.
+test:
+- Look inside the lid and behind the photograph for a name.
+- Ask a specialist to date the case and the type of photograph.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,14 @@
+id: C000332
+subject: E000087
+property: date
+value: October 13, 1894
+date_edtf: '1894-10-13'
+status: unverified
+evidence:
+- citation: T000095
+  information: undetermined
+  evidence: direct
+  quote: Wm A. Rood Kate L. Langstaff Married Oct. 13 1894
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

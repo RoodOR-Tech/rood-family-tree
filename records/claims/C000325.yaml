@@ -1,0 +1,14 @@
+id: C000325
+subject: B000070
+property: exists
+value: John H. Bartlett was the father of Mrs. J. H. Hollingsworth
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: indirect
+  quote: Amelia A. Hollingsworth (Born Bartlett)
+reasoning: William A. Rood's margin notes call him Grandfather and her Aunt.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

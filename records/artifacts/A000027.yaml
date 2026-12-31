@@ -1,0 +1,39 @@
+id: A000027
+title: 'Bartlett and Rood family Bible: inscription and family record pages'
+description: Handwritten inscription and the marriage, birth and death pages. Only a transcription
+  made for the family has been seen, not the scans.
+kind: document
+date_edtf: XXXX
+date_note: Several hands, from about 1865 to the 1950s.
+persons:
+- P000001
+- P000002
+- P000003
+- P000004
+- P000005
+- P000006
+- P000015
+- P000069
+- P000073
+- P000074
+- P000075
+places: []
+creator: null
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: null
+original_file_location: null
+acquisition: Gathered by the archive owner's brother and supplied by the owner through Google Drive,
+  2026-12-31.
+digitization: Transcribed by another researcher on 2026-11-17 from scans of nine pages. The scans
+  have not been seen by the archive.
+format: null
+sha256: null
+rights: Family manuscript.
+transcription: transcriptions/A000027.txt
+notes: 'Pages 2 to 4 are left out: they concern people who are or may be living, and a 1987 newspaper
+  clipping still in copyright (cited separately).'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

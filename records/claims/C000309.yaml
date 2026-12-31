@@ -1,0 +1,14 @@
+id: C000309
+subject: P000004
+property: birth_estimate
+value: About September 1812, from his age at death
+date_edtf: 1812-09~
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: indirect
+  quote: Died July 21, 1868, Aged fifty-five years & ten months
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

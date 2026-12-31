@@ -1,0 +1,14 @@
+id: C000306
+subject: E000083
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: Harriet Bartlett Hetherington — Died June 20th 1926, Aged 83 years and ten months, At Dubuque
+    Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

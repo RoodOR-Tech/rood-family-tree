@@ -1,0 +1,15 @@
+id: C000344
+subject: E000094
+property: date
+value: September 1, 1906
+date_edtf: '1906-09-01'
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: William Allison Rood (Junior) — Died September 1st 1906, Aged Four years and Eleven months
+    (Dubuque, Iowa)
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

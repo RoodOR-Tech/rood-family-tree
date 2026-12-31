@@ -1,0 +1,11 @@
+id: E000087
+type: marriage
+label: Marriage of William Allison Rood and Kate Langstaff
+participants:
+- person: P000003
+  role: spouse
+- person: P000073
+  role: spouse
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

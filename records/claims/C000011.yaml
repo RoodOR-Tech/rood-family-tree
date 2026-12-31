@@ -8,6 +8,10 @@ evidence:
   information: secondary
   evidence: direct
   quote: her son, William A. Rood
+- citation: T000097
+  information: primary
+  evidence: direct
+  quote: William Allison Rood, Son of T. Palmer Rood and Angie [Annette?] Bartlett Rood
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

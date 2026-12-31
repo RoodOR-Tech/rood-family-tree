@@ -1,0 +1,18 @@
+id: C000333
+subject: P000073
+property: name
+value: Kate L. Langstaff
+name_type: birth
+status: unverified
+evidence:
+- citation: T000095
+  information: undetermined
+  evidence: direct
+  quote: Wm A. Rood Kate L. Langstaff Married Oct. 13 1894
+- citation: T000094
+  information: undetermined
+  evidence: direct
+  quote: the children of Wm. A. Rood and Kate Langstaff Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

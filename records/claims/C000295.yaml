@@ -1,0 +1,14 @@
+id: C000295
+subject: E000078
+property: date
+value: November 16, 1854
+date_edtf: '1854-11-16'
+status: unverified
+evidence:
+- citation: T000096
+  information: undetermined
+  evidence: direct
+  quote: Born November 16, 1854, Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

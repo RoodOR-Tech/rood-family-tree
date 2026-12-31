@@ -1,0 +1,9 @@
+id: B000070
+type: parent_child
+from: P000004
+to: P000015
+nature: unspecified
+description: John H. Bartlett is parent of Mrs. J. H. Hollingsworth
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

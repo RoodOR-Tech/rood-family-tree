@@ -1,0 +1,9 @@
+id: B000074
+type: parent_child
+from: P000073
+to: P000080
+nature: unspecified
+description: Kate L. Rood is parent of Katharine Joy Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

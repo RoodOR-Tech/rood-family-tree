@@ -2,14 +2,19 @@ id: C000012
 subject: B000002
 property: exists
 value: William A. Rood was the son of T. Palmer Rood
-status: possible
+status: unverified
 evidence:
 - citation: T000003
   information: secondary
   evidence: indirect
   quote: her son, William A. Rood
-reasoning: 'The obituary calls him her son only. Paternity is inferred from the surname and
-  marriage. Alternatives: adoption or another relationship.'
+- citation: T000097
+  information: primary
+  evidence: direct
+  quote: William Allison Rood, Son of T. Palmer Rood and Angie [Annette?] Bartlett Rood
+reasoning: 'The obituary calls him her son only. Paternity is inferred from the surname and marriage.
+  Alternatives: adoption or another relationship. The birth entry in the family Bible, added 2026-12-31,
+  names T. Palmer Rood as his father.'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

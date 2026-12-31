@@ -3,7 +3,7 @@ subject: E000002
 property: date
 value: August 28, 1937
 date_edtf: '1937-08-28'
-status: unverified
+status: disputed
 evidence:
 - citation: T000089
   information: secondary
@@ -12,3 +12,5 @@ evidence:
 recorded:
   by: ai:claude-code
   date: '2026-12-26'
+reasoning: The family Bible gives August 18, 1939. The death index and a numbered 1937 certificate
+  are likely to be the better record of the date.

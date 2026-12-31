@@ -1,0 +1,9 @@
+id: B000067
+type: parent_child
+from: P000005
+to: P000077
+nature: unspecified
+description: Aurelia Clark Bartlett is parent of Urania Bartlett
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

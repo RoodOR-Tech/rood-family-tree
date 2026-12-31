@@ -1,0 +1,14 @@
+id: C000311
+subject: P000006
+property: birth_estimate
+value: About August 1842, from her age at death
+date_edtf: 1842-08~
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: indirect
+  quote: Died June 20th 1926, Aged 83 years and ten months
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,13 @@
+id: C000308
+subject: E000084
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000098
+  information: undetermined
+  evidence: direct
+  quote: John H. Bartlett Sen. — Died July 21, 1868, Aged fifty-five years & ten months, Dubuque
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

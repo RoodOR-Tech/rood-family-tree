@@ -13,6 +13,11 @@ evidence:
   information: secondary
   evidence: direct
   quote: Mr. Rood was born Nov. 9, 1903, in Roseburg.
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: John Bartlett Rood — Born November 9th [day reads 9th, possibly 7th], 1903, At Roseburg
+    Oregon
 recorded:
   by: ai:claude-code
   date: '2026-12-26'

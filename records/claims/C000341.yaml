@@ -1,0 +1,13 @@
+id: C000341
+subject: E000092
+property: place
+value: Dubuque, Iowa
+status: unverified
+evidence:
+- citation: T000097
+  information: undetermined
+  evidence: direct
+  quote: Born December 3rd, 1898, At Dubuque Iowa
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

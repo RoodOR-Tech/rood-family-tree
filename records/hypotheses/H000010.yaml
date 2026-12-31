@@ -1,6 +1,6 @@
 id: H000010
-statement: Mrs. H. F. Hetherington was one of the two sisters named in 1880, most likely the
-  widowed Mrs. Tisdale, remarried.
+statement: Mrs. H. F. Hetherington was one of the two sisters named in 1880, most likely the widowed
+  Mrs. Tisdale, remarried.
 status: open
 about:
 - P000006
@@ -9,13 +9,21 @@ about:
 - T000003
 - T000016
 - T000020
+- T000096
+- T000098
 for:
-- The 1880 reports name only two sisters, Mrs. Tisdale and Mrs. J. H. Hollingsworth, and no
-  Mrs. Hetherington.
+- The 1880 reports name only two sisters, Mrs. Tisdale and Mrs. J. H. Hollingsworth, and no Mrs.
+  Hetherington.
 - Mrs. Tisdale was already a widow.
 - Clara Hetherington was a step-niece, so H. F. Hetherington had a child by an earlier wife.
+- 'The family Bible lists four Bartlett daughters: Aurelia Ann, who married Jesse H. Hollingsworth;
+  Urania, who died in infancy; Harriet Eveline; and Angie (T000096, T000098). Mrs. Hetherington died
+  as Harriet Bartlett Hetherington. Mrs. Tisdale was Hattie, and no other daughter is left for her
+  to be.'
+- Harriet was in her early twenties when Hattie Bartlett married Edgar Tisdale in October 1863.
 against:
 - Mrs. Hollingsworth could also have remarried, or a third sister could have been left out.
+- The Bible has been read only in a transcription, and it does not mention the Tisdale marriage.
 test:
 - 'Dubuque marriages after January 1880: Hetherington to Tisdale or Hollingsworth.'
 recorded:
