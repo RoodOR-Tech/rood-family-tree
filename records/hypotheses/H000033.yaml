@@ -1,0 +1,37 @@
+id: H000033
+statement: Simeon Rood of Brockport (P000036) was a son of Sally Davis (P000082), the first wife
+  of Rockwell Rood.
+status: open
+about:
+- P000036
+- P000082
+- P000054
+- P000053
+- P000083
+- P000084
+- T000105
+- T000106
+- T000107
+- T000108
+- T000109
+- T000053
+for:
+- Alpheus Davis's will of July 24, 1813 is reported to leave money to his daughter Sally Rood. Simeon
+  was born a year later.
+- An 1893 sketch is reported to name Rockwell Rood and Sally Davis as the parents of Jeanette Ellis,
+  whom Simeon's obituary calls his sister.
+- A deed of September 8, 1847 is reported to have Rockwell, Harvey, Greely, Simeon and Elmendorf
+  Rood, Jeanette Ellis and two other married women give up claims to land of Lemuel Davis, Sally's
+  brother. Three of them are named as Simeon's brothers and sister in his obituary.
+- One of the group was named Greely, as was a son of Alpheus Davis.
+against:
+- None of the Davis records has been opened by this archive.
+- No record names Simeon's mother.
+- The reports disagree on whether the 1847 deed calls the Roods heirs of Lemuel Davis.
+test:
+- Read the images of the will and the 1847 deed on FamilySearch.
+- Read the Claudius Ellis sketch in the 1893 book.
+- Look for the settlement of the estate of Lemuel Davis, before September 1847.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

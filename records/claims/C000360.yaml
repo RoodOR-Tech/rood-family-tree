@@ -1,0 +1,13 @@
+id: C000360
+subject: B000076
+property: exists
+value: Alpheus Davis was the father of Lemuel Davis
+status: unverified
+evidence:
+- citation: T000105
+  information: primary
+  evidence: direct
+reasoning: The report says the will names Lemuel as a son.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

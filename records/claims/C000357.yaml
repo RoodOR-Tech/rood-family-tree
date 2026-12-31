@@ -1,0 +1,18 @@
+id: C000357
+subject: P000082
+property: name
+value: Sally Davis
+name_type: birth
+status: unverified
+evidence:
+- citation: T000108
+  information: secondary
+  evidence: direct
+  quote: her mother was Sally DAVIS
+- citation: T000105
+  information: primary
+  evidence: indirect
+  quote: my daughter Sally Rood
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

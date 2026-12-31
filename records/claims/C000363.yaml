@@ -1,0 +1,29 @@
+id: C000363
+subject: B000079
+property: exists
+value: Sally Davis was the mother of Simeon Rood of Brockport
+status: possible
+evidence:
+- citation: T000105
+  information: primary
+  evidence: indirect
+  quote: my daughter Sally Rood
+- citation: T000106
+  information: primary
+  evidence: indirect
+- citation: T000108
+  information: secondary
+  evidence: indirect
+  quote: her mother was Sally DAVIS
+- citation: T000053
+  information: secondary
+  evidence: indirect
+  quote: 'Three brothers and one sister also survive: Elmendorf Rood of Brooklyn; Harvey Rood of
+    Michigan; B. F. Rood of Sweden; Mrs. Jeanette Ellis of Wisconsin.'
+reasoning: Inferred. Sally was already married to a Rood on July 24, 1813, and Simeon was born on
+  July 17, 1814. His sister Jeanette is called a daughter of Rockwell Rood and Sally Davis. In 1847
+  Simeon and his wife joined Rockwell and the others in giving up claims to the land of Lemuel Davis,
+  Sally's brother. No record seen or described names Simeon's mother.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

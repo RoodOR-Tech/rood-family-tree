@@ -1,0 +1,22 @@
+id: C000356
+subject: F000024
+property: exists
+value: Rockwell Rood and Sally Davis were married by July 24, 1813
+status: unverified
+evidence:
+- citation: T000107
+  information: undetermined
+  evidence: direct
+- citation: T000108
+  information: secondary
+  evidence: indirect
+  quote: Her father was Rockwell ROOD, and her mother was Sally DAVIS
+- citation: T000105
+  information: primary
+  evidence: indirect
+  quote: my daughter Sally Rood
+reasoning: The 1820s deeds are reported to name Rockwell Rood and Sally his wife among the Davis
+  heirs. The will, dated 1813, already calls her Sally Rood but does not name her husband.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

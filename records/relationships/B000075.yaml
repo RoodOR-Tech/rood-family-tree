@@ -1,0 +1,9 @@
+id: B000075
+type: parent_child
+from: P000083
+to: P000082
+nature: unspecified
+description: Alpheus Davis is parent of Sally Davis
+recorded:
+  by: ai:claude
+  date: '2026-12-31'
