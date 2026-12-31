@@ -19,6 +19,11 @@ clippings are in copyright, so do not post it online. Copies on GitHub expire af
 days; to make a new one, open the newest run and choose **Re-run all jobs**, or run
 `python scripts/archive.py build`.
 
+## Where do things stand?
+Open the newest run under **Actions**: its summary shows how many claims are recorded, how
+many are verified and what is waiting for a signature. `dashboard.html`, in the same
+download, shows the same in more detail.
+
 ## What is in the folders
 - `records/`: one small file per person, event, source, claim and so on
 - `transcriptions/`: exact text of each document

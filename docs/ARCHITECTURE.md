@@ -21,7 +21,7 @@
 | JSON | Schema | Hard to hand-edit |
 | CSV | Generated, for spreadsheets | Cannot hold nested evidence |
 | SQLite | Generated, for queries and apps | Binary; Git cannot show changes |
-| HTML | Generated reading copy, for people | One large file; not editable |
+| HTML | Generated reading copy and status dashboard, for people | Not editable |
 | GEDCOM 5.5.1 | Generated, for genealogy programs | Loses claim status, reasoning and hypotheses |
 
 GEDCOM 5.5.1 is used because it is widely importable. The export contains reviewed facts
@@ -54,12 +54,14 @@ WHERE c.property = 'date' ORDER BY c.date_edtf;
 `guard` blocks a pull request that deletes a record, alters an original, or changes a
 reviewed record without a new review.
 
-They cannot tell whether a transcription is right, a source is real, or a review block was
+`validate` also warns when a quote is not in the transcription it cites, and `guard` warns
+when a transcription changes. They cannot tell whether a transcription is right, a source is real, or a review block was
 typed by a human. An agent using your GitHub login looks like you, so read the diff before
 merging.
 
-GitHub rulesets, which make checks compulsory, need a paid plan (Pro or Team) on private
-repositories. On the free plan checks still run and show red, but nothing stops a merge.
+GitHub rulesets make checks compulsory. They are free on public repositories, but one has to
+be created: Settings, Rules, Rulesets, New branch ruleset, target `main`, require a pull
+request and the `validate` check. Without it, checks show red but nothing stops a merge.
 If you work alone, require the check and a pull request but **zero** approvals: GitHub does
 not let you approve a pull request opened under your own account.
 

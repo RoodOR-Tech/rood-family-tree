@@ -58,7 +58,8 @@ def main():
     weak = {i["child"] for i in lay["inferred_children"]}
     for child, ps in parents.items():
         if child in weak: continue
-        ps = next((sorted(c) for c in couples if c & ps), sorted(ps)); drop(ps, child, False)
+        # A marriage is not evidence of parentage: draw from both partners only if both are recorded.
+        ps = next((sorted(c) for c in couples if c <= ps), sorted(ps)); drop(ps, child, False)
     g = lay.get("gap")
     if g:
         x, y = M + g["col"] * (W + GX), TOP + g["row"] * (H + GY); f = g["from"]
