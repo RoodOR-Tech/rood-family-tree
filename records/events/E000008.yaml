@@ -1,9 +1,0 @@
-id: E000008
-type: birth
-label: Birth of Tyler P. Rood
-participants:
-- person: P000011
-  role: principal
-recorded:
-  by: ai:claude
-  date: '2026-12-31'
