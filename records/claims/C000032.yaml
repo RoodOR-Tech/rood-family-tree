@@ -1,0 +1,18 @@
+id: C000032
+subject: E000009
+property: place
+value: Bath, Maine
+status: unverified
+evidence:
+- citation: T000007
+  information: secondary
+  evidence: direct
+  quote: Bath, ME, Apr. 18, 1836
+- citation: T000008
+  information: secondary
+  evidence: direct
+  quote: in Bath, Maine
+reasoning: T000007 and T000008 are closely worded and may share an origin.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

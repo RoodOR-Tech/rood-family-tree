@@ -1,0 +1,13 @@
+id: C000024
+subject: P000011
+property: residence
+value: Dubuque
+status: unverified
+evidence:
+- citation: T000005
+  information: undetermined
+  evidence: direct
+  quote: Residence Dubuque
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

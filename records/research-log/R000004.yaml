@@ -1,0 +1,15 @@
+id: R000004
+date: '2026-12-31'
+goal: 'Test H000003: identify Senator Allison'
+searched:
+- 'Web search: Senator William Boyd Allison Dubuque law partner Crane Rood died 1908'
+- https://www.senate.gov/artandhistory/history/minute/A_Senate_Lion_Dies.htm
+result: partial
+summary: Confirmed that William Boyd Allison practiced law in Dubuque, served in the Senate and died
+  August 4, 1908. No source naming the firm Allison, Crane & Rood was found.
+about:
+- H000003
+- P000013
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

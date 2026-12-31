@@ -1,0 +1,21 @@
+id: C000041
+subject: E000005
+property: date
+value: Between January 31, 1863 and May 31, 1864
+date_edtf: 1863-01-31/1864-05-31
+status: possible
+evidence:
+- citation: T000002
+  information: undetermined
+  evidence: indirect
+  quote: leaves town to-morrow (Wednesday) morning to rejoin his regiment
+- citation: T000005
+  information: undetermined
+  evidence: indirect
+  quote: Appointed First Lieutenant Jan. 31, 1863.
+reasoning: 'Holds only if H000002 and H000005 are right: the span is Tyler P. Rood''s service as
+  a lieutenant in the 6th Iowa Cavalry. Alternatives: a different T. Palmer Rood, or a different
+  6th Cavalry.'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

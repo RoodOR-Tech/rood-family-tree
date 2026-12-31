@@ -1,0 +1,19 @@
+id: C000033
+subject: E000010
+property: date
+value: April 15, 1863
+date_edtf: '1863-04-15'
+status: unverified
+evidence:
+- citation: T000007
+  information: secondary
+  evidence: direct
+  quote: Columbus, Kentucky, Apr. 15, 1863
+- citation: T000008
+  information: secondary
+  evidence: direct
+  quote: April 15, 1863 in Columbus, Kentucky
+reasoning: T000007 and T000008 are closely worded and may share an origin.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

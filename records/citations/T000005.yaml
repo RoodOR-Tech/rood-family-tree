@@ -1,0 +1,13 @@
+id: T000005
+source: S000005
+locator: Roster entry beginning "Rood, Tyler P."
+artifacts: []
+accessed: '2026-12-31'
+missing:
+- page number in the printed volume
+- publisher and year of the printed volume
+notes: Read on the web page. A table of company officers on the same page lists "Tyler P. Rood, 1st
+  Lieutenant" under Company B, with DeWitt C. Cram as captain.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,11 @@
+id: T000010
+source: S000010
+locator: Section "The Battle of Whitestone Hill"
+artifacts: []
+accessed: '2026-12-31'
+missing:
+- underlying original records
+notes: Read on the web page.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -4,10 +4,13 @@ status: open
 about:
 - P000010
 - B000007
+- P000013
+- T000009
 for:
-- A Dubuque lawyer named Allison who became a Senator fits him (background knowledge, not yet
-  sourced here).
-against: []
+- William Boyd Allison joined a law firm in Dubuque and later became a U.S. Senator from Iowa (C000038,
+  C000039).
+against:
+- The source does not name his law partners.
 test:
 - A biography or directory naming the firm Allison, Crane & Rood.
 recorded:
