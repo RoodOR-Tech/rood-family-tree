@@ -6,10 +6,13 @@ Never add rules to those files; change this one.
 
 ## Before you write anything
 1. Read `DATA-DICTIONARY.md`. Read `RESEARCH-STANDARDS.md` before assessing evidence.
-2. Search `records/` for the person, place, source and image, including variant
-   spellings, before creating a record. Read `records/research-log/` so you do not
-   repeat a failed search.
-3. Work on a branch. Never commit to `main` and never merge your own work.
+2. Run `python scripts/archive.py status` for what is open, disputed or unsigned. Use
+   `find` and `show` (below) instead of opening record files one by one.
+3. Run `find` for the person, place, source and image, including variant spellings,
+   before creating a record. It also searches the research log, so you do not repeat a
+   failed search.
+4. Run `git fetch` and check open pull requests. They may hold newer records than `main`.
+5. Work on a branch. Never commit to `main` and never merge your own work.
 
 ## Evidence rules
 - Never fabricate a fact, name, date, quotation, URL or citation. Use `null` or
@@ -52,9 +55,13 @@ content to an outside service without the owner's approval.
 
 ## Commands
     pip install -r requirements.txt
-    python scripts/archive.py new claim      # next free ID and a blank record
-    python scripts/archive.py validate       # must pass before you finish
-    python scripts/archive.py build          # SQLite, CSV and GEDCOM into build/
+    python scripts/archive.py status         # unsigned, disputed and open items
+    python scripts/archive.py find rood elmira   # records and transcriptions with every word
+    python scripts/archive.py show P000001   # a record, its facts, family and links
+    python scripts/archive.py new claim      # next ID unused on any fetched branch
+    python scripts/archive.py validate       # must pass; explain any WARNING you leave
+    python scripts/archive.py build          # reading copy, facts.csv, SQLite, GEDCOM into build/
+    python -m unittest discover tests        # after changing anything in scripts/
 
 ## Finish with
 A summary of records added, sources actually examined, inferences made, conflicts found,

@@ -4,7 +4,22 @@ A source-based family history archive in plain text. It needs no particular soft
 AI product or website: every record is a readable text file, and every image is an
 ordinary image file.
 
-## How to read it
+## Just want to read it?
+No coding needed. Open **`family-archive.html`** in any web browser, on a computer or
+phone. It works offline and has every person, fact, document and open question, with the
+source behind each fact and a search box. `facts.csv` holds the same facts for Excel.
+
+To get the latest copy:
+1. On this repository's GitHub page, click **Actions**.
+2. Click the newest run with a green tick, on `main`.
+3. Under **Artifacts**, click **family-archive**. Unzip it and open the file.
+
+Relatives do not need GitHub: send them the file. It leaves out living people, but some
+clippings are in copyright, so do not post it online. Copies on GitHub expire after 90
+days; to make a new one, open the newest run and choose **Re-run all jobs**, or run
+`python scripts/archive.py build`.
+
+## What is in the folders
 - `records/`: one small file per person, event, source, claim and so on
 - `transcriptions/`: exact text of each document
 - `media/`: images as received
