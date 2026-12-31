@@ -1,0 +1,14 @@
+id: R000008
+date: '2026-12-31'
+goal: Trace William A. Rood in Portland
+searched:
+- 'Web search: "William A. Rood" Portland Oregon 1910s born Dubuque Iowa'
+result: nothing_found
+summary: One query. It returned only unrelated men of the same name. Oregon newspapers, directories,
+  census and vital records were not searched.
+about:
+- P000003
+- Q000007
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

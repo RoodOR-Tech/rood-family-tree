@@ -1,0 +1,9 @@
+id: E000011
+type: death
+label: Death of William Boyd Allison
+participants:
+- person: P000013
+  role: principal
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

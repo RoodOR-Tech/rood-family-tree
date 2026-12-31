@@ -1,0 +1,21 @@
+id: C000042
+subject: A000003
+property: date
+value: On or after August 4, 1908
+date_edtf: 1908-08-04/..
+status: possible
+evidence:
+- citation: T000003
+  information: undetermined
+  evidence: indirect
+  quote: the late Senator Allison
+- citation: T000009
+  information: secondary
+  evidence: indirect
+  quote: When he died on August 4, 1908
+reasoning: 'Date the obituary was printed, not the date of death. Holds only if H000003 is right.
+  The obituary calls Allison late, so it was printed after he died. Alternative: another Senator
+  Allison.'
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

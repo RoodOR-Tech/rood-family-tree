@@ -1,0 +1,14 @@
+id: C000037
+subject: P000013
+property: name
+value: William Boyd Allison
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000009
+  information: secondary
+  evidence: direct
+  quote: William Boyd Allison
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

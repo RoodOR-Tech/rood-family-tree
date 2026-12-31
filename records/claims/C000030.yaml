@@ -1,0 +1,16 @@
+id: C000030
+subject: P000012
+property: name
+value: Peleg Tallman
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000007
+  information: secondary
+  evidence: direct
+- citation: T000008
+  information: secondary
+  evidence: direct
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

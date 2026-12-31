@@ -1,0 +1,14 @@
+id: C000029
+subject: E000008
+property: place
+value: New York
+status: unverified
+evidence:
+- citation: T000005
+  information: undetermined
+  evidence: direct
+  quote: nativity New York
+reasoning: The roster gives no town or county. It may mean the state or the city.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

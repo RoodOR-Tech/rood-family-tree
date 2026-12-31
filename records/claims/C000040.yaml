@@ -1,0 +1,14 @@
+id: C000040
+subject: E000011
+property: date
+value: August 4, 1908
+date_edtf: '1908-08-04'
+status: unverified
+evidence:
+- citation: T000009
+  information: secondary
+  evidence: direct
+  quote: When he died on August 4, 1908
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

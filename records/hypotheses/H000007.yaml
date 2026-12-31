@@ -1,0 +1,29 @@
+id: H000007
+statement: The lieutenant in T000002 was with the 6th Iowa Cavalry at Whitestone Hill on September
+  3, 1863.
+status: open
+about:
+- P000001
+- P000011
+- T000002
+- T000005
+- T000010
+- T000011
+for:
+- The regiment took part (T000010, T000011).
+- Tyler P. Rood was a lieutenant in the regiment on that date (C000025, C000027).
+against:
+- Depends on H000002 and H000005.
+- Holding a commission does not show that he was present. T000002 shows that he was away from the
+  regiment at least once.
+- T000011 quotes General Sully as leaving four companies at the wagon camp. It does not say whether
+  Company B was one of them.
+test:
+- Muster rolls for September and October 1863.
+- Service record of Tyler P. Rood, Company B, and any casualty or action report that names Company
+  B.
+notes: The event is remembered by the tribes as a massacre, and oral history holds that many women
+  and children were killed (T000010). Any narrative should say so.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -1,0 +1,10 @@
+id: E000010
+type: death
+label: Death of Peleg Tallman (1836-1863)
+participants:
+- person: P000012
+  role: principal
+place: L000004
+recorded:
+  by: ai:claude
+  date: '2026-12-31'
