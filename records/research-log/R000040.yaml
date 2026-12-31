@@ -1,0 +1,16 @@
+id: R000040
+date: '2026-12-31'
+goal: Learn what T. Palmer Rood's company did in 1863
+searched:
+- 'Web search: Whitestone Hill 1863 Sixth Iowa Cavalry'
+- https://www.mnhs.org/usdakotawar/stories/history/aftermath/punitive-expeditions
+- https://iagenweb.org/civilwar/books/logan/mil606.htm
+result: partial
+summary: The regiment was at Whitestone Hill and his captain was on the march. The parts read do
+  not name Rood.
+about:
+- H000028
+- P000001
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

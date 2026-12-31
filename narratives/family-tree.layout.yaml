@@ -64,3 +64,5 @@ gap: {row: 11, col: 5, text: "Living family: kept private, not recorded here", f
 # P000012 and P000013 are placeholders, now superseded by P000036 and P000037.
 # P000034 is superseded by P000036, and P000016 by P000003.
 not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013, P000046, P000047, P000048, P000049]
+# The direct line, newest first, for the dashboard. It stops before anyone who died recently.
+line: [P000069, P000003, P000001, P000036, P000054, P000055, P000062]

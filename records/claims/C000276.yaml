@@ -1,0 +1,14 @@
+id: C000276
+subject: F000013
+property: exists
+value: Tyler Palmer and Lydia Cook were married
+status: unverified
+evidence:
+- citation: T000048
+  information: secondary
+  evidence: direct
+  quote: Tyler Palmer, born March 4, 1792; married, Jan. 15, 1815, Lydia Cook, who died Sept. 20,
+    1873.
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

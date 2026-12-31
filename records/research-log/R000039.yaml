@@ -1,0 +1,17 @@
+id: R000039
+date: '2026-12-31'
+goal: Test H000008 and H000003 from outside sources
+searched:
+- 'Web search: Peleg Tallman Dubuque Iowa died 1866 family Bath Maine congressman'
+- 'Web search: Senator William Boyd Allison Dubuque law partner Crane Rood died 1908'
+- https://findingaids.hagley.org/repositories/3/resources/844
+- https://www.senate.gov/artandhistory/history/minute/A_Senate_Lion_Dies.htm
+result: partial
+summary: The Hagley finding aid confirms the outline of Tallman's life but names no estate and no
+  Rood. The Senate article confirms Allison's Dubuque law practice but not his partners.
+about:
+- H000003
+- H000008
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

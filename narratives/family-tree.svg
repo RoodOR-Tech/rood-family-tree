@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2808" width="2490" height="2808"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M1638 1308.0H1664" class="line"/>
-<path d="M942 1532.0H968" class="line"/>
-<path d="M710 1084.0H736" class="line"/>
-<path d="M1174 636.0H1200" class="line"/>
-<path d="M1174 1980.0H1200" class="line"/>
-<path d="M2218.0 1756.0H2244.0" class="line"/>
-<path d="M1174 412.0H1200" class="line"/>
-<path d="M1522.0 1756.0H1548.0" class="line"/>
-<path d="M1754.0 860.0H1780.0" class="line"/>
-<path d="M1406 2428.0H1432" class="line"/>
-<path d="M1290.0 860.0H1316.0" class="line"/>
-<path d="M1522.0 1532.0H1548.0" class="line"/>
-<path d="M1522.0 1084.0H1548.0" class="line"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2490 2808" width="2490" height="2808"><title>Rood, Bartlett and Clark family tree</title><style>text{font-family:Georgia,'Times New Roman',serif;fill:#1d2a2f}.t{font-size:32px;font-weight:bold}.n{font-size:16px;font-weight:bold}.f{font-size:13px}.card{fill:#fff;stroke:#2d5561;stroke-width:1.5}.unk{fill:#e6eef0;stroke-dasharray:5 4}.gap{fill:none;stroke:#a4472c;stroke-width:1.5;stroke-dasharray:5 4}.line,.dash{fill:none;stroke:#2d5561;stroke-width:2}.dash{stroke-dasharray:6 5}</style><rect width="100%" height="100%" fill="#f4f7f7"/><text x="40" y="62" class="t">Rood, Bartlett and Clark family tree</text><path d="M2218.0 1756.0H2244.0" class="line"/>
 <path d="M1058.0 1756.0H1084.0" class="line"/>
-<path d="M1058.0 188.0H1084.0" class="line"/>
+<path d="M1522.0 1084.0H1548.0" class="line"/>
+<path d="M1174 1980.0H1200" class="line"/>
 <path d="M594.0 860.0H620.0" class="line"/>
 <path d="M1290.0 2204.0H1316.0" class="line"/>
+<path d="M1638 1308.0H1664" class="line"/>
+<path d="M1522.0 1532.0H1548.0" class="line"/>
+<path d="M1174 636.0H1200" class="line"/>
+<path d="M1058.0 188.0H1084.0" class="line"/>
+<path d="M942 1532.0H968" class="line"/>
+<path d="M710 1084.0H736" class="line"/>
+<path d="M1406 2428.0H1432" class="line"/>
+<path d="M1522.0 1756.0H1548.0" class="line"/>
+<path d="M1174 412.0H1200" class="line"/>
+<path d="M1754.0 860.0H1780.0" class="line"/>
+<path d="M1290.0 860.0H1316.0" class="line"/>
 <path d="M1058.0 1308.0H1084.0" class="dash"/>
 <path d="M723.0 1084.0V1196.0H723.0V1238" class="dash"/>
 <path d="M723.0 1084.0V1196.0H259.0V1238" class="dash"/>
@@ -26,7 +26,7 @@
 <path d="M1071.0 1756.0V1868.0H1071.0V1910" class="line"/>
 <path d="M1535.0 1532.0V1644.0H1187.0V1686" class="line"/>
 <path d="M1535.0 1532.0V1644.0H1419.0V1686" class="line"/>
-<path d="M1535.0 1532.0V1644.0H1883.0V1686" class="line"/>
+<path d="M1651.0 1602V1644.0H1883.0V1686" class="line"/>
 <path d="M1535.0 1084.0V1196.0H1535.0V1238" class="line"/>
 <path d="M1303.0 860.0V972.0H1419.0V1014" class="line"/>
 <path d="M1535.0 706V748.0H1419.0V790" class="line"/>
@@ -41,7 +41,7 @@
 <path d="M955.0 1532.0V1644.0H375.0V1686" class="line"/>
 <path d="M723.0 1378V1420.0H839.0V1462" class="line"/>
 <path d="M723.0 1084.0V1196.0H491.0V1238" class="line"/>
-<path d="M1303.0 2204.0V2316.0H1303.0V2358" class="line"/>
+<path d="M1187.0 2274V2316.0H1303.0V2358" class="line"/>
 <path d="M1187.0 1980.0V2092.0H1187.0V2134" class="line"/>
 <path d="M1187.0 1980.0V2092.0H607.0V2134" class="line"/>
 <path d="M1187.0 1980.0V2092.0H839.0V2134" class="line"/>
@@ -172,14 +172,14 @@
 <rect x="968" y="1462" width="206" height="140" rx="6" class="card"/>
 <text x="980" y="1486" class="n">Lydia A. Rood of</text>
 <text x="980" y="1505" class="n">Brockport</text>
-<text x="980" y="1526" class="f">Born March 31, 1819</text>
+<text x="980" y="1526" class="f">Born March 31, 1819?</text>
 <text x="980" y="1542" class="f">Died Aug. 26, 1894</text>
 <text x="980" y="1558" class="f">Born Palmer, at Montville,</text>
 <text x="980" y="1574" class="f">Conn. Her obituary names T.</text>
 <text x="980" y="1590" class="f">Palmer</text>
 <rect x="40" y="1686" width="206" height="140" rx="6" class="card"/>
 <text x="52" y="1710" class="n">Louisa M. Rood</text>
-<text x="52" y="1731" class="f">Born July 25, 1844</text>
+<text x="52" y="1731" class="f">Born July 25, 1844?</text>
 <text x="52" y="1747" class="f">Died March 3, 1906</text>
 <rect x="272" y="1686" width="206" height="140" rx="6" class="card"/>
 <text x="284" y="1710" class="n">Le Grand D. Rood of</text>

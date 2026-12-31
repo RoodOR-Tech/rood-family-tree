@@ -1,21 +1,27 @@
 id: H000008
-statement: The Peleg Tallman of the 1866 estate notice is the Dubuque land dealer who died in
-  1863.
+statement: The Peleg Tallman of the 1866 estate notice is the Dubuque land dealer who died in 1863.
 status: open
 about:
 - P000009
 - E000004
 - T000001
 - T000014
+- T000090
 for:
 - Encyclopedia Dubuque describes a Peleg Tallman, born in Bath, Maine, Apr. 18, 1836, who worked
   in Dubuque in 1858 and died in Columbus, Kentucky, Apr. 15, 1863.
 - The name is unusual.
+- His 1858 office was on 7th Street between Main and Iowa (T000014). The law office of Allison, Crane
+  & Rood was at the corner of Main and 7th (T000002).
+- He became a war correspondent for the New York Times in 1862 (T000014, T000090).
 against:
 - The estate notice is three years after that death, which is late but possible.
+- Neither account of his life mentions an estate or anyone named Rood.
+- 'The name ran in his family: his grandfather and a son were also named Peleg (T000090).'
 test:
 - Dubuque County probate file, which should also show why Rood was administrator.
-- Tallman family papers, Hagley Library.
+- Tallman family papers, Hagley Library, Accession 0419, Series II. The finding aid has been read
+  (T000090), the papers have not.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

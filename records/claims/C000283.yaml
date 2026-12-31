@@ -1,0 +1,12 @@
+id: C000283
+subject: F000020
+property: exists
+value: John B. Rood, Jr. and Jeanette M. Rood were married
+status: unverified
+evidence:
+- citation: T000080
+  information: undetermined
+  evidence: direct
+recorded:
+  by: ai:claude
+  date: '2026-12-31'

@@ -3,7 +3,7 @@ subject: E000036
 property: date
 value: March 31, 1819
 date_edtf: '1819-03-31'
-status: unverified
+status: disputed
 evidence:
 - citation: T000046
   information: secondary
@@ -13,6 +13,7 @@ evidence:
   information: secondary
   evidence: direct
   quote: Lydia A. Palmer was born in Montville, Conn., March 31, 1819.
+reasoning: Conflicts with C000145. The 1850 census gives age 30, which would put her birth about 1820.
 recorded:
   by: ai:claude-code
   date: '2026-12-25'
