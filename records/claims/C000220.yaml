@@ -1,0 +1,15 @@
+id: C000220
+subject: P000055
+property: residence
+value: Sandgate, Bennington County, Vermont, 1790; household of one man, one boy under 16 and
+  four females
+date_edtf: '1790'
+status: unverified
+evidence:
+- citation: T000072
+  information: undetermined
+  evidence: direct
+  quote: 'Rood, Simion: 1 free white male of 16 and up, 1 under 16, 4 free white females'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

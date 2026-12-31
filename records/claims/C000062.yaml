@@ -1,0 +1,14 @@
+id: C000062
+subject: P000005
+property: relative
+value: Cousin of Senator Lot Morrill of Maine
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: a cousin of Senator Lot Morrill, of Maine
+reasoning: Newspaper statement only. If true it gives a route to her parents.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

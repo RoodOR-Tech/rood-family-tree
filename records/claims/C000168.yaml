@@ -1,0 +1,20 @@
+id: C000168
+subject: B000034
+property: exists
+value: Lucretia Tyler was the mother of Tyler Palmer, born 1792
+status: unverified
+evidence:
+- citation: T000048
+  information: secondary
+  evidence: direct
+  quote: 'LUCRETIA TYLER (Caleb), born in Preston, Conn., November 13, 1764; [...] married,
+    November 16, 1780, Rev. Reuben Palmer, Sr. [...] Children: [...] 1578 Tyler Palmer, born
+    March 4, 1792'
+- citation: T000049
+  information: secondary
+  evidence: direct
+  quote: ELDER REUBEN PALMER married, 16 Nov., 1780, Lucretia Tyler, daughter of Caleb Tyler
+    and Hannah Barnes of Preston. [...] 8. Tyler, b. 4 March, 1792; m. Lydia Cook.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

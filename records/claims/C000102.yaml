@@ -1,0 +1,13 @@
+id: C000102
+subject: B000017
+property: exists
+value: Abigail Wedge was the mother of David Clark
+status: unverified
+evidence:
+- citation: T000031
+  information: secondary
+  evidence: direct
+  quote: m. Nov. 2, 1727, ABIGAIL WEDGE
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

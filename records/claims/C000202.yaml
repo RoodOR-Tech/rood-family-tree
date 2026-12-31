@@ -1,0 +1,21 @@
+id: C000202
+subject: B000047
+property: exists
+value: Rockwell Rood was a parent of Benjamin F. Rood of Sweden, New York
+status: unverified
+evidence:
+- citation: T000060
+  information: secondary
+  evidence: indirect
+  quote: in Brockport where her oldest son, with whom she lived in her later years, was buried
+- citation: T000054
+  information: secondary
+  evidence: direct
+  quote: Benjamin F., 9, child, in the household of Rockwell Rood
+- citation: T000061
+  information: secondary
+  evidence: indirect
+  quote: my 3rd great-uncle Benjamin Franklin Rood of my Vincent line [...] in Sweden, NY
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

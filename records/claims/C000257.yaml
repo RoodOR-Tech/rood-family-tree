@@ -1,0 +1,14 @@
+id: C000257
+subject: P000069
+property: residence
+value: Portland Ward 8, Multnomah County, Oregon, 1910
+date_edtf: '1910'
+status: unverified
+evidence:
+- citation: T000085
+  information: secondary
+  evidence: direct
+  quote: Portland Ward 8, 209, Multnomah, Oregon, United States
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

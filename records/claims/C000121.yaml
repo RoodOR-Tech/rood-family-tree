@@ -1,0 +1,13 @@
+id: C000121
+subject: P000004
+property: residence
+value: Dubuque; swore a statement there on March 26, 1867
+status: unverified
+evidence:
+- citation: T000026
+  information: primary
+  evidence: direct
+  quote: Sworn and subscribed before me the 26th day of March, 1867, at Dubuque, Iowa.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

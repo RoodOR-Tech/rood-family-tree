@@ -1,0 +1,26 @@
+id: C000037
+subject: P000001
+property: military_service
+value: Lieutenant in Capt. D. C. Cram's Company B, 6th Iowa Cavalry; severely wounded by gunshot;
+  then captain and assistant quartermaster
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: he entered the service as lieutenant in Capt. D. C. Cram's company, 6th Iowa cavalry
+    ... Receiving a severe gunshot wound, he left his command and was commissioned captain and
+    asssistant division quarter master
+- citation: T000018
+  information: secondary
+  evidence: direct
+  quote: having first served as a lieutenant in B company, 6th Iowa cavalry volunteers, till
+    disable for service by a severe wound received in the line of duty, and later as an assistant
+    quartermaster, with the rank of captain
+reasoning: 'Captain Cram himself signed the veterans'' resolutions, so that report is well informed.
+  The state roster (T000005) says only that he resigned for promotion and mentions no wound.
+  The two reports differ on where he served as quartermaster: Gen. Thomas'' corps in one, the
+  Army of the Tennessee in the other.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

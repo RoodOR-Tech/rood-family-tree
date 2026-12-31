@@ -1,0 +1,25 @@
+id: K000004
+statement: Simeon Rood of Brockport (P000036) was the son of Rockwell Rood of Dix (P000054).
+claims:
+- C000212
+reasoning: Simeon's obituary names B. F. Rood of Sweden as his brother. Benjamin F. Rood, aged
+  9, was in Rockwell's household at Dix in 1855, as a son of Rockwell and his second wife, Matilda
+  Taylor. He is identified with the man of Sweden by name, age, Matilda's last years with a
+  son buried at Brockport, and army service in a company with many Dix men. Matilda was born
+  in 1802 and was not Rockwell's wife until about 1844, so she was not the mother of Simeon,
+  born in 1814. The parent the brothers shared was therefore Rockwell. Elmendorf, another brother
+  named in the obituary, matches a neighbour of Rockwell in 1855. Rockwell's father was also
+  named Simeon and lived in Cayuga County, where Simeon was born.
+conflicts: No source states the parentage outright. The argument needs 'brother' in the obituary
+  to be literal, though the two were about 32 years apart. Nothing seen places Rockwell in Cayuga
+  County in 1814. Benjamin enlisted at Westfield, and the 1879 list of Dix soldiers does not
+  name him.
+research_scope: 'Obituaries of Simeon, Lydia and Benjamin, 1855 census of Dix, Beaver Dams Cemetery
+  list, a family-history blog, the 1890 veterans'' schedule and the 107th New York roster. Not
+  examined: the 1850, 1870 and 1880 censuses, Rockwell''s estate papers, Benjamin''s pension
+  file and Matilda''s death certificate. Suggested status: probable.'
+notes: Drafted by AI. The archive's owner accepted this on 2026-12-26. The review block, and
+  the status of the claim, wait for the owner to sign.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

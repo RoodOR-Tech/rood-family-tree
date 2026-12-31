@@ -1,0 +1,13 @@
+id: C000250
+subject: P000069
+property: affiliation
+value: Past Worshipful Master, Sunnyside Masonic Lodge
+status: unverified
+evidence:
+- citation: T000084
+  information: secondary
+  evidence: direct
+  quote: He was a past Worshipful Master of the Sunnyside Masonic Lodge.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

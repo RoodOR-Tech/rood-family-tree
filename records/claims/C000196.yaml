@@ -1,0 +1,22 @@
+id: C000196
+subject: P000036
+property: occupation
+value: Attorney at Elmira, New York, in the 1840s
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: Mr. Rood was then practicing law in Elmira
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: when he was admitted to the bar and began practice at Elmira
+- citation: T000038
+  information: undetermined
+  evidence: indirect
+  quote: Simeon Rood, Elmira
+conclusion: K000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

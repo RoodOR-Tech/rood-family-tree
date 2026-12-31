@@ -1,0 +1,13 @@
+id: C000141
+subject: P000037
+property: birthplace
+value: Connecticut
+status: unverified
+evidence:
+- citation: T000043
+  information: secondary
+  evidence: direct
+  quote: Lydia A., 30, F, Ct.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

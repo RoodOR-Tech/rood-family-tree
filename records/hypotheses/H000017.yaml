@@ -1,0 +1,31 @@
+id: H000017
+statement: Simeon Rood of Brockport (P000036) was the attorney Simeon Rood of Elmira (P000034).
+status: open
+about:
+- P000036
+- P000034
+- H000014
+- T000016
+- T000040
+- T000043
+- T000052
+- T000053
+for:
+- Both obituaries say Simeon practised law at Elmira, then moved to Oakfield and Perry.
+- T. Palmer Rood was born at Elmira in 1840, son of a lawyer who left the law for farming (T000016).
+  The attorney was at Elmira in 1841 to 1845.
+- By 1850 this Simeon was a farmer, and the attorney is not in the lawyers' lists of 1851 to
+  1854.
+- He was 26 in 1840, old enough to practise.
+against:
+- 'The obituaries disagree about when he began at Elmira: by 1839, or in 1843.'
+- Dorus, infant son of a Simeon Rood, Esq., died at Elmira in August 1841. That fits this family
+  only if he was a few weeks old, as T. Palmer was born July 31, 1840. He may belong to Simeon
+  L. Rood.
+test:
+- None needed.
+notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block
+  is signed. See K000002.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

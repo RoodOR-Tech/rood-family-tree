@@ -1,0 +1,9 @@
+id: E000063
+type: death
+label: Death of Simeon Rood, husband of Jerusha Rockwell
+participants:
+- person: P000062
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

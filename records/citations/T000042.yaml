@@ -1,0 +1,10 @@
+id: T000042
+source: S000026
+locator: No. 168, Rood, Le Grand D.
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

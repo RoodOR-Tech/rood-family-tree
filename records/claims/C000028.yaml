@@ -1,0 +1,16 @@
+id: C000028
+subject: P000001
+property: occupation
+value: Practising lawyer in Dubuque in 1866 and 1878
+status: unverified
+evidence:
+- citation: T000010
+  information: secondary
+  evidence: direct
+- citation: T000011
+  information: secondary
+  evidence: direct
+reasoning: Listed as T. P. Rood. The 1878 list also shows that he was alive then.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,15 @@
+id: R000005
+date: '2026-12-25'
+goal: Find burials for Rood, Bartlett, Tallman and Hetherington
+searched:
+- https://archive.org/details/dubuquecitycemetery1854-1875
+- https://archive.org/details/dubuquecountyiow00mill
+result: partial
+summary: John H. Bartlett found (H000009). No Rood found. OCR of the 1939 grave records is very
+  poor, so a missing name there means nothing.
+about:
+- P000001
+- P000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

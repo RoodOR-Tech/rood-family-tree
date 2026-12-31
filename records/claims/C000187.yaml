@@ -1,0 +1,14 @@
+id: C000187
+subject: E000048
+property: date
+value: March 12, 1871
+date_edtf: '1871-03-12'
+status: unverified
+evidence:
+- citation: T000055
+  information: secondary
+  evidence: direct
+  quote: Rockwell 3-12-1871 ae 82
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

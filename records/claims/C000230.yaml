@@ -1,0 +1,14 @@
+id: C000230
+subject: E000064
+property: date
+value: October 12, 1926
+date_edtf: '1926-10-12'
+status: unverified
+evidence:
+- citation: T000080
+  information: secondary
+  evidence: direct
+  quote: John B. Rood Jr. Oct 12, 1926 – Feb 3, 2018
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

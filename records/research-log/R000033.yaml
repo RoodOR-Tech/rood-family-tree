@@ -1,0 +1,19 @@
+id: R000033
+date: '2026-12-26'
+goal: Find the parents of John Bartlett Rood, Sr.
+searched:
+- 'FamilySearch search results, supplied by the owner as a screenshot: 1910 census index entry
+  read; 1920 entry cut off'
+result: found
+summary: John B. Rood, aged 6, born in Oregon, was the son of William A. and Kate L. Rood in
+  Portland in 1910.
+about:
+- P000069
+- P000016
+- P000073
+- H000027
+- H000012
+- Q000013
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

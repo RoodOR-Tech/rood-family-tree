@@ -1,0 +1,9 @@
+id: E000051
+type: birth
+label: Birth of Matilda Taylor
+participants:
+- person: P000057
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

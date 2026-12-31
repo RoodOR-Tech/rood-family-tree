@@ -1,0 +1,17 @@
+id: C000117
+subject: B000028
+property: exists
+value: John H. Bartlett was the father of Hattie Bartlett Tisdale
+status: unverified
+evidence:
+- citation: T000025
+  information: primary
+  evidence: indirect
+  quote: at the instance and request of his wife
+- citation: T000024
+  information: primary
+  evidence: indirect
+  quote: said Tisdale and his wife lived at my father's house
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,29 @@
+id: R000029
+date: '2026-12-26'
+goal: Find more free evidence for the soldier's parents
+searched:
+- 'Google Books listing for Plunkett, Descendants of Thomas Rood: read'
+- 'Google Books full-text search: needs a site this session cannot reach'
+- 'Rood family site (rood.exploreit.com), WikiTree, two Rootsweb pages: refused to load'
+- 'genealogy.com and Ancestry: seen only in search summaries. These say an Olive Rood was a
+  daughter of Simeon Rood and Jerusha Rockwell. Not used as evidence'
+- Search summaries say Sandgate's first settler, Reuben Thomas, came from Woodbury in 1769.
+  Pages not opened
+- 'Connecticut State Library: search summary says it holds Woodbury probate files from this
+  period; not opened'
+- 'Internet Archive full-text search: nothing new; many queries failed with error 502'
+result: partial
+summary: A published genealogy confirms that the Simeon Rood who died at South Britain in 1784
+  was the husband of Jerusha Rockwell. The soldier's link to that couple is still not stated
+  in anything opened.
+about:
+- P000055
+- P000062
+- P000063
+- P000064
+- H000023
+- H000025
+- H000026
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

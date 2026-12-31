@@ -1,0 +1,13 @@
+id: C000094
+subject: F000007
+property: exists
+value: Pease Clark married Abigail Wedge, November 2, 1727
+status: unverified
+evidence:
+- citation: T000031
+  information: secondary
+  evidence: direct
+  quote: m. Nov. 2, 1727, ABIGAIL WEDGE, his step-father's daughter
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

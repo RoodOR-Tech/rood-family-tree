@@ -1,0 +1,11 @@
+id: E000056
+type: marriage
+label: Marriage of Benjamin F. Rood and Helen Burpee
+participants:
+- person: P000052
+  role: principal
+- person: P000059
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

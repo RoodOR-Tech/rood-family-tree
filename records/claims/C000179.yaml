@@ -1,0 +1,17 @@
+id: C000179
+subject: B000035
+property: exists
+value: Simeon Rood was a parent of Golden E. Rood, of Chicago in 1894
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: Four survive - Miss Louisa M., of this place; Golden E. of Chicago
+- citation: T000053
+  information: secondary
+  evidence: direct
+  quote: G. E. Rood of Chicago, Ill.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

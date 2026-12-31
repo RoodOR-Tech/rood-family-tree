@@ -1,0 +1,13 @@
+id: C000120
+subject: P000002
+property: residence
+value: Her father's house in Dubuque, October 1863 to May 1866
+status: unverified
+evidence:
+- citation: T000024
+  information: primary
+  evidence: direct
+  quote: lived at my father's house; during all of which time I lived there also
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

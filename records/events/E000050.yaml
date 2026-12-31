@@ -1,0 +1,11 @@
+id: E000050
+type: marriage
+label: Marriage of Simeon Rood and Damaris Munger
+participants:
+- person: P000055
+  role: principal
+- person: P000056
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

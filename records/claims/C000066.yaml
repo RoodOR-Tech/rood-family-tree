@@ -1,0 +1,13 @@
+id: C000066
+subject: B000013
+property: exists
+value: Aurelia Bartlett was the mother of Mrs. J. H. Hollingsworth
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: She is the mother of Mrs. T. P. Rood, Mrs. Tisdale and Mrs. Hollingsworth
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

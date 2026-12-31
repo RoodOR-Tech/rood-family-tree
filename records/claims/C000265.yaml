@@ -1,0 +1,14 @@
+id: C000265
+subject: P000016
+property: name
+value: William Allison Rood
+status: unverified
+evidence:
+- citation: T000087
+  information: secondary
+  evidence: direct
+  quote: William Allison Rood 1868–1953
+conclusion: K000005
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,15 @@
+id: C000188
+subject: E000049
+property: date
+value: About 1822
+date_edtf: 1822~
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: indirect
+  quote: Simeon's pension was transferred from Reading to Cato in Cayuga County in 1820, two
+    years before his death
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

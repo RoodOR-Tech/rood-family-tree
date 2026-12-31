@@ -1,0 +1,9 @@
+id: B000021
+type: parent_child
+from: P000026
+to: P000024
+nature: unspecified
+description: Uriah Clark is the father of Uriah Clark, Jr.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

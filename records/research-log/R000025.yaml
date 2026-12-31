@@ -1,0 +1,19 @@
+id: R000025
+date: '2026-12-26'
+goal: Find Benjamin F. Rood's parents in his obituary and army record
+searched:
+- Brockport Republic, September 20, 1923, page 1, supplied by the owner
+- '1879 history, Schuyler County section (S000048), machine-read text: no Benjamin Rood found,
+  including in the Dix soldier list'
+- 'Lists of 1863 and 1890 soldiers on Schuyler County NYGenWeb: no Benjamin Rood'
+- 'Web searches for his regiment: nothing'
+- 'Internet Archive full-text search: failed with server errors'
+result: partial
+summary: The obituary confirms Benjamin's wife, children, age and home, and says he was a Civil
+  War veteran. It does not name his parents or birthplace. His regiment is unknown.
+about:
+- P000052
+- H000021
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,13 @@
+id: C000125
+subject: P000035
+property: military_service
+value: 24th Independent Battery, New York Light Artillery; enlisted from Perry, August 28, 1862
+status: unverified
+evidence:
+- citation: T000042
+  information: secondary
+  evidence: direct
+  quote: Rood, Le Grand D., Perry. - Enlisted August 28th, 1862.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

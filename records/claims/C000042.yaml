@@ -1,0 +1,19 @@
+id: C000042
+subject: E000009
+property: date
+value: January 3, 1880
+date_edtf: '1880-01-03'
+status: unverified
+evidence:
+- citation: T000017
+  information: secondary
+  evidence: direct
+  quote: Funeral from the residence of the family, 1323 Main street, to-day (Saturday) at 2
+    o'clock p. m. Burial at Linwood cemetery.
+- citation: T000018
+  information: secondary
+  evidence: direct
+  quote: The remains were laid away in Linwood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

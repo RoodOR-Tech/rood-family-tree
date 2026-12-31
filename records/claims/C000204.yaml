@@ -1,0 +1,13 @@
+id: C000204
+subject: B000049
+property: exists
+value: Rockwell Rood was the father of Marcus Rood
+status: unverified
+evidence:
+- citation: T000062
+  information: secondary
+  evidence: direct
+  quote: married a man named Marcus Rood from Dix! His father was none other than Rockwell!
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

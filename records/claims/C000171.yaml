@@ -1,0 +1,13 @@
+id: C000171
+subject: E000036
+property: place
+value: Montville, Connecticut
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: Lydia A. Palmer was born in Montville, Conn., March 31, 1819.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

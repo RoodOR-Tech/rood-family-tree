@@ -1,0 +1,9 @@
+id: E000054
+type: death
+label: Death of Benjamin F. Rood
+participants:
+- person: P000052
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

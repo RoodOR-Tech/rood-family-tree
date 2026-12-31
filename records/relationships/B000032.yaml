@@ -1,0 +1,9 @@
+id: B000032
+type: parent_child
+from: P000037
+to: P000039
+nature: unspecified
+description: Lydia A. Rood is parent of Viola Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

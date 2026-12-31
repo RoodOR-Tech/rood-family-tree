@@ -1,0 +1,9 @@
+id: E000057
+type: birth
+label: Birth of Simeon Rood of Sandgate
+participants:
+- person: P000055
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

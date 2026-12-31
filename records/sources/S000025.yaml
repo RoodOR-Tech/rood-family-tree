@@ -1,0 +1,12 @@
+id: S000025
+title: Elmira Gazette, 1841, abstracts of births, marriages and deaths
+type: newspaper
+class: derivative
+creator: Chemung County NYGenWeb
+publication: Web transcription of notices in the Elmira Gazette
+date_edtf: '1841'
+repository: Chemung County NYGenWeb
+url: https://chemung.nygenweb.net/clippings/elgz1841.htm
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

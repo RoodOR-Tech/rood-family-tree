@@ -1,0 +1,37 @@
+id: R000020
+date: '2026-12-25'
+goal: Find T. Palmer Rood's parents in the census and at Brockport
+searched:
+- 1850 census images and the USGenWeb transcription, Oakfield, Genesee County
+- 1860 census images, Perry, Wyoming County
+- 1870 census images, Perry, n495-n562, read through
+- '1880 census, Perry: a few page images only; not read through'
+- '1850 census, Perry: page images mostly failed to load; not read'
+- Brockport Cemetery inscriptions, Monroe County NYGenWeb
+- Internet Archive full-text and web searches for Simeon, Lydia, Dorus and Viola Rood and for
+  Tyler Palmer of Perry
+- 'Genesee County 1854 atlas index; partial index of the 1850 census for Chemung County: no
+  Rood'
+result: partial
+summary: 'Found the household: Simeon and Lydia A. Rood, at Oakfield in 1850 and Perry in 1860,
+  with Tyler P. / T. Palmer among the children. Their gravestones are at Brockport. No Simeon
+  Rood household at Perry in 1870. Simeon''s own parents were not found (Q000010). A web search
+  summary attached an older Simeon (died 1855) and Rhoda (died 1879) to this family; on the
+  cemetery page they belong to the Bennett entries, so they were not used. A Viola Rood was
+  vice-president of a student society at Brockport Normal School in 1879-80, and is probably
+  the daughter. The Internet Archive''s roll numbers do not always match the film.'
+about:
+- P000001
+- P000036
+- P000037
+- P000044
+- P000045
+- H000016
+- H000017
+- H000018
+- H000019
+- Q000002
+- Q000010
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

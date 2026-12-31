@@ -1,0 +1,17 @@
+id: C000068
+subject: E000003
+property: date
+value: January 2, 1880, if 'yesterday' is taken literally
+date_edtf: '1880-01-02'
+status: disputed
+evidence:
+- citation: T000015
+  information: secondary
+  evidence: indirect
+  quote: his death, which occurred at 4:30 p. m. yesterday
+reasoning: 'Calculated from the paper''s date, January 3. The friend''s statement was probably
+  given a day earlier: the same article says he was found on the morning of Thursday, January
+  1 and that the news spread that day. See C000039.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

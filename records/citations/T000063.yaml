@@ -1,0 +1,10 @@
+id: T000063
+source: S000047
+locator: Page 1, column 6, 'Rood'; column 3, 'Card of Thanks'
+artifacts:
+- A000011
+accessed: '2026-12-26'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

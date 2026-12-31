@@ -1,0 +1,16 @@
+id: C000127
+subject: P000034
+property: residence
+value: Elmira village, New York, August 1841; an infant son, Dorus, died there
+status: unverified
+evidence:
+- citation: T000040
+  information: secondary
+  evidence: direct
+  quote: d in this village on Tues morning last, Dorus, infant son of Simeon Rood, Esq.
+notes: Not certain to be this Simeon. T. Palmer Rood was born July 31, 1840, so a brother who
+  died in August 1841 could only have been a few weeks old. The father may have been Simeon
+  L. Rood.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

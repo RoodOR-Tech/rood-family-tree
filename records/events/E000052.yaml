@@ -1,0 +1,9 @@
+id: E000052
+type: death
+label: Death of Matilda Taylor
+participants:
+- person: P000057
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

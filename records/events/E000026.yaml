@@ -1,0 +1,9 @@
+id: E000026
+type: death
+label: Death of Hugh Clark
+participants:
+- person: P000028
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,14 @@
+id: C000262
+subject: P000074
+property: birth_estimate
+value: About 1899, from age in 1910
+date_edtf: 1899~
+status: unverified
+evidence:
+- citation: T000086
+  information: secondary
+  evidence: indirect
+  quote: Majorie Rood, Daughter, F, 11, Iowa
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,20 @@
+id: R000014
+date: '2026-12-25'
+goal: Search Library of Congress newspapers for the Roods
+searched:
+- 'www.loc.gov Chronicling America: exact phrases Tyler P. Rood, Angie Rood, T. P. Rood (first
+  20 results only), William A. Rood (Oregon only); and Rood, Dubuque, chloroform together in
+  1880'
+result: partial
+summary: 'Nothing on the family in the results. One lead: the German-language Luxemburger Gazette
+  (Dubuque), Jan. 6, 1880, page 8, came up for ''T. P. Rood'', but the page has not been read:
+  https://www.loc.gov/resource/sn84027101/1880-01-06/ed-1/?sp=8. The search for ''Palmer Rood''
+  failed twice with a server error and should be repeated.'
+about:
+- P000001
+- P000011
+- P000002
+- P000003
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

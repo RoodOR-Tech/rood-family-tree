@@ -1,0 +1,13 @@
+id: C000246
+subject: E000068
+property: place
+value: Roseburg, Oregon
+status: unverified
+evidence:
+- citation: T000084
+  information: secondary
+  evidence: direct
+  quote: Mr. Rood was born Nov. 9, 1903, in Roseburg.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

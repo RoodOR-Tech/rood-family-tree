@@ -1,0 +1,26 @@
+id: C000131
+subject: E000037
+property: date
+value: August 26, 1894
+date_edtf: '1894-08-26'
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Lydia A., wife of Simeon; mother; March 31, 1819 - Aug. 26, 1894
+- citation: T000047
+  information: secondary
+  evidence: direct
+  quote: Lydia A. Brockport 75 Aug. 26, 1894 High St. 2/134
+- citation: T000051
+  information: secondary
+  evidence: direct
+  quote: Lydia A Rood (Palmer) 75 8/30 1894 3 5 August 26 1894 Brockport,NY
+- citation: T000052
+  information: primary
+  evidence: indirect
+  quote: which she succumbed on Sunday morning last at 7 o'clock
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

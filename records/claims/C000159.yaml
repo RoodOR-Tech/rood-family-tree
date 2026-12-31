@@ -1,0 +1,13 @@
+id: C000159
+subject: E000035
+property: place
+value: Brockport, New York (ditto mark in the index)
+status: unverified
+evidence:
+- citation: T000047
+  information: secondary
+  evidence: direct
+  quote: Simeon 81 Feb. 11, 1896
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

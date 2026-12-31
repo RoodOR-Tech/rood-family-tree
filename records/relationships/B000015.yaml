@@ -1,0 +1,9 @@
+id: B000015
+type: parent_child
+from: P000021
+to: P000018
+nature: unspecified
+description: Sarah Taylor is the mother of David Clark, born 1774
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

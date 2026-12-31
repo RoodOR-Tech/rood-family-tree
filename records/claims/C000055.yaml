@@ -1,0 +1,13 @@
+id: C000055
+subject: F000002
+property: exists
+value: John H. Bartlett and Aurelia Clark Bartlett were married
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: widow of John H. Bartlett
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,14 @@
+id: C000079
+subject: E000020
+property: date
+value: October 5, 1677
+date_edtf: '1677-10-05'
+status: unverified
+evidence:
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: Uriah, b. Oct. 5, 1677.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

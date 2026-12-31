@@ -1,0 +1,13 @@
+id: C000095
+subject: F000008
+property: exists
+value: Uriah Clark, Jr. married Martha Pease of Cambridge, November 21, 1700
+status: unverified
+evidence:
+- citation: T000030
+  information: secondary
+  evidence: direct
+  quote: URIAH CLARK, Jr., m. Nov. 21, 1700, MARTHA PEASE, of Cambridge
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

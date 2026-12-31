@@ -1,0 +1,10 @@
+id: T000037
+source: S000022
+locator: Whole page
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- the vital records it cites were not examined
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,38 @@
+id: H000019
+statement: Lydia A. Rood (P000037) was the daughter of Tyler Palmer (P000044) and Lydia Palmer
+  (P000045) of Perry.
+status: open
+about:
+- P000037
+- P000044
+- P000045
+- P000001
+- T000043
+- T000044
+- T000045
+- P000046
+- P000047
+- H000020
+- T000051
+- T000052
+for:
+- Her obituary gives her birth name as Lydia A. Palmer, born at Montville, Connecticut, and
+  says two of her sisters lived at Perry.
+- The Brockport Republic death index lists her as Rood (Palmer), so her maiden name appears
+  to have been Palmer.
+- Her eldest known son was named Tyler Palmer Rood.
+- Tyler and Lydia Palmer lived at Perry in 1870, where the Roods had lived in 1860.
+- 'All three were born in Connecticut, and the ages fit: Lydia Palmer was about 22 when Lydia
+  A. was born.'
+- The mother would also share the name Lydia.
+- If the Perry couple are the Montville couple (H000020), they married January 15, 1815, which
+  fits a daughter born March 31, 1819.
+against:
+- No source seen names her father.
+test:
+- Tyler Palmer's will or estate papers, Wyoming County, after 1870.
+- Death notice of Lydia A. Rood, Brockport, August 1894.
+- The Walter Palmer genealogy named under H000020.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

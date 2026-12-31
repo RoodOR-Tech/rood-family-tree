@@ -1,0 +1,22 @@
+id: R000016
+date: '2026-12-25'
+goal: Trace Aurelia Clark's ancestry through her cousin, Senator Lot Morrill
+searched:
+- North, History of Augusta, 1870
+- Records of the Descendants of Hugh Clark, 1866
+- Lincoln County probate, will of David Clark, 1783
+- Morrill Online; Waterville Maine Genealogy
+- Macomber Genealogy, 1908; Morrill Kindred in America; Annals of Calais, 1875
+- Internet Archive full-text search
+result: partial
+summary: Strong candidate parents, David Clark and Hannah Macomber (H000013). If right, the
+  line runs to Hugh Clark of Watertown, 1641. The 1783 will independently names the elder David's
+  children. The Macomber, Morrill Kindred and Calais books had nothing on Hannah or Aurelia.
+  The Calais families PDF refused automated reading.
+about:
+- P000005
+- H000013
+- Q000009
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

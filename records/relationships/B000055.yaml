@@ -1,0 +1,9 @@
+id: B000055
+type: parent_child
+from: P000067
+to: P000066
+nature: unspecified
+description: Benjamin Munger is parent of Damaris Munger
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

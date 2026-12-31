@@ -1,0 +1,23 @@
+id: A000016
+title: 'FamilySearch index entry: William A Rood, 1910 census, Portland'
+description: Phone screenshot of the index entry for William A Rood himself.
+kind: document
+date_edtf: '1910'
+persons:
+- P000016
+places: []
+creator: FamilySearch
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000016.jpg
+original_file_location: null
+acquisition: Supplied by the archive's owner, 2026-12-26.
+digitization: Screenshot. The transcription was made by AI from the image and needs human proofreading.
+format: image/jpeg
+sha256: 451aaf1ac93c82468ed1c6709e40dc932bb64eb4375166332a171a0d1adc48c2
+rights: FamilySearch index of a public-domain census. Keep private.
+transcription: transcriptions/A000016.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

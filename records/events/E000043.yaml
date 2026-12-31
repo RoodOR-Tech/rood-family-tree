@@ -1,0 +1,9 @@
+id: E000043
+type: birth
+label: Birth of Lydia Cook
+participants:
+- person: P000047
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

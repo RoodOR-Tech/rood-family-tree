@@ -1,0 +1,21 @@
+id: R000004
+date: '2026-12-25'
+goal: Trace T. Palmer Rood in Dubuque directories and county histories
+searched:
+- https://archive.org/details/dubuquedirectory1875wolf
+- https://archive.org/details/dubuquedirectory1868wolf
+- https://archive.org/details/centennial17761800occi
+- https://archive.org/details/historyofdubuque00chic
+- https://archive.org/details/historyofdubuque00oldt
+- https://archive.org/details/portraitbiograph00chap_9
+- https://archive.org/details/industriesofdubu00shaw
+result: found
+summary: Found in both directories, the 1876 gazetteer (which appears to read 'res 1823 Main',
+  probably an OCR error for 1323) and the 1911 history. No biography of him found. Not found
+  in the 1894 biographical record or the 1887 trade book.
+about:
+- P000001
+- P000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

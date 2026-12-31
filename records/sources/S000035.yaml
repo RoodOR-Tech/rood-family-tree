@@ -1,0 +1,15 @@
+id: S000035
+title: Deaths Appearing in the Brockport Republic, 1856-1925
+type: newspaper
+class: derivative
+creator: null
+publication: Online index (PDF)
+date_edtf: 1925~
+repository: Rochester Public Library
+url: https://roccitylibrary.org/wp-content/uploads/brockportdeaths.pdf
+notes: A typed index to death notices. It gives issue, page and column. A name in brackets after
+  a married woman's surname is taken to be her maiden name; the index pages read do not explain
+  it.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

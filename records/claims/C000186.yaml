@@ -1,0 +1,14 @@
+id: C000186
+subject: E000047
+property: place
+value: Sandgate, Vermont
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: direct
+  quote: I found Rockwell had been born in Sandgate, Vermont to Simeon Rood and Darmarius Munger
+    in 1789.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

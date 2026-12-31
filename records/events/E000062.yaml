@@ -1,0 +1,9 @@
+id: E000062
+type: birth
+label: Birth of Benjamin Munger
+participants:
+- person: P000067
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

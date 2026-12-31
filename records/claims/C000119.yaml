@@ -1,0 +1,13 @@
+id: C000119
+subject: P000005
+property: residence
+value: 434 Bluff Street, Dubuque, 1875-76
+status: unverified
+evidence:
+- citation: T000027
+  information: undetermined
+  evidence: direct
+  quote: Bartlett Mrs. Aurelia C., res 434 Bluff.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

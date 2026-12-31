@@ -1,0 +1,18 @@
+id: C000074
+subject: E000015
+property: date
+value: '1784'
+date_edtf: '1784'
+status: disputed
+evidence:
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: He res. Hallowell, and died 1784.
+- citation: T000034
+  information: secondary
+  evidence: direct
+  quote: He d. 1784.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000258
+subject: P000069
+property: birthplace
+value: Oregon
+status: unverified
+evidence:
+- citation: T000085
+  information: secondary
+  evidence: direct
+  quote: Birth 1904 Oregon
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

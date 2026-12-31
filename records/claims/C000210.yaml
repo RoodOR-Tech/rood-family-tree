@@ -1,0 +1,14 @@
+id: C000210
+subject: E000056
+property: date
+value: '1879'
+date_edtf: '1879'
+status: unverified
+evidence:
+- citation: T000063
+  information: secondary
+  evidence: direct
+  quote: In 1879 he was united in marriage to Miss Helen Burpee, of Sweden.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

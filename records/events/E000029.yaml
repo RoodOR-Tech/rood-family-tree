@@ -1,0 +1,10 @@
+id: E000029
+type: death
+label: Death of Elias Taylor
+participants:
+- person: P000032
+  role: principal
+notes: The machine-read text garbles the year; it reads '1111' for 1777.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

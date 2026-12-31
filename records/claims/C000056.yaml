@@ -1,0 +1,13 @@
+id: C000056
+subject: B000004
+property: exists
+value: Aurelia Bartlett was the mother of Mrs. T. P. Rood
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: She is the mother of Mrs. T. P. Rood, Mrs. Tisdale and Mrs. Hollingsworth
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

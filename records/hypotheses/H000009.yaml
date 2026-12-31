@@ -1,0 +1,22 @@
+id: H000009
+statement: Angie Rood's father was the J. H. (John H.) Bartlett who came to Dubuque about 1838
+  and worked in lead mining.
+status: open
+about:
+- P000004
+- T000009
+for:
+- The obituary calls John Bartlett an early settler.
+- The 1880 history lists J. H. Bartlett among early arrivals.
+- City cemetery records list a John H. Bartlett, 55, who died in July 1868 (Internet Archive,
+  dubuquecitycemetery1854-1875).
+- The obituary of Mrs. Aurelia Bartlett calls her the widow of John H. Bartlett, the mother
+  of Mrs. T. P. Rood, and a Dubuque resident since May 1838. It calls him a miner (T000020).
+against:
+- The cemetery record of July 1868 is still matched by name only.
+test:
+- Linwood and city cemetery lot records.
+- Probate of John H. Bartlett, 1868.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

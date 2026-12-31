@@ -1,0 +1,10 @@
+id: T000029
+source: S000019
+locator: Pages 20-21, no. 3, Uriah Clark
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

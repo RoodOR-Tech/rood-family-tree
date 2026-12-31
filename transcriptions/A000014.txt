@@ -1,0 +1,25 @@
+Name, Events, Relationships
+
+John B Rood
+Sex: Male
+Principal
+United States, Census, 1910
+Census 1910
+Portland Ward 8, 209, Multnomah, Oregon, United States
+Birth 1904
+Oregon
+Race White
+Marital Status Single
+Relationship to Head Son
+Age 6
+Parents Kate L Rood, William A Rood
+Siblings Majorie Rood, Dorthy L Rood
+
+John Rood
+Sex: Male
+Principal
+United States, Census, 1920
+Census 1920
+Portland, Multnomah, Oregon, United States
+Birth 1904
+[cut off]

@@ -1,0 +1,14 @@
+id: C000133
+subject: E000039
+property: date
+value: March 3, 1906
+date_edtf: '1906-03-03'
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Louisa M., dau. of Simeon & Lydia A.; July 25, 1844 - March 3, 1906
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

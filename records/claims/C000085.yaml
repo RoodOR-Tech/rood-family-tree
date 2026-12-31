@@ -1,0 +1,18 @@
+id: C000085
+subject: E000026
+property: date
+value: July 20, 1693
+date_edtf: '1693-07-20'
+status: unverified
+evidence:
+- citation: T000028
+  information: secondary
+  evidence: direct
+  quote: his death, which occurred in Roxbury, July 20, 1693
+- citation: T000033
+  information: secondary
+  evidence: direct
+  quote: d. at Roxbury July 20, 1693
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

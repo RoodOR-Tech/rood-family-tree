@@ -1,0 +1,17 @@
+id: C000111
+subject: B000026
+property: exists
+value: Elias Taylor was the father of Sarah Taylor
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: Sarah, b. Feb. 26, 1757; m. Feb. 15, 1773, David Clark
+- citation: T000032
+  information: secondary
+  evidence: direct
+  quote: dau. of Elias Taylor
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

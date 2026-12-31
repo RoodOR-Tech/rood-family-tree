@@ -1,0 +1,29 @@
+id: R000028
+date: '2026-12-26'
+goal: Find the parents of the soldier Simeon Rood without his pension file
+searched:
+- '1790 census of Vermont: all Rood and Rude index entries; Sandgate page read as an image'
+- 'History of Ancient Woodbury, volume 3, two scans: all Rood entries; pages 59, 528 and 534
+  read as images'
+- South Britain sketches and records
+- Munger Book, volume 1; volume 2 not read
+- 'Early Connecticut Marriages, one volume: Robert Rood at North Canaan, 1770; no Simeon'
+- 'Kimberly genealogy (1950): lending copy only, not opened'
+- 'genealogy.com, Geni and Google Books: seen only in search summaries, not used as evidence'
+- 'Internet Archive full-text search: many queries failed with error 502'
+result: partial
+summary: The soldier was at Sandgate in 1790 with one boy under 16, which fits Rockwell, born
+  in 1789. The evidence points to Woodbury, Connecticut as his home, to Simeon Rood of South
+  Britain, who died in 1784, as his father, and to Damaris Munger of Bethlehem as his wife.
+  None of this is stated outright in a record.
+about:
+- P000055
+- P000056
+- P000064
+- P000066
+- H000024
+- H000025
+- H000026
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,23 @@
+id: K000002
+statement: Simeon Rood, attorney at Elmira in 1843-1845 (P000034), was Simeon Rood of Brockport
+  (P000036).
+claims:
+- C000196
+- C000124
+reasoning: Both obituaries say Simeon of Brockport practised law at Elmira before moving to
+  Oakfield and Perry. The 1845 register lists one attorney of that name at Elmira. The other
+  Simeon there, Simeon L. Rood, was County Clerk that year and was not a lawyer until about
+  1859. Simeon of Brockport was farming by 1850, and the attorney is absent from the lawyers'
+  lists of 1851 to 1854.
+conflicts: 'The obituaries disagree about when he began at Elmira: by 1839, or in 1843. This
+  does not affect the identity. The notice of August 1841 for Dorus, infant son of Simeon Rood,
+  Esq., of Elmira (C000127) is not settled by this conclusion. T. Palmer was born July 31, 1840,
+  so a brother could only have been a few weeks old. The father may have been Simeon L. Rood.'
+research_scope: 'Both obituaries, New York legal registers, lists of lawyers for 1851 to 1854,
+  and the 1850 census. Chemung County court and bar admission records were not examined. Suggested
+  status: probable.'
+notes: Drafted by AI. The archive's owner accepted this on 2026-12-26. The review block, and
+  the status of the claims, wait for the owner to sign.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

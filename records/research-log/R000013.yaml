@@ -1,0 +1,23 @@
+id: R000013
+date: '2026-12-25'
+goal: Find Angie Rood's death, William A. Rood of Portland, and the Hetherington marriage
+searched:
+- Web searches
+- Portland directories 1900-01 and 1920, and Portland, Maine, 1912, machine-read text
+- Oregon State Library digital collections
+- Encyclopedia Dubuque and Dubuque county histories for Tisdale, Hollingsworth and Hetherington
+result: partial
+summary: 'William A. Rood is in the 1920 Portland, Oregon directory (T000023), not in 1900-01.
+  The Oregon library site refused automated reading. The Dubuque Telegraph-Herald, 1901-1931,
+  is in the Google News Archive but has not been searched: without a year it means thousands
+  of pages.'
+about:
+- P000002
+- P000003
+- P000006
+- Q000004
+notes: Corrected the same day. The first version said no directory listed him, and it described
+  the 1912 volume as Oregon when it covers Portland, Maine.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

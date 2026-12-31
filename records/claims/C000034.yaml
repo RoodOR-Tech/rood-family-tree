@@ -1,0 +1,16 @@
+id: C000034
+subject: P000001
+property: education
+value: Carey (Cary) Seminary, Careyville, Genesee County; then studied law with Senator Kernan
+  of New York and was admitted to the bar at 21
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: T. P. Rood was educated at Carey Seminary, at Careyville, Genesee county. ... After
+    he left school he studied law with Senator Kernan, of New York, and admitted to the bar
+    at 21 years old.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

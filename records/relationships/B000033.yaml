@@ -1,0 +1,9 @@
+id: B000033
+type: parent_child
+from: P000048
+to: P000046
+nature: unspecified
+description: Reuben Palmer is parent of Tyler Palmer
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

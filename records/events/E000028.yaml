@@ -1,0 +1,11 @@
+id: E000028
+type: birth
+label: Birth of Elias Taylor
+participants:
+- person: P000032
+  role: principal
+notes: The machine-read text garbles the year. 1727 is read from his stated age, 35 in 1762.
+  Check the page image.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,13 @@
+id: C000115
+subject: P000032
+property: occupation
+value: Early settler at Cushnoc (Augusta), Maine
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: Elias Taylor, from New Bedford, was one of the earliest settlers at Cushnoc
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

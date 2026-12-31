@@ -1,0 +1,18 @@
+id: C000046
+subject: B000002
+property: exists
+value: T. Palmer Rood had one child, a son called Willie
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: T. P. Rood leaves a wife and one child—a son
+- citation: T000015
+  information: secondary
+  evidence: direct
+  quote: addressed to "Angie and Willie."
+reasoning: Fits William A. Rood, named in the later obituary (T000003).
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

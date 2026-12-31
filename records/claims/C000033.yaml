@@ -1,0 +1,14 @@
+id: C000033
+subject: P000001
+property: residence
+value: Town of Alabama, Genesee County, New York, in childhood
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: When he was quite young, his father moved to the town of Alabama, Genesee county, New
+    York.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

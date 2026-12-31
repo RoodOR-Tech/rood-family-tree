@@ -1,0 +1,41 @@
+id: H000023
+statement: The soldier Simeon Rood (P000055) was the son of Simeon Rood (P000062) and Jerusha
+  Rockwell (P000063).
+status: open
+about:
+- P000055
+- P000062
+- P000063
+- P000054
+- T000071
+- T000057
+- T000068
+- P000064
+- H000025
+- H000026
+- T000079
+for:
+- The soldier is said to have named a son Rockwell. That was Jerusha's surname.
+- The soldier shares the elder man's first name.
+- The soldier served in the Connecticut Line, and the elder Simeon is placed in a Connecticut
+  family, as son of David Rood, born at Norwich in 1688.
+- 'Two linked cases support it: the soldier''s father was Simeon of South Britain (H000025),
+  and that man was Jerusha Rockwell''s husband (H000026).'
+against:
+- No source opened names any child of Simeon and Jerusha. The published genealogy may, but only
+  its description was seen.
+- The name Rockwell could have come from somewhere else.
+- Other Rood families lived in Connecticut, and several had men in the war.
+test:
+- The soldier's pension file, for his birthplace and relatives.
+- The estate papers of the elder Simeon Rood, if any survive.
+- '''Descendants of Thomas Rood in America and Allied Families'', in a library.'
+- The genealogy.com Rood forum post 587, which search results say lists a son Simeon who died
+  at Cato in 1822. The page itself refused to load.
+- Records on the David Rood and Olive Rood who married at Sandgate within a month of the soldier.
+  They may be his brother and sister.
+notes: On 2026-12-26 the archive's owner agreed to show this on the tree as likely, not proven.
+  It has not been accepted as a conclusion.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,15 @@
+id: C000126
+subject: E000033
+property: date
+value: June 7, 1864, at Andersonville prison
+date_edtf: '1864-06-07'
+status: unverified
+evidence:
+- citation: T000042
+  information: secondary
+  evidence: direct
+  quote: Taken prisoner at Plymouth, and died at Andersonville, of chronic diarrhoea, June 7th,
+    1864.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

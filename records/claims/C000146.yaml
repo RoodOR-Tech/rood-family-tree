@@ -1,0 +1,14 @@
+id: C000146
+subject: P000038
+property: birth_estimate
+value: About 1846, from age 4 in 1850. The gravestone date of July 25, 1844 would make her 5.
+date_edtf: 1846~
+status: disputed
+evidence:
+- citation: T000043
+  information: secondary
+  evidence: indirect
+  quote: Louisa, 4, F, N.Y.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

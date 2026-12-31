@@ -1,0 +1,13 @@
+id: C000178
+subject: P000039
+property: occupation
+value: Teacher in the public schools at Auburn, 1894
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: Miss Viola, who teaches in the public schools at Auburn
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

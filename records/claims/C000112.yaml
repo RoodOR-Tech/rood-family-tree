@@ -1,0 +1,13 @@
+id: C000112
+subject: B000027
+property: exists
+value: Mary Johnson was the mother of Sarah Taylor
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: Mary Johnson, his wife ... 9 chil.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

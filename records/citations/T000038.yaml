@@ -1,0 +1,10 @@
+id: T000038
+source: S000023
+locator: Lists of attorneys and of examiners in chancery, Elmira
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,16 @@
+id: R000003
+date: '2026-12-25'
+goal: Identify T. Palmer Rood's regiment and full name
+searched:
+- https://archive.org/details/aby1249.0004.001.umich.edu
+- https://archive.org/details/cu31924092911134
+- https://archive.org/details/historyofdubuque00chic
+result: found
+summary: Tyler P. Rood found in all three, by searching OCR text. An AI search summary had wrongly
+  given him a demotion and an 1865 discharge; the roster itself does not say that.
+about:
+- P000011
+- P000001
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

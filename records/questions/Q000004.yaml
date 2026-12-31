@@ -4,8 +4,15 @@ status: open
 about:
 - E000002
 next_steps:
-- Oregon death certificate.
-- Dubuque cemetery records. The obituary only announces a planned burial.
+- Oregon death certificate 2982 of 1937, Portland. It should name her parents and say where
+  she was buried.
+- 'Telegraph-Herald, Google News Archive (nid aEyKTaVlRPYC): August 29, 1937, and pages 3, 4,
+  6 and 10 to 12 of August 30, then the following days, for the obituary and a burial notice.'
+- Linwood Cemetery, where her husband and mother were buried.
+- Dubuque directories of 1925, 1927 and 1929 at cityofdubuque.advantage-preservation.com. The
+  site works only in a browser.
+notes: 'Date found on 2026-12-26: August 28, 1937, from the Oregon death index. The burial is
+  still open.'
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

@@ -1,0 +1,10 @@
+id: T000009
+source: S000007
+locator: Page 390 or 391, arrivals including J. H. Bartlett, apparently in 1838
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

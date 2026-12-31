@@ -1,0 +1,13 @@
+id: C000097
+subject: F000010
+property: exists
+value: Hugh Clark and Elizabeth were married
+status: unverified
+evidence:
+- citation: T000028
+  information: secondary
+  evidence: direct
+  quote: His wife's name was ELIZABETH, and he probably married her before coming to New England
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

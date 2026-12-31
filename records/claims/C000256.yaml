@@ -1,0 +1,14 @@
+id: C000256
+subject: B000063
+property: exists
+value: Kate L. Rood was the mother of Dorothy L. Rood
+status: unverified
+evidence:
+- citation: T000085
+  information: secondary
+  evidence: indirect
+  quote: 'John B Rood; Relationship to Head: Son; Parents Kate L Rood, William A Rood; Siblings
+    Majorie Rood, Dorthy L Rood'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

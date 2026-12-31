@@ -1,0 +1,9 @@
+id: B000011
+type: parent_child
+from: P000005
+to: P000014
+nature: unspecified
+description: Aurelia Bartlett is parent of Mrs. Tisdale
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

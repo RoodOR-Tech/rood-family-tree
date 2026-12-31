@@ -1,0 +1,15 @@
+id: Q000006
+question: Was Goulden E. Rood, Dubuque bookseller in 1875-76, related to T. Palmer Rood?
+status: open
+about:
+- P000001
+next_steps:
+- Census records giving birthplaces and households.
+- He appears as G. E. Rood in the 1875-76 and 1880 directories and as Goulden E. Rood in the
+  1880 county history. Same surname only; nothing links them yet.
+- A Mrs. Pauline Rood, daughter of Mrs. Edward Langworthy, and her daughter Eleanor appear in
+  a Dubuque church history of 1889 (Internet Archive, semicentennialce00brow). Her husband has
+  not been identified.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

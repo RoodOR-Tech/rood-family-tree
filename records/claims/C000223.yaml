@@ -1,0 +1,14 @@
+id: C000223
+subject: E000060
+property: date
+value: March 31, 1774
+date_edtf: '1774-03-31'
+status: unverified
+evidence:
+- citation: T000074
+  information: secondary
+  evidence: direct
+  quote: Adam Kimberly and Jerusha Rood, March 31.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

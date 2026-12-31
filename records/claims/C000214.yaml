@@ -1,0 +1,15 @@
+id: C000214
+subject: E000057
+property: date
+value: About 1760, from age 60 in 1820
+date_edtf: 1760~
+status: unverified
+evidence:
+- citation: T000070
+  information: secondary
+  evidence: indirect
+  quote: In 1820 he applied for a pension at the age of sixty, in Cato, N. Y., and it was allowed
+    for twenty-nine months actual service as private, Connecticut line.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

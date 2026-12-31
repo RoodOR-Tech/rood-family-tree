@@ -1,0 +1,35 @@
+id: A000005
+title: 'Dubuque Herald, Jan. 3, 1880: Felo de se, and obituary of T. Palmer Rood'
+description: Full page 4 of the Dubuque Herald, 1880-01-03. The transcription covers only the
+  items about this family.
+kind: document
+date_edtf: '1880-01-03'
+persons:
+- P000001
+- P000002
+- P000003
+- P000012
+- P000013
+- P000004
+- P000005
+- P000014
+- P000015
+places:
+- L000001
+creator: Dubuque Herald
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000005.png
+original_file_location: https://news.google.com/newspapers?id=3b1CAAAAIBAJ&sjid=Z6sMAAAAIBAJ
+acquisition: Read from Google News Archive, 2026-12-25.
+digitization: Google scan of microfilm. This copy was joined from Google's image tiles by script
+  and reduced to 16 shades of grey. The transcription was made by AI from the images and needs
+  human proofreading.
+format: image/png
+sha256: 2e725557e653eab46c520a96c94a3ba133f55420c9c13f60c9e39ef8e819bff3
+rights: Published 1880; public domain in the United States.
+transcription: transcriptions/A000005.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

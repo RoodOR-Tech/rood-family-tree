@@ -1,0 +1,9 @@
+id: B000056
+type: parent_child
+from: P000068
+to: P000066
+nature: unspecified
+description: Mercy Munger is parent of Damaris Munger
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

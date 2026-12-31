@@ -1,0 +1,66 @@
+# Where each person sits on the tree. Facts are not stored here; scripts/tree.py reads
+# them from records/. Columns may be fractions. Anyone left out is listed below the tree.
+title: Rood, Bartlett and Clark family tree
+people:
+  P000028: {row: 0, col: 3.5, note: "Earliest known; in Watertown, Mass., by 1641"}
+  P000029: {row: 0, col: 4.5}
+  P000030: {row: 0, col: 5.5}
+  P000026: {row: 1, col: 4}
+  P000027: {row: 1, col: 5}
+  P000024: {row: 2, col: 4}
+  P000025: {row: 2, col: 5, note: "Of Cambridge, Mass."}
+  P000031: {row: 2, col: 6}
+  P000022: {row: 3, col: 4.5, note: "First settler of Hallowell, Maine, 1762"}
+  P000023: {row: 3, col: 5.5}
+  P000032: {row: 3, col: 6.5, note: "Died a soldier in the Revolution"}
+  P000033: {row: 3, col: 7.5}
+  P000020: {row: 4, col: 5.5, note: "His will of 1783 names his son David"}
+  P000021: {row: 4, col: 6.5}
+  P000018: {row: 5, col: 6, note: "Moved to Calais, Maine. Likely Aurelia's father, not proven (H000013)"}
+  P000019: {row: 5, col: 7, note: "Of Belgrade, Maine. Likely Aurelia's mother, not proven"}
+  P000044: {row: 5, col: 3.5, note: "Likely Lydia A.'s father (H000019). Perhaps born 1792, Montville, Conn. (H000020)"}
+  P000045: {row: 5, col: 4.5, note: "Likely Lydia A.'s mother. Perhaps Lydia Cook, born 1797"}
+  P000062: {row: 3, col: 1.5, note: "Likely the soldier's father, not proven (H000023)"}
+  P000063: {row: 3, col: 2.5, note: "Likely the soldier's mother, not proven"}
+  P000055: {row: 4, col: 2, note: "Connecticut Line, 1777-1780. Pensioned at Cato, N.Y."}
+  P000056: {row: 4, col: 3}
+  P000061: {row: 5, col: 0.5, note: "Mrs. William Hagar. Likely the soldier's daughter, not proven"}
+  P000060: {row: 5, col: 1.5}
+  P000054: {row: 5, col: 2.5, note: "Father of Simeon, probable (K000004). Likely the soldier's son, not proven"}
+  P000036: {row: 6, col: 3, note: "Lawyer, then farmer. Of Elmira, Oakfield and Perry"}
+  P000037: {row: 6, col: 4, note: "Born Palmer, at Montville, Conn. Her obituary names T. Palmer"}
+  P000038: {row: 7, col: 0}
+  P000035: {row: 7, col: 1, note: "Union soldier, died at Andersonville"}
+  P000039: {row: 7, col: 2}
+  P000004: {row: 6, col: 5.5}
+  P000005: {row: 6, col: 6.5}
+  P000001: {row: 7, col: 3.5}
+  P000002: {row: 7, col: 4.5}
+  P000014: {row: 7, col: 5.5}
+  P000017: {row: 7, col: 6.5, note: "Vanished in Chicago, September 1866"}
+  P000015: {row: 7, col: 7.5}
+  P000006: {row: 7, col: 8.5, note: May be Mrs. Tisdale remarried (H000010)}
+  P000007: {row: 7, col: 9.5}
+  P000003: {row: 8, col: 4, note: "Accountant, Portland Water Bureau, 1920. Two records, one man: K000005"}
+  P000008: {row: 8, col: 9.5, note: Step-niece of Angie}
+  P000073: {row: 8, col: 5}
+  P000074: {row: 9, col: 2}
+  P000075: {row: 9, col: 3}
+  P000069: {row: 9, col: 4.5}
+  P000072: {row: 9, col: 5.5, note: "Married 1925. Julia in the 1956 directory. Likely John B., Jr.'s mother, not stated"}
+  P000070: {row: 10, col: 5, note: "Patternmaker, Portland, 1956"}
+  P000071: {row: 10, col: 6}
+# Relationships drawn dashed: inferred, or stated only in a weak source. The soldier (P000055)
+# as father of Rockwell and Damaris rests mainly on one blog; dashed at the owner's request.
+inferred_children:
+- {parents: [P000055, P000056], child: P000054}
+- {parents: [P000055, P000056], child: P000061}
+- {parents: [P000062, P000063], child: P000055}
+- {parents: [P000044, P000045], child: P000037}
+- {parents: [P000018, P000019], child: P000005}
+- {parents: [P000004, P000005], child: P000006}
+- {parents: [P000007], child: P000008}
+gap: {row: 11, col: 5, text: "Living family: kept private, not recorded here", from: P000070}
+# P000012 and P000013 are placeholders, now superseded by P000036 and P000037.
+# P000034 is superseded by P000036, and P000016 by P000003.
+not_family: [P000009, P000010, P000011, P000016, P000034, P000012, P000013, P000046, P000047, P000048, P000049]

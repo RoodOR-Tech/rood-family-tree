@@ -1,0 +1,20 @@
+id: C000052
+subject: P000005
+property: name
+value: Aurelia Clark Bartlett
+name_type: as_recorded
+status: unverified
+evidence:
+- citation: T000021
+  information: secondary
+  evidence: direct
+  quote: Aurelia Clark Bartlett, aged 65 years.
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: Mrs. Aurelia Clarke Bartlett
+reasoning: Spelled Clark in the notice and Clarke in the obituary. It may be her maiden name,
+  but neither says so.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

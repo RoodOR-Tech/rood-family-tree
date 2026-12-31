@@ -1,0 +1,10 @@
+id: T000019
+source: S000014
+locator: Page 4, column 5, 'Tributes to the Dead'
+artifacts:
+- A000007
+accessed: '2026-12-25'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

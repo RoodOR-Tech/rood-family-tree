@@ -1,0 +1,9 @@
+id: E000024
+type: death
+label: Death of Joanna Holbrook
+participants:
+- person: P000027
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

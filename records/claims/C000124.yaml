@@ -1,0 +1,14 @@
+id: C000124
+subject: P000034
+property: occupation
+value: Attorney and examiner in chancery at Elmira, New York, 1845
+status: unverified
+evidence:
+- citation: T000038
+  information: undetermined
+  evidence: direct
+  quote: Simeon Rood, Elmira
+conclusion: K000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

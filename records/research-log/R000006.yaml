@@ -1,0 +1,19 @@
+id: R000006
+date: '2026-12-25'
+goal: Find the Allison, Crane & Rood firm and the Third Street case in Iowa court reports
+searched:
+- 'CourtListener: Roche v. City of Dubuque, 42 Iowa 250'
+- 'CourtListener: Richmond v. Dubuque & Sioux City R. R. (1868)'
+- 'CourtListener: Samuels v. County of Dubuque'
+- Internet Archive volumes of Iowa Reports; none downloaded was the right volume
+result: inaccessible
+summary: Seen only as search summaries, which name Crane & Rood as counsel in the first two
+  and Allison & Crane in the third. CourtListener refused automated reading. A person can open
+  these pages in a browser.
+about:
+- P000001
+- H000003
+- H000004
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

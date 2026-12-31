@@ -1,0 +1,10 @@
+id: T000018
+source: S000013
+locator: Page 4, column 4, 'At Rest'
+artifacts:
+- A000006
+accessed: '2026-12-25'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

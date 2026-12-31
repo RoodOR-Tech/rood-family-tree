@@ -1,0 +1,14 @@
+id: C000154
+subject: P000044
+property: birth_estimate
+value: About 1792, from age in 1870
+date_edtf: 1792~
+status: unverified
+evidence:
+- citation: T000045
+  information: secondary
+  evidence: indirect
+  quote: Palmer Tyler, 78, M, W, Retired Farmer, 4,000, 20,000, Conn.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

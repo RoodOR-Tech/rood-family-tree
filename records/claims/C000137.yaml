@@ -1,0 +1,13 @@
+id: C000137
+subject: B000030
+property: exists
+value: Simeon Rood was the father of Viola Rood
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Viola, dau. of Simeon & Lydia A.; Sept. 27, 1858 - Feb. 10, 1895
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

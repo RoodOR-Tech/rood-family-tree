@@ -1,0 +1,18 @@
+id: C000241
+subject: E000069
+property: date
+value: December 23, 1999
+date_edtf: '1999-12-23'
+status: unverified
+evidence:
+- citation: T000083
+  information: secondary
+  evidence: direct
+  quote: John Bartlett Rood Sr. Nov 9, 1903 – Dec 23, 1999
+- citation: T000084
+  information: secondary
+  evidence: direct
+  quote: John Bartlett Rood Sr., died Dec. 23, 1999, at age 96.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

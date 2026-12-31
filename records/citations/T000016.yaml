@@ -1,0 +1,10 @@
+id: T000016
+source: S000012
+locator: Page 4, column 4, 'Obituary' and 'The Dubuque Bar'
+artifacts:
+- A000005
+accessed: '2026-12-25'
+missing: []
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

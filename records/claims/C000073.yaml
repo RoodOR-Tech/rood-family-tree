@@ -1,0 +1,23 @@
+id: C000073
+subject: E000015
+property: date
+value: Between July 27 and September 15, 1783
+date_edtf: '1783'
+status: disputed
+evidence:
+- citation: T000036
+  information: primary
+  evidence: indirect
+  quote: the Twenty Seventh day of July Anno dominy 1783
+- citation: T000036
+  information: primary
+  evidence: indirect
+  quote: Probated 15 Sep., 1783.
+- citation: T000036
+  information: primary
+  evidence: indirect
+  quote: Inventory by Thomas Hinkley, Jonas Button and Paul Blake, all of Hallowell, 17 Dec.,
+    1783.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

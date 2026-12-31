@@ -1,0 +1,9 @@
+id: B000013
+type: parent_child
+from: P000005
+to: P000015
+nature: unspecified
+description: Aurelia Bartlett is parent of Mrs. J. H. Hollingsworth
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

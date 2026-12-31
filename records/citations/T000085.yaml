@@ -1,0 +1,12 @@
+id: T000085
+source: S000063
+locator: John B Rood, Portland Ward 8, enumeration district 209
+artifacts:
+- A000014
+accessed: '2026-12-26'
+missing:
+- The census page was not examined, only the index entry.
+- The ages and birthplaces of the rest of the household have not been seen.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

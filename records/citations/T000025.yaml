@@ -1,0 +1,10 @@
+id: T000025
+source: S000018
+locator: Pages 15-16, affidavit of T. Palmer Rood, November 14, 1866
+artifacts: []
+accessed: '2026-12-25'
+missing:
+- page image not examined; only the machine-read (OCR) text was read
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

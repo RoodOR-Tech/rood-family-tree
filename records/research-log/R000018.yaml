@@ -1,0 +1,17 @@
+id: R000018
+date: '2026-12-25'
+goal: Find the Bartlett sisters and John H. Bartlett in other records
+searched:
+- U.S. Supreme Court transcript, Mutual Benefit Life v. Tisdale
+- Dubuque directories, 1875-76 and 1880; county gazetteer, 1876
+result: found
+summary: Sworn statements of 1866-67 by T. Palmer Rood, Angie B. Rood and John H. Bartlett.
+  Angie names her sister Hattie, wife of Edgar Tisdale. The directory puts Hattie and Aurelia
+  at one address.
+about:
+- P000014
+- P000017
+- H000011
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

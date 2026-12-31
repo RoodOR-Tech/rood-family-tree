@@ -1,0 +1,31 @@
+id: A000008
+title: 'Dubuque Herald, Jan. 20, 1880: death of Mrs. Aurelia Clarke Bartlett'
+description: Full page 4 of the Dubuque Herald, 1880-01-20. The transcription covers only the
+  items about this family.
+kind: document
+date_edtf: '1880-01-20'
+persons:
+- P000005
+- P000004
+- P000002
+- P000014
+- P000015
+places:
+- L000001
+creator: Dubuque Herald
+original_owner: null
+custodian: null
+physical_location: null
+digital_location: media/A000008.png
+original_file_location: https://news.google.com/newspapers?id=671CAAAAIBAJ&sjid=Z6sMAAAAIBAJ
+acquisition: Read from Google News Archive, 2026-12-25.
+digitization: Google scan of microfilm. This copy was joined from Google's image tiles by script
+  and reduced to 16 shades of grey. The transcription was made by AI from the images and needs
+  human proofreading.
+format: image/png
+sha256: bbcc05ef961bb3370648f407b42964d3afbbcad291fad52ad95c7fe7de7c66fb
+rights: Published 1880; public domain in the United States.
+transcription: transcriptions/A000008.txt
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,18 @@
+id: C000041
+subject: E000003
+property: cause
+value: Suicide by chloroform, as reported
+status: unverified
+evidence:
+- citation: T000015
+  information: secondary
+  evidence: direct
+  quote: having become tired of life, had ended it with his own hand by chloroform.
+- citation: T000019
+  information: secondary
+  evidence: direct
+reasoning: Reported by the friends who found him in his office, with a note to 'Angie and Willie'
+  dated Dec. 31, 1879. No inquest or official record has been seen.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

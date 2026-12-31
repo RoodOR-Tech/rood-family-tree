@@ -1,0 +1,9 @@
+id: B000023
+type: parent_child
+from: P000030
+to: P000027
+nature: unspecified
+description: Thomas Holbrook is the father of Joanna Holbrook
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

@@ -1,0 +1,15 @@
+id: C000088
+subject: E000029
+property: date
+value: May 29, 1777, of smallpox, in the Revolutionary army
+date_edtf: '1777-05-29'
+status: unverified
+evidence:
+- citation: T000035
+  information: secondary
+  evidence: direct
+  quote: In the fall of 1776 he enlisted in the Revolutionary army, and d. in the service May
+    29, 1777, of small pox.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

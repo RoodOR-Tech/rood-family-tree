@@ -1,0 +1,14 @@
+id: C000200
+subject: E000052
+property: date
+value: 1890, in Monroe County, New York
+date_edtf: '1890'
+status: unverified
+evidence:
+- citation: T000060
+  information: secondary
+  evidence: direct
+  quote: Matilda died in 1890
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

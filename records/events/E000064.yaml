@@ -1,0 +1,9 @@
+id: E000064
+type: birth
+label: Birth of John B. Rood, Jr.
+participants:
+- person: P000070
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

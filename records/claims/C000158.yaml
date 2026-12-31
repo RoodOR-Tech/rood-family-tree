@@ -1,0 +1,14 @@
+id: C000158
+subject: P000045
+property: birth_estimate
+value: About 1797, from age in 1870
+date_edtf: 1797~
+status: unverified
+evidence:
+- citation: T000045
+  information: secondary
+  evidence: indirect
+  quote: Palmer Lydia, 73, F, W, Conn.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

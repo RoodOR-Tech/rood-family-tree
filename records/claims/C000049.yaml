@@ -1,0 +1,14 @@
+id: C000049
+subject: P000012
+property: occupation
+value: Lawyer in early life, then a farmer; living in New York State in January 1880
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: He is now living in New York state. He was a lawyer in early life, but health failing
+    he retired to a farm.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

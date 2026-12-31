@@ -1,0 +1,9 @@
+id: E000023
+type: death
+label: Death of Uriah Clark
+participants:
+- person: P000026
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

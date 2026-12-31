@@ -1,0 +1,13 @@
+id: C000207
+subject: P000052
+property: military_service
+value: Civil War veteran
+status: unverified
+evidence:
+- citation: T000063
+  information: secondary
+  evidence: direct
+  quote: a Civil War veteran, of Brockport
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

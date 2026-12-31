@@ -1,0 +1,34 @@
+id: H000014
+statement: Simeon Rood, attorney at Elmira in 1843-1845, was the father of T. Palmer Rood.
+status: open
+about:
+- P000012
+- P000034
+- P000001
+- T000038
+- T000039
+- T000016
+- P000035
+- T000040
+- T000041
+- T000042
+- P000036
+- H000016
+- H000017
+for:
+- T. Palmer Rood was born at Elmira in 1840, son of a lawyer who later farmed.
+- Simeon is the only Rood found among Elmira attorneys. He was living in Elmira village in August
+  1841.
+- The 1845 register lists attorney Simeon Rood and County Clerk Simeon L. Rood separately, and
+  Simeon L. was not a lawyer until about 1859. So they look like two men.
+- He is not in Livingston's lawyers' lists for 1851 to 1854, which fits a man who gave up the
+  law.
+- A Simeon Rood, farmer, had a boy Tyler P. in his household at Oakfield, next to Alabama, in
+  1850 (H000016). If he is the attorney (H000017), this hypothesis holds.
+against:
+- No source seen names T. Palmer Rood of Dubuque as the attorney's son.
+test:
+- Tests listed under H000016 and H000017.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

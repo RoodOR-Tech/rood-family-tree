@@ -1,0 +1,13 @@
+id: C000138
+subject: B000031
+property: exists
+value: Lydia A. Rood was the mother of Louisa M. Rood
+status: unverified
+evidence:
+- citation: T000046
+  information: secondary
+  evidence: direct
+  quote: Louisa M., dau. of Simeon & Lydia A.; July 25, 1844 - March 3, 1906
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

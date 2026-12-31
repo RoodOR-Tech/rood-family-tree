@@ -1,0 +1,20 @@
+id: R000011
+date: '2026-12-25'
+goal: Identify T. Palmer Rood's father
+searched:
+- 1869-70 gazetteer, 1890 gazetteer and 1899 history of Genesee County, New York
+- 1868 and 1892 histories of Chemung County
+- 1879 History of Tioga, Chemung, Tompkins and Schuyler Counties (Internet Archive, historyoftiogach00peir)
+- Web searches for Rood genealogies
+result: partial
+summary: 'Not identified. Judge Simeon L. Rood lived near Elmira in 1840 and was a public official,
+  but he moved to Dix and Watkins, not Genesee County, and was still practising law in 1879.
+  He does not fit. The 1890 gazetteer lists Joseph Rood, farmer, 60 acres, in the town of Alabama:
+  a lead with nothing else behind it. No Rood appears in the machine-read text of the 1869-70
+  gazetteer. All read as machine-read text.'
+about:
+- P000012
+- Q000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

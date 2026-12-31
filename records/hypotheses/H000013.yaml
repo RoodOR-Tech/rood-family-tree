@@ -1,0 +1,32 @@
+id: H000013
+statement: Aurelia Clark Bartlett was a daughter of David Clark (born 1774) and Hannah Macomber
+  of Belgrade, who moved to Calais, Maine.
+status: open
+about:
+- P000005
+- P000018
+- P000019
+- T000020
+- T000037
+- T000034
+- T000032
+for:
+- Aurelia Clark was born at Calais on December 27, 1814. Two books say this David Clark moved
+  to Calais.
+- Her obituary calls her a cousin of Senator Lot Morrill. The senator's mother was Nancy Macomber
+  of Belgrade, and David Clark's wife was Hannah Macomber of Belgrade. If they were sisters,
+  Aurelia and the senator were first cousins.
+- He was 40 when she was born.
+against:
+- Neither book lists David and Hannah's children.
+- No source seen says Hannah and Nancy Macomber were sisters.
+- There may have been other Clark families in Calais in 1814.
+test:
+- Calais vital and census records for David Clark's children.
+- '''Calais Maine Families: They Came and They Went'', digitalmaine.com, which refuses automated
+  reading.'
+- Parents of Hannah and Nancy Macomber in Augusta and Belgrade records.
+- Aurelia Bartlett's death record in Dubuque.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

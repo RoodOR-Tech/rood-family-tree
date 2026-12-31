@@ -1,0 +1,29 @@
+id: R000027
+date: '2026-12-26'
+goal: Trace the Revolutionary soldier Simeon Rood and find his parents
+searched:
+- 'Connecticut Men in the Revolution: all index entries for Rood and Rude; pages 163, 225, 397
+  and 644 read as images'
+- DAR Lineage Book 34, No. 33006
+- Genealogy journal, Sandgate marriages
+- 'Rockwell Family in America (1873), machine-read text: no Rood found, and no Jerusha identified
+  as Simeon''s wife'
+- Daines Family Tree web page
+- 'genealogy.com forum post 587: refused to load; seen only in search summaries, so not cited
+  as evidence'
+- 'Cayuga County biographies of Revolutionary soldiers: file did not load'
+- 'genealogytrails.com Steuben County soldier list: refused to load. A search summary mentions
+  a Simeon Rood of the Connecticut Militia there, 1819, aged 62; not checked'
+- 'Internet Archive full-text search: many queries failed with error 502'
+result: partial
+summary: The soldier's service, his 1784 marriage and his 1820 pension application at Cato are
+  now in printed sources. His parents are still unproven. The pension file itself has not been
+  seen. Page 397 also lists a Simeon Rood in the Connecticut state troops of 1776, who may or
+  may not be the same man.
+about:
+- P000055
+- P000056
+- H000023
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

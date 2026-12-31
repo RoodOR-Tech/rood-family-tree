@@ -1,0 +1,14 @@
+id: C000173
+subject: E000046
+property: date
+value: 1839 (the last figure is damaged)
+date_edtf: 1839?
+status: unverified
+evidence:
+- citation: T000052
+  information: secondary
+  evidence: direct
+  quote: ripened into marriage in 1839
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

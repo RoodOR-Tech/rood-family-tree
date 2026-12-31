@@ -1,0 +1,10 @@
+id: E000068
+type: birth
+label: Birth of John Bartlett Rood, Sr.
+participants:
+- person: P000069
+  role: principal
+place: L000009
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

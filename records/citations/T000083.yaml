@@ -1,0 +1,11 @@
+id: T000083
+source: S000060
+locator: 'Second version of the chart: John Bartlett Rood Sr.; Juliet Field'
+artifacts: []
+accessed: '2026-12-26'
+missing:
+- The added names and dates match the obituary of January 22, 2000, which was probably their
+  source.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,18 @@
+id: C000057
+subject: E000011
+property: date
+value: December 27, 1814
+date_edtf: '1814-12-27'
+status: unverified
+evidence:
+- citation: T000020
+  information: secondary
+  evidence: direct
+  quote: Mrs. Bartlett was born December 27th, 1814, at Calais, Maine.
+- citation: T000021
+  information: secondary
+  evidence: indirect
+  quote: aged 65 years
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

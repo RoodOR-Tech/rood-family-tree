@@ -1,0 +1,15 @@
+id: C000225
+subject: E000062
+property: date
+value: July 12, 1731
+date_edtf: '1731-07-12'
+status: unverified
+evidence:
+- citation: T000077
+  information: secondary
+  evidence: direct
+  quote: 'Benjamin Munger, b. East Guilford, Conn., July 12, 1731; m. Hercy Northrop. Children:
+    Damaris, b. Bethlem, Conn., July 27, 1765.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

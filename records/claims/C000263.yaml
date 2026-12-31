@@ -1,0 +1,13 @@
+id: C000263
+subject: P000075
+property: birthplace
+value: Iowa
+status: unverified
+evidence:
+- citation: T000086
+  information: secondary
+  evidence: direct
+  quote: Dorthy L Rood, Daughter, F, 14, Iowa
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

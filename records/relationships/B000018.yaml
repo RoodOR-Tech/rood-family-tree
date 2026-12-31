@@ -1,0 +1,9 @@
+id: B000018
+type: parent_child
+from: P000031
+to: P000023
+nature: unspecified
+description: John Wedge is the father of Abigail Wedge
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

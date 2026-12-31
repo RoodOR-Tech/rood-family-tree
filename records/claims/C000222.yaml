@@ -1,0 +1,14 @@
+id: C000222
+subject: P000064
+property: residence
+value: South Britain, then in Woodbury, Connecticut, 1777
+date_edtf: '1777'
+status: unverified
+evidence:
+- citation: T000076
+  information: undetermined
+  evidence: direct
+  quote: Simeon Rood 0 9 8
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

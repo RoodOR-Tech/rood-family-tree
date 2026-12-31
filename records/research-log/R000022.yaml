@@ -1,0 +1,38 @@
+id: R000022
+date: '2026-12-25'
+goal: Find more proof of T. Palmer Rood's parents, and Simeon Rood's origins
+searched:
+- 'Index of deaths in the Brockport Republic, 1856-1925: all Rood entries, plus the first Palmer
+  entries and those naming Perry or Iowa. No T. Palmer Rood entry'
+- History of Tioga, Chemung, Tompkins and Schuyler Counties (1879), pages 565-568, in web transcription,
+  on Judge Simeon L. Rood
+- 'Brown family, the Rood family (1951): Connecticut line of Thomas Rood; no Simeon in the machine-read
+  text'
+- 'Old Houses of Monroe County (Hastings): no Rood'
+- 'RootsWeb list of Walter Palmer''s descendants, and Joyce Tice''s Elmira Gazette extracts:
+  both sites refused automated reading'
+- 'Internet Archive full-text search: often returned server errors, so searches with Oakfield,
+  1814 and LeGrand were not completed. Earlier empty results may also have been errors'
+- 'History of Catharine (Cleaver, 1945) and D.A.R. lineage book 34: only search extracts were
+  seen'
+- 'Descendants of Thomas Rood (Plunkett, 1992): not found free online; only a catalogue description
+  was seen'
+result: partial
+summary: The newspaper index gives Lydia A. Rood's maiden name as Palmer, which strongly supports
+  the link to T. Palmer (Tyler Palmer) Rood, but no source names him as a son. The index puts
+  Simeon's death on February 12, 1896, a day later than the gravestone and the funeral index.
+  The 1879 history says Judge Simeon L. was born at Sandgate, Vermont, on March 19, 1804, so
+  he was not Simeon of Brockport. Simeon's parents remain unknown.
+about:
+- P000001
+- P000036
+- P000037
+- P000039
+- H000015
+- H000016
+- H000019
+- Q000002
+- Q000010
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

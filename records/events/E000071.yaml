@@ -1,0 +1,11 @@
+id: E000071
+type: marriage
+label: Marriage of John Bartlett Rood, Sr. and Juliet Field
+participants:
+- person: P000069
+  role: spouse
+- person: P000072
+  role: spouse
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

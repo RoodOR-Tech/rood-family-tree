@@ -1,0 +1,14 @@
+id: C000077
+subject: E000018
+property: date
+value: Baptized August 2, 1703
+date_edtf: 1703~
+status: unverified
+evidence:
+- citation: T000030
+  information: secondary
+  evidence: direct
+  quote: Pease, bap. Aug. 2, 1703.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

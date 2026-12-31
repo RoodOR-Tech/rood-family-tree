@@ -1,0 +1,43 @@
+id: H000016
+statement: Simeon Rood (P000036) and Lydia A. Rood (P000037) were the parents of T. Palmer Rood
+  (P000001).
+status: open
+about:
+- P000001
+- P000036
+- P000037
+- P000012
+- P000013
+- T000043
+- T000044
+- T000046
+- T000016
+- T000047
+- T000051
+- T000052
+- T000053
+for:
+- Lydia A. Rood's obituary (1894) names a son Tyler P. who 'lived to be nearly 40, and was a
+  law partner of Senator Allison in Dubuque, Iowa'. T. Palmer Rood was a partner in Allison,
+  Crane & Rood at Dubuque and died at 39.
+- The 1850 household has Tyler P., aged 9, born in New York. T. Palmer Rood was born July 31,
+  1840, so he was 9 on the census date of June 1.
+- The 1860 household has the same family, and there the same son is written T. Palmer. That
+  is the name T. Palmer Rood used in Dubuque.
+- He has another name on record as Tyler Palmer Rood (T000022).
+- In 1850 they lived at Oakfield, next to the town of Alabama, where the 1880 history puts his
+  boyhood.
+- That history, from January 1880, says his father was living in New York State and was a farmer.
+  This Simeon farmed and lived until 1896.
+- No other Rood household with a Tyler or T. Palmer was found.
+- Lydia A.'s maiden name appears to have been Palmer (H000019), and T. Palmer's full name was
+  Tyler Palmer Rood. That explains his middle name.
+against:
+- The obituary calls him Tyler P., not T. Palmer. No other man fits.
+test:
+- None needed.
+notes: The archive's owner accepted this on 2026-12-26. It stays open until the review block
+  is signed. See K000001.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

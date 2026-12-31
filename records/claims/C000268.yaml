@@ -1,0 +1,14 @@
+id: C000268
+subject: P000016
+property: birthplace
+value: Iowa
+status: unverified
+evidence:
+- citation: T000088
+  information: secondary
+  evidence: direct
+  quote: Birth 1869 Estimated Iowa
+conclusion: K000005
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

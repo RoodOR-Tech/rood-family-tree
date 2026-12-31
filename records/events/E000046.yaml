@@ -1,0 +1,11 @@
+id: E000046
+type: marriage
+label: Marriage of Simeon Rood and Lydia A. Palmer
+participants:
+- person: P000036
+  role: principal
+- person: P000037
+  role: principal
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,14 @@
+id: C000272
+subject: E000002
+property: date
+value: August 28, 1937
+date_edtf: '1937-08-28'
+status: unverified
+evidence:
+- citation: T000089
+  information: secondary
+  evidence: direct
+  quote: Death 28 Aug 1937 Portland, Oregon
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

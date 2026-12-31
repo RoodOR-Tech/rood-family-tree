@@ -1,0 +1,9 @@
+id: B000049
+type: parent_child
+from: P000054
+to: P000058
+nature: unspecified
+description: Rockwell Rood is parent of Marcus Rood
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

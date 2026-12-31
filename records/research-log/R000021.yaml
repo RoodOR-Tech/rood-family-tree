@@ -1,0 +1,40 @@
+id: R000021
+date: '2026-12-25'
+goal: Find more proof of T. Palmer Rood's parents
+searched:
+- 'NYS Historic Newspapers, Brockport Republic: the site refused automated reading; nothing
+  read'
+- 'Rochester Public Library index of deaths in the Brockport Republic: the download failed'
+- Daily-Fowler Funeral Home records, Brockport, 1888-1939
+- '1880 census, town of Sweden, images n299-n343 of 10thcensus0862unit, names read: no Rood
+  household'
+- '1880 census, Perry, images n430-n478 of 10thcensus0948unit: only Amanda Rood, 43, and Adda,
+  20. Not read: n435, n443, n458, n461, n474, n477 and after n478'
+- '1870 census, Monroe County: reels sampled; the town of Sweden was not found'
+- Histories of Montville, Connecticut, and the Tyler genealogy
+- Montville vital records
+- 'Walter Palmer genealogy by Elmer Hall Palmer: lending copy only; one search snippet seen,
+  not used as evidence'
+- 'Business directory of Sweden, 1869: no Rood'
+result: partial
+summary: No record was found that names T. Palmer Rood as Simeon's son. The funeral home index
+  confirms the deaths of Simeon, Lydia A. and Viola, and puts Viola's at Auburn. Tyler and Lydia
+  Palmer of Perry look like Tyler Palmer and Lydia Cook of Montville, Connecticut (H000020),
+  which would give the likely maternal line two more generations. Simeon Rood's own parents
+  remain unknown.
+about:
+- P000001
+- P000036
+- P000037
+- P000044
+- P000045
+- P000046
+- P000047
+- P000048
+- H000016
+- H000019
+- H000020
+- Q000002
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

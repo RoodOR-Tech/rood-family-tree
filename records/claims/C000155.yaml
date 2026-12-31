@@ -1,0 +1,13 @@
+id: C000155
+subject: P000044
+property: occupation
+value: Retired farmer
+status: unverified
+evidence:
+- citation: T000045
+  information: secondary
+  evidence: direct
+  quote: Palmer Tyler, 78, M, W, Retired Farmer, 4,000, 20,000, Conn.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

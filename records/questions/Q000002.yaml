@@ -1,12 +1,20 @@
 id: Q000002
-question: What does the T. in T. Palmer Rood stand for, and who were his parents?
-status: open
+question: Who were T. Palmer Rood's parents?
+status: answered
 about:
 - P000001
+- P000012
+- P000013
+- H000014
+- H000015
+- P000036
+- P000037
+- H000016
+- H000019
 next_steps:
-- Service and pension file.
-- 1850-1880 census.
-- Bar admission and probate records.
+- Sign the review of K000001.
+answered_by:
+- K000001
 recorded:
   by: ai:claude-code
   date: '2026-12-25'

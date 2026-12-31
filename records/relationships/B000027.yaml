@@ -1,0 +1,9 @@
+id: B000027
+type: parent_child
+from: P000033
+to: P000021
+nature: unspecified
+description: Mary Johnson is the mother of Sarah Taylor
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

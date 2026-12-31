@@ -1,0 +1,18 @@
+id: C000197
+subject: B000045
+property: exists
+value: Simeon Rood was the father of Le Grand D. Rood
+status: unverified
+evidence:
+- citation: T000052
+  information: undetermined
+  evidence: indirect
+  quote: one, Lagrand D., died and was buried as a soldier at Andersonville
+- citation: T000042
+  information: secondary
+  evidence: indirect
+  quote: Rood, Le Grand D., Perry. - Enlisted August 28th, 1862.
+conclusion: K000003
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

@@ -1,0 +1,19 @@
+id: R000031
+date: '2026-12-26'
+goal: Find the parents of John Bartlett Rood, Sr.
+searched:
+- 'Web searches on John Bartlett Rood, Juliet Field and William Allison Rood: nothing on this
+  family'
+- 'Library of Congress newspapers and Internet Archive full-text search: server errors'
+result: nothing_found
+summary: Nothing beyond the owner's chart. The two newspaper and book searches should be repeated
+  when the sites recover.
+about:
+- P000069
+- P000072
+- P000003
+- H000027
+- Q000013
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

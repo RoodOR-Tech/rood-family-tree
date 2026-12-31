@@ -1,0 +1,14 @@
+id: C000080
+subject: E000021
+property: date
+value: February 24, 1725
+date_edtf: '1725-02-24'
+status: unverified
+evidence:
+- citation: T000030
+  information: secondary
+  evidence: direct
+  quote: Rem. to Framingham, and died there, Feb. 24, 1725.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

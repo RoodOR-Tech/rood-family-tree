@@ -1,0 +1,15 @@
+id: C000035
+subject: P000001
+property: residence
+value: Came to Dubuque about 1860
+status: unverified
+evidence:
+- citation: T000016
+  information: secondary
+  evidence: direct
+  quote: He came to Dubuque about twenty years ago
+reasoning: 'Loose fit: bar admission at 21 would be 1861 or 1862, so either the date of arrival
+  or the order of events is approximate.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-25'

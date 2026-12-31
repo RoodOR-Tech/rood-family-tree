@@ -1,0 +1,18 @@
+id: C000227
+subject: B000056
+property: exists
+value: Mercy Munger was the mother of Damaris Munger
+status: unverified
+evidence:
+- citation: T000073
+  information: secondary
+  evidence: direct
+  quote: Demaris, dau. of Benjamin and Mercy Munger, July 27.
+- citation: T000077
+  information: secondary
+  evidence: direct
+  quote: 'Benjamin Munger, b. East Guilford, Conn., July 12, 1731; m. Hercy Northrop. Children:
+    Damaris, b. Bethlem, Conn., July 27, 1765.'
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

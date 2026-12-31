@@ -1,0 +1,22 @@
+id: C000190
+subject: P000055
+property: military_service
+value: Veteran of the Revolutionary War with a pension
+status: unverified
+evidence:
+- citation: T000056
+  information: secondary
+  evidence: direct
+  quote: His father Simeon was a veteran of the Revolutionary War
+- citation: T000069
+  information: undetermined
+  evidence: direct
+  quote: Simeon Rood, Priv.
+- citation: T000070
+  information: secondary
+  evidence: direct
+  quote: In 1820 he applied for a pension at the age of sixty, in Cato, N. Y., and it was allowed
+    for twenty-nine months actual service as private, Connecticut line.
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'

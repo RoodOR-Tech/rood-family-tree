@@ -1,0 +1,17 @@
+id: R000034
+date: '2026-12-26'
+goal: Test whether William A. Rood of Portland was Angie's son
+searched:
+- 'FamilySearch 1910 census index, screenshot from the owner: wife and children read'
+- 'FamilySearch public profile LWW6-64Q: needs a browser, not read'
+- 'Web search for William Allison Rood: nothing'
+result: partial
+summary: The names Allison and Bartlett, and a family born in Iowa, point strongly to Angie's
+  son. Nothing seen names his parents.
+about:
+- P000016
+- P000003
+- H000012
+recorded:
+  by: ai:claude-code
+  date: '2026-12-26'
